@@ -1,0 +1,1303 @@
+// Domain 4: Information Systems Operations, Maintenance and Service Management
+// Tipe Soal: Pilihan Ganda (MCQ) dengan Taksonomi Bloom (Mengingat hingga Menganalisis)
+// Topik: IT Operations, ITSM, Network Infrastructure, Database Management
+
+::Domain 4 - 1::
+Fungsi utama dari sebuah Service Desk (Meja Bantuan) dalam kerangka kerja manajemen layanan TI (ITSM) adalah sebagai:
+{
+~Penyedia layanan pengembangan aplikasi secara kustom bagi pengguna akhir.
+#Salah. Service Desk tidak melakukan tugas pengembangan perangkat lunak.
+~Sistem otomatis yang memantau kinerja server pusat data.
+#Salah. Ini adalah fungsi dari sistem pemantauan jaringan (Network Monitoring System).
+=Titik kontak tunggal (Single Point of Contact / SPOC) antara penyedia layanan TI dan pengguna untuk menangani insiden dan permintaan layanan sehari-hari.
+#Benar! Service Desk dirancang untuk menjadi titik kontak tunggal (SPOC) guna mencatat, merespons, dan menyelesaikan insiden atau permintaan layanan operasional dari pengguna secara efisien.
+~Otoritas tertinggi yang menyetujui anggaran operasional departemen TI.
+#Salah. Persetujuan anggaran dilakukan oleh manajemen eksekutif TI, bukan staf Service Desk.
+}
+
+::Domain 4 - 2::
+Dalam manajemen layanan TI, metrik yang mengukur keandalan sebuah perangkat keras dengan menghitung rata-rata waktu operasional perangkat tersebut sebelum mengalami kerusakan disebut:
+{
+~Mean Time To Repair (MTTR)
+#Salah. MTTR mengukur rata-rata waktu yang dibutuhkan untuk memperbaiki perangkat setelah rusak.
+=Mean Time Between Failures (MTBF)
+#Benar! Mean Time Between Failures (MTBF) adalah indikator keandalan yang mengukur rata-rata waktu beroperasinya suatu sistem atau komponen keras di antara kerusakan (failures). Semakin tinggi MTBF, semakin andal komponen tersebut.
+~Recovery Time Objective (RTO)
+#Salah. RTO adalah target waktu maksimal untuk memulihkan proses bisnis setelah bencana.
+~Service Level Agreement (SLA)
+#Salah. SLA adalah kontrak tingkat layanan, bukan sekadar pengukuran perangkat keras.
+}
+
+::Domain 4 - 3::
+Sebuah insiden jaringan menyebabkan server email perusahaan tidak dapat diakses. Teknisi TI memutuskan untuk me-restart server tersebut agar email kembali berfungsi sementara waktu, meskipun penyebab utamanya belum diketahui. Tindakan ini merupakan contoh dari:
+{
+~Problem Management
+#Salah. Manajemen masalah berfokus mencari akar penyebab (root cause) agar tidak terulang kembali.
+=Incident Management (Workaround)
+#Benar! Tindakan me-restart server untuk memulihkan layanan secepat mungkin tanpa menyelesaikan akar masalah secara permanen adalah fokus dari Manajemen Insiden (Incident Management), sering kali menggunakan solusi sementara (workaround).
+~Change Management
+#Salah. Manajemen perubahan berfokus pada penerapan modifikasi sistem yang terkendali.
+~Capacity Management
+#Salah. Manajemen kapasitas berfokus pada perencanaan sumber daya untuk masa depan.
+}
+
+::Domain 4 - 4::
+Dalam arsitektur basis data relasional, mekanisme yang memastikan bahwa setiap nilai dalam kolom kunci asing (foreign key) harus memiliki nilai yang cocok di kolom kunci primer (primary key) tabel terkait dikenal sebagai:
+{
+~Entity Integrity
+#Salah. Integritas entitas memastikan setiap baris memiliki kunci primer yang unik dan tidak null.
+~Data Normalization
+#Salah. Normalisasi adalah proses desain untuk mengurangi redundansi, bukan aturan pembatasan baris spesifik.
+=Referential Integrity
+#Benar! Integritas Referensial (Referential Integrity) adalah aturan basis data yang memastikan hubungan antar tabel tetap konsisten; Anda tidak dapat menambahkan foreign key yang menunjuk ke primary key yang tidak eksis di tabel induk.
+~Atomicity
+#Salah. Atomicity memastikan seluruh transaksi diproses penuh atau digagalkan sepenuhnya (semua atau tidak sama sekali).
+}
+
+::Domain 4 - 5::
+Prinsip "ACID" sangat fundamental dalam pemrosesan transaksi sistem manajemen basis data (DBMS). Komponen "Atomicity" dalam prinsip tersebut memastikan bahwa:
+{
+~Data hanya dapat diakses oleh pengguna yang memiliki hak istimewa (privileges) yang tepat.
+#Salah. Ini berkaitan dengan keamanan akses (authorization), bukan Atomicity transaksi.
+=Sebuah transaksi dieksekusi secara keseluruhan hingga tuntas, atau jika terjadi kegagalan di tengah proses, seluruh perubahan dibatalkan (rollback) ke keadaan awal tanpa tersisa.
+#Benar! Atomicity (Prinsip "Semua atau Tidak Sama Sekali") memastikan transaksi tidak bisa berhenti setengah jalan. Jika bagian dari transaksi gagal, seluruh transaksi dibatalkan (rollback) untuk menjaga data tetap valid.
+~Setiap transaksi yang berhasil akan secara permanen disimpan meskipun terjadi kegagalan daya pada detik berikutnya.
+#Salah. Karakteristik ini merujuk pada "Durability" (Ketahanan), bukan Atomicity.
+~Hasil dari satu transaksi yang belum selesai tidak boleh memengaruhi transaksi lainnya yang berjalan bersamaan.
+#Salah. Karakteristik isolasi antar transaksi ini merujuk pada "Isolation".
+}
+
+::Domain 4 - 6::
+Sebuah perusahaan menggunakan alat penjadwalan otomatis (Automated Job Scheduling) untuk mengeksekusi proses batch akuntansi setiap malam. Keuntungan operasional UTAMA dan sekaligus kontrol dari penggunaan alat otomatisasi ini adalah:
+{
+~Mengurangi kebutuhan organisasi untuk merekrut staf keamanan informasi.
+#Salah. Penjadwalan operasional tidak menggantikan fungsi keamanan informasi.
+~Sistem secara otomatis akan memperbaiki (debug) kode program yang mengalami error.
+#Salah. Alat penjadwalan hanya menjalankan program; jika programnya error/buggy, alat tidak bisa memperbaikinya sendiri.
+=Mengurangi risiko kesalahan manusia (human error) akibat kelalaian eksekusi manual dan memastikan proses dijalankan pada urutan serta waktu yang tepat secara konsisten.
+#Benar! Mengotomatiskan proses batch menghilangkan risiko staf lupa menjalankan proses atau salah memasukkan parameter (human error), sekaligus memastikan efisiensi pemrosesan di luar jam sibuk.
+~Menyediakan enkripsi otomatis untuk setiap file data yang dihasilkan oleh proses batch.
+#Salah. Alat penjadwalan bertugas mengeksekusi tugas, bukan otomatis melakukan enkripsi (kecuali diinstruksikan dalam script).
+}
+
+::Domain 4 - 7::
+Dalam model referensi OSI (Open Systems Interconnection) untuk jaringan komputer, perangkat Router beroperasi pada lapisan (layer) ke berapa?
+{
+~Layer 2 (Data Link Layer)
+#Salah. Switch (yang menggunakan MAC Address) beroperasi pada layer ini.
+=Layer 3 (Network Layer)
+#Benar! Router beroperasi di Layer 3 (Network Layer) dari model OSI, yang bertanggung jawab atas penentuan rute (routing) paket data antar jaringan yang berbeda berdasarkan alamat IP logis.
+~Layer 4 (Transport Layer)
+#Salah. TCP dan UDP beroperasi pada layer ini untuk mengelola sesi komunikasi.
+~Layer 7 (Application Layer)
+#Salah. Aplikasi (seperti HTTP, FTP) beroperasi pada layer ini.
+}
+
+::Domain 4 - 8::
+Saat meninjau arsitektur jaringan, IS Auditor mengevaluasi penggunaan protokol komunikasi. Perbedaan utama antara protokol TCP (Transmission Control Protocol) dan UDP (User Datagram Protocol) adalah:
+{
+~TCP digunakan hanya untuk jaringan nirkabel, sedangkan UDP untuk jaringan kabel.
+#Salah. Keduanya dapat beroperasi di media fisik apa pun.
+~TCP beroperasi di lapisan aplikasi (Application Layer), sedangkan UDP di lapisan jaringan (Network Layer).
+#Salah. Keduanya beroperasi pada lapisan transport (Transport Layer).
+=TCP adalah protokol berorientasi koneksi (connection-oriented) yang menjamin pengiriman paket secara berurutan, sedangkan UDP adalah protokol tanpa koneksi (connectionless) yang mengutamakan kecepatan tanpa jaminan pengiriman.
+#Benar! TCP memastikan data utuh melalui proses "three-way handshake" dan acknowledgment. UDP mengirim paket secepat mungkin tanpa peduli apakah paket itu sampai, sangat cocok untuk layanan seperti streaming video atau VoIP.
+~TCP menggunakan alamat MAC untuk transmisi, sedangkan UDP menggunakan alamat IP.
+#Salah. Alamat MAC berada di layer 2, sedangkan alamat IP di layer 3. TCP/UDP berjalan di atas layer 3.
+}
+
+::Domain 4 - 9::
+Penerapan Virtual Local Area Network (VLAN) pada switch jaringan fisik di suatu perusahaan memiliki fungsi kontrol UTAMA untuk:
+{
+~Mempercepat kecepatan jam (clock speed) dari prosesor pada switch jaringan.
+#Salah. VLAN tidak memengaruhi clock speed perangkat keras switch.
+=Mensegmentasi satu jaringan fisik yang besar menjadi beberapa jaringan logis yang lebih kecil untuk meningkatkan keamanan dan mengurangi lalu lintas siaran (broadcast domain).
+#Benar! VLAN secara logis memisahkan jaringan (misal: VLAN HR dipisah dari VLAN Finance) pada satu switch fisik yang sama. Ini membatasi lalu lintas siaran (broadcast) yang memakan bandwidth dan mencegah staf di satu departemen mengendus lalu lintas departemen lain.
+~Menggabungkan beberapa koneksi internet dari penyedia layanan yang berbeda (ISP) menjadi satu jalur.
+#Salah. Ini adalah fungsi dari Load Balancing atau Link Aggregation, bukan VLAN.
+~Mencegah malware dieksekusi pada perangkat titik akhir (endpoint).
+#Salah. VLAN memisahkan lalu lintas jaringan, namun tidak memindai malware seperti fungsi antivirus/EDR endpoint.
+}
+
+::Domain 4 - 10::
+IS Auditor meninjau daftar perangkat lunak yang terinstal di komputer perusahaan dan membandingkannya dengan jumlah lisensi komersial yang dibeli. Risiko terbesar jika organisasi gagal dalam melakukan Manajemen Lisensi (License Management) adalah:
+{
+~Aplikasi akan otomatis terhapus dari komputer pengguna.
+#Salah. Biasanya aplikasi akan berhenti berfungsi atau menampilkan peringatan, tetapi jarang terhapus otomatis.
+=Organisasi dapat dikenakan sanksi finansial yang berat, tuntutan hukum (litigasi), dan kerusakan reputasi akibat pelanggaran hak cipta.
+#Benar! Menggunakan lebih banyak perangkat lunak daripada lisensi yang dibeli adalah pembajakan (software piracy). Vendor dapat melakukan audit dan mengenakan denda finansial masif serta konsekuensi hukum.
+~Kinerja jaringan internal akan melambat secara signifikan.
+#Salah. Lisensi yang tidak cukup tidak secara langsung menurunkan kinerja perangkat keras jaringan.
+~Pengguna tidak akan bisa mengakses internet.
+#Salah. Akses internet adalah fungsi infrastruktur, tidak terpengaruh oleh jumlah lisensi aplikasi desktop (seperti lisensi office).
+}
+
+::Domain 4 - 11::
+Sebuah perusahaan menggunakan alat "Network Performance Monitoring" yang mendeteksi bahwa utilisasi bandwidth koneksi internet selalu mencapai 100% pada jam 2 siang setiap hari. Proses tata kelola ITSM manakah yang bertanggung jawab menganalisis data ini untuk merencanakan peningkatan (upgrade) bandwidth di masa depan?
+{
+~Incident Management
+#Salah. Manajemen insiden menangani gangguan saat itu juga, bukan perencanaan masa depan.
+~Problem Management
+#Salah. Meskipun menyelidiki akar penyebab, perencanaannya lebih ditekankan pada kapasitas.
+=Capacity Management
+#Benar! Manajemen Kapasitas (Capacity Management) menganalisis tren penggunaan sumber daya TI (seperti bandwidth, storage, CPU) saat ini untuk memprediksi dan merencanakan kapan organisasi perlu melakukan peningkatan kapasitas agar bisnis tidak terganggu di masa depan.
+~Configuration Management
+#Salah. Manajemen konfigurasi berfokus pada melacak aset dan statusnya (CI), bukan perencanaan kapasitas kinerja.
+}
+
+::Domain 4 - 12::
+Mekanisme "Ping" yang sering digunakan oleh administrator sistem untuk memeriksa ketersediaan perangkat (keterjangkauan) di jaringan beroperasi dengan memanfaatkan protokol:
+{
+~HTTP (Hypertext Transfer Protocol)
+#Salah. HTTP digunakan untuk lalu lintas web di layer aplikasi.
+~FTP (File Transfer Protocol)
+#Salah. FTP digunakan untuk transfer file.
+=ICMP (Internet Control Message Protocol)
+#Benar! Perintah "Ping" menggunakan paket ICMP Echo Request dan Echo Reply untuk memverifikasi apakah sebuah perangkat IP hidup dan dapat dijangkau di jaringan.
+~SMTP (Simple Mail Transfer Protocol)
+#Salah. SMTP digunakan untuk pengiriman email.
+}
+
+::Domain 4 - 13::
+Pada tahap manajemen basis data (Database Management), teknik melakukan penyalinan seluruh data dari database produksi ke server pelaporan yang terpisah di tengah hari untuk diakses oleh analis data dirancang untuk:
+{
+~Menyembunyikan data sensitif dari administrator jaringan.
+#Salah. Replikasi tidak menyembunyikan data, melainkan menduplikasinya.
+~Mengubah struktur tabel basis data (normalisasi) secara dinamis.
+#Salah. Normalisasi adalah desain, tidak dilakukan saat proses replikasi harian.
+=Mencegah query pelaporan analisis data yang berat (complex queries) memperlambat atau mengganggu kinerja pemrosesan transaksi operasional (OLTP) harian pelanggan.
+#Benar! Analisis data berskala besar sangat menguras resource CPU/Memori. Memindahkan (mereplikasi) data ke database pelaporan terpisah (Data Warehouse/Data Mart) memastikan agar pemrosesan transaksi pelanggan (OLTP) di server utama tidak menjadi lambat.
+~Menyimpan cadangan jangka panjang (archiving) yang memenuhi regulasi 7 tahun.
+#Salah. Server pelaporan operasional bukan arsip jangka panjang; data pelaporan sering diperbarui secara dinamis.
+}
+
+::Domain 4 - 14::
+Sebagai IS Auditor yang meninjau proses Manajemen Tingkat Layanan (Service Level Management), cara terbaik untuk memvalidasi klaim penyedia layanan (vendor) yang menyatakan mereka mencapai "99.9% Uptime" adalah:
+{
+~Membaca laporan pemasaran triwulanan dari vendor tersebut.
+#Salah. Laporan pemasaran sangat bias dan tidak mencerminkan data teknis mentah yang dapat diaudit.
+~Mengadakan survei kepuasan pelanggan kepada seluruh karyawan internal.
+#Salah. Survei bersifat subjektif dan tidak dapat mengukur uptime 99.9% secara teknis.
+=Mengekstrak dan menganalisis log sistem internal perusahaan serta laporan sistem pemantauan ketersediaan (availability monitoring system) secara independen.
+#Benar! Bukti terbaik harus bersifat objektif dan tidak bergantung pada klaim pihak ketiga. Auditor harus menggunakan log internal klien atau alat pemantauan independen organisasi untuk mencocokkan apakah downtime yang tercatat sesuai dengan laporan yang diklaim vendor.
+~Mengasumsikan bahwa vendor bersertifikat ISO otomatis berbicara jujur.
+#Salah. Sertifikasi tidak membebaskan kewajiban klien untuk memonitor metrik SLA secara terus menerus.
+}
+
+::Domain 4 - 15::
+Dalam konteks operasi jaringan, sebuah "Proxy Server" (Server Proksi) diimplementasikan utamanya untuk bertindak sebagai:
+{
+~Pengubah format sinyal digital menjadi sinyal analog untuk transmisi kabel telepon.
+#Salah. Ini adalah fungsi dari perangkat Modem.
+~Penyedia daya listrik sementara ketika pusat data mengalami pemadaman.
+#Salah. Itu adalah fungsi Uninterruptible Power Supply (UPS).
+=Perantara logis (intermediary) antara komputer pengguna internal dan internet, yang dapat melakukan caching halaman web serta menyembunyikan alamat IP asli pengguna (menyaring permintaan web).
+#Benar! Proxy server menerima permintaan dari pengguna internal dan meneruskannya ke internet atas namanya. Ini menyembunyikan IP internal, memberikan kontrol pemfilteran situs web, dan mempercepat akses melalui proses penyimpanan cache konten yang sering dikunjungi.
+~Peralatan pemulihan bencana yang otomatis menghidupkan server cadangan.
+#Salah. Proxy tidak memiliki fungsi pengelolaan pemulihan bencana otomatis.
+}
+
+::Domain 4 - 16::
+Pada arsitektur keamanan jaringan perimeter perusahaan, area segmen jaringan yang terisolasi di mana organisasi menempatkan server publik mereka (seperti Web Server dan Email Server) agar dapat diakses oleh pihak luar tanpa membahayakan jaringan internal (intranet) disebut:
+{
+~Virtual Private Network (VPN)
+#Salah. VPN adalah lorong komunikasi terenkripsi antar jaringan.
+=Demilitarized Zone (DMZ)
+#Benar! DMZ (atau perimeter network) adalah subjaringan fisik atau logis yang berisi dan mengekspos layanan yang menghadap ke luar (internet) ke jaringan yang tidak tepercaya, dengan tetap memisahkan mereka dari LAN internal melalui firewall.
+~Local Area Network (LAN)
+#Salah. LAN adalah jaringan internal privat.
+~Storage Area Network (SAN)
+#Salah. SAN adalah jaringan kecepatan tinggi yang dikhususkan untuk koneksi penyimpanan data server (disk arrays).
+}
+
+::Domain 4 - 17::
+Dalam pelaksanaan tata kelola "Patch Management" (Manajemen Pembaruan) di sisi operasional, langkah operasional PALING KRITIS yang harus dilakukan setelah patch diuji di lingkungan "Staging" dan siap dipasang ke server produksi adalah:
+{
+~Menghubungi vendor perangkat lunak untuk meminta izin instalasi.
+#Salah. Patch justru berasal dari vendor yang mendorong pelanggan untuk segera menginstalnya.
+~Mematikan fungsi firewall jaringan agar proses instalasi berjalan cepat.
+#Salah. Mematikan firewall membuat sistem menjadi sangat rentan saat proses pembaruan.
+=Memastikan bahwa pencadangan data sistem yang mutakhir (full system backup) telah dilakukan dengan sukses sebelum instalasi dimulai, guna menyediakan jalur pemulihan (rollback) jika patch tersebut menggagalkan sistem.
+#Benar! Patch produksi selalu membawa risiko kegagalan sistem (bricking the server). Praktik TI mutlak mewajibkan server dicadangkan sebelum setiap instalasi patch, sehingga administrator memiliki opsi fallback jika sistem produksi tiba-tiba crash pasca-pembaruan.
+~Melaporkan pengeluaran waktu lembur teknisi ke departemen keuangan.
+#Salah. Urusan administratif keuangan bukan merupakan kontrol keamanan teknis kritis.
+}
+
+::Domain 4 - 18::
+Di dalam struktur basis data operasional, proses mengembalikan rancangan basis data yang telah dinormalisasi dengan baik (menambahkan beberapa tingkat redundansi yang disengaja) untuk meningkatkan kecepatan performa pembacaan data disebut sebagai:
+{
+~Data Cleansing
+#Salah. Membersihkan data dari anomali, tidak berhubungan dengan mengubah struktur skema.
+~Data Masking
+#Salah. Menyamarkan data untuk melindungi privasi.
+=Denormalization (Denormalisasi)
+#Benar! Meskipun Normalisasi menghilangkan redundansi, hal itu sering membuat query (JOIN) menjadi sangat lambat. Denormalisasi adalah kompromi kinerja; menambahkan redundansi yang terkontrol agar sistem dapat membaca data lebih cepat pada database yang berorientasi baca (seperti pelaporan/Data Warehouse).
+~Entity Resolution
+#Salah. Mengidentifikasi apakah beberapa record merujuk ke entitas yang sama.
+}
+
+::Domain 4 - 19::
+Manakah dari perangkat berikut yang beroperasi dengan menyimpan tabel alamat kontrol akses media (MAC Address Table) dan hanya meneruskan lalu lintas jaringan (frame) ke port di mana perangkat tujuan terhubung?
+{
+~Hub
+#Salah. Hub meneruskan lalu lintas (siaran) ke semua port tanpa memeriksa alamat tujuan.
+~Router
+#Salah. Router meneruskan paket berdasarkan alamat IP (layer 3).
+=Switch (Network Switch)
+#Benar! Switch adalah perangkat Layer 2 yang pintar; ia mempelajari alamat MAC perangkat yang terhubung ke port-nya dan meneruskan data (frame) secara spesifik hanya ke port tujuan, sehingga menghindari tabrakan data (collision) di jaringan.
+~Modem
+#Salah. Modem (Modulator-Demodulator) menerjemahkan sinyal untuk transmisi saluran analog.
+}
+
+::Domain 4 - 20::
+Kebijakan keamanan informasi mewajibkan jaringan nirkabel (Wi-Fi) perusahaan menggunakan enkripsi. Protokol enkripsi Wi-Fi manakah yang saat ini dianggap usang, memiliki kelemahan matematis, dan dapat diretas dalam hitungan menit sehingga dilarang digunakan?
+{
+~WPA3 (Wi-Fi Protected Access 3)
+#Salah. WPA3 adalah standar keamanan Wi-Fi terbaru dan paling aman.
+~WPA2 (Wi-Fi Protected Access 2)
+#Salah. WPA2 masih banyak digunakan dan cukup aman dengan konfigurasi kata sandi yang kuat.
+=WEP (Wired Equivalent Privacy)
+#Benar! WEP adalah standar keamanan nirkabel awal yang memiliki kelemahan fatal pada vektor inisialisasinya (IV). Alat peretasan gratis dapat membobol enkripsi WEP dalam beberapa menit. Penggunaannya dilarang dalam standar audit.
+~IPsec (Internet Protocol Security)
+#Salah. IPsec adalah rangkaian protokol tangguh untuk mengamankan komunikasi IP (sering digunakan untuk VPN).
+}
+
+::Domain 4 - 21::
+Prosedur "Hardware Maintenance" (Pemeliharaan Perangkat Keras) membedakan antara pemeliharaan preventif dan korektif. Manakah dari aktivitas berikut yang merupakan contoh dari pemeliharaan preventif (Preventive Maintenance)?
+{
+~Mengganti hard disk di server (RAID) setelah disk tersebut rusak dan memunculkan alarm merah.
+#Salah. Mengganti komponen yang sudah rusak disebut pemeliharaan korektif (corrective).
+~Me-restart sakelar jaringan (switch) karena hang dan tidak merespons.
+#Salah. Ini adalah tindakan korektif untuk memulihkan layanan dari insiden.
+=Menjadwalkan teknisi vendor untuk membersihkan kipas server dan mengganti filter udara pusat data setiap enam bulan.
+#Benar! Pemeliharaan preventif adalah tindakan terjadwal (seperti pembersihan fisik, penggantian suku cadang yang menua sebelum rusak) yang bertujuan memperpanjang umur perangkat keras dan menghindari kegagalan mendadak.
+~Melaporkan klaim asuransi akibat kerusakan server yang tersambar petir.
+#Salah. Klaim asuransi adalah tindak lanjut setelah bencana (corrective/financing).
+}
+
+::Domain 4 - 22::
+Dalam pengelolaan aset sistem informasi logis, "Software Metering" (Pengukuran Perangkat Lunak) digunakan oleh manajemen operasi TI untuk:
+{
+~Menghitung persentase baris kode yang memiliki cacat teknis.
+#Salah. Ini dilakukan oleh alat Code Analysis (SAST/DAST) pada fase pengembangan.
+~Memindai kecepatan pengunduhan jaringan (bandwidth).
+#Salah. Mengukur kecepatan unduhan adalah Network Performance Monitoring.
+=Memantau frekuensi penggunaan, mendeteksi instalasi tidak sah, dan membatasi jumlah eksekusi perangkat lunak secara bersamaan (concurrent users) untuk memastikan kepatuhan jumlah lisensi yang dibeli.
+#Benar! Alat Software Metering melacak seberapa sering aplikasi digunakan di jaringan. Alat ini penting untuk memastikan perusahaan tidak melanggar lisensi (dengan memblokir pengguna ekstra jika lisensi habis) dan mengidentifikasi lisensi yang tidak pernah dipakai untuk efisiensi biaya.
+~Mengenkripsi data sebelum dikirimkan ke printer jaringan.
+#Salah. Enkripsi transmisi tidak terkait dengan pelacakan lisensi perangkat lunak.
+}
+
+::Domain 4 - 23::
+Sebuah modul Manajemen Rilis (Release Management) menggunakan proses yang memisahkan tanggung jawab antara tim pengembang (Dev) dan tim operasi (Ops). Tujuan utama dari pemisahan tugas ini pada tahap operasional adalah untuk memastikan:
+{
+~Hanya tim pengembang yang dapat mengubah data pelanggan produksi sesuka hati.
+#Salah. Membiarkan developer mengubah data produksi adalah pelanggaran SoD yang fatal.
+~Tim operasi memiliki cukup waktu untuk beristirahat di akhir pekan.
+#Salah. Alokasi waktu istirahat bukanlah alasan tata kelola utama di balik Release Management.
+=Bahwa semua perangkat lunak atau konfigurasi baru harus melalui prosedur penyerahan (hand-over) yang terkontrol, ditinjau secara independen, dan disetujui operasionalnya tanpa campur tangan langsung dari pengembang kode.
+#Benar! Release Management menjembatani Dev dan Ops. Pengembang menyerahkan paket rilis, dan tim operasi (yang independen) memverifikasi instruksi instalasi dan menerapkannya. Ini mencegah pengembang menyusupkan kode yang tidak disetujui secara diam-diam.
+~Menghentikan seluruh penggunaan perangkat lunak berlisensi eksternal (COTS).
+#Salah. Release management mengatur peluncuran sistem, baik yang dibangun sendiri maupun dibeli.
+}
+
+::Domain 4 - 24::
+IS Auditor memeriksa prosedur pemusnahan media penyimpanan (Media Sanitization). Perusahaan berencana menyumbangkan komputer lama (PC) departemen akuntansi ke sekolah lokal. Langkah teknis TERBAIK apa yang harus dilakukan sebelum penyumbangan untuk mencegah pemulihan data sisa (data remanence)?
+{
+~Menghapus direktori "My Documents" dan file riwayat web di setiap komputer secara manual.
+#Salah. File yang dihapus manual hanya memindahkan tabel indeks; datanya masih dapat dengan mudah di-recover dengan perangkat lunak gratis.
+~Memformat (Quick Format) seluruh hard disk melalui sistem operasi.
+#Salah. Quick Format hanya menginisialisasi ulang partisi; data sektor fisiknya belum ditimpa dan dapat direkonstruksi oleh alat forensik.
+=Melakukan "Data Wiping" / "Secure Overwriting" menggunakan perangkat lunak yang menimpa setiap sektor di hard disk dengan karakter acak beberapa kali sesuai standar (misal DoD 5220.22-M).
+#Benar! Menimpa sektor secara aman (secure wipe/overwriting) dengan pola 0 dan 1 berkali-kali adalah metode non-destruktif yang memastikan sisa data magnetik hilang secara logis, sehingga komputer aman untuk digunakan ulang atau disumbangkan tanpa menghancurkan fisik hard disknya.
+~Melepaskan memori RAM fisik dari komputer.
+#Salah. RAM bersifat volatile (hilang saat mati). Data permanen berada di Hard Disk, bukan RAM.
+}
+
+::Domain 4 - 25::
+Seorang auditor TI meninjau prosedur "Data Backup". Terdapat laporan bahwa proses pencadangan (backup) server database yang berukuran sangat besar selalu melampaui "Backup Window" (jendela waktu yang dialokasikan) sehingga memperlambat jam operasional bisnis di pagi hari. Solusi teknis operasional apa yang PALING TEPAT untuk dipertimbangkan tanpa mengorbankan keamanan data?
+{
+~Membatalkan seluruh rencana pencadangan untuk server tersebut.
+#Salah. Membatalkan pencadangan adalah pelanggaran tata kelola kelangsungan data.
+~Hanya melakukan pencadangan data satu kali dalam sebulan.
+#Salah. Ini akan menyebabkan kehilangan data (RPO) yang terlalu besar dan tidak dapat diterima oleh operasi bisnis perbankan atau akuntansi harian.
+=Beralih dari skema Full Backup harian ke skema kombinasi Full Backup mingguan dan Incremental Backup harian (atau menggunakan pencadangan berbasis Storage Snapshot).
+#Benar! Incremental backup (atau snapshot tingkat blok) hanya mentransfer dan mencadangkan data yang berubah sejak hari kemarin, sehingga drastis memangkas ukuran data dan waktu transfer jaringan, memungkinkan proses pencadangan selesai di dalam "Backup Window" malam hari.
+~Memaksa staf bisnis untuk memulai jam kerja mereka pada siang hari.
+#Salah. Operasi TI harus mendukung bisnis, bukan bisnis yang harus menyesuaikan diri dengan jadwal TI yang tidak efisien.
+}
+
+::Domain 4 - 26::
+Komponen inti dalam proses Manajemen Konfigurasi (Configuration Management) yang berfungsi sebagai repositori terpusat untuk menyimpan informasi mengenai seluruh Configuration Items (CI) beserta hubungan logis di antara mereka adalah:
+{
+~Data Warehouse
+#Salah. Data warehouse menyimpan data bisnis historis untuk keperluan analisis analitik, bukan data infrastruktur TI.
+=Configuration Management Database (CMDB)
+#Benar! CMDB adalah basis data inti yang menyimpan catatan seluruh aset/komponen TI (Configuration Items) serta mendokumentasikan bagaimana komponen-komponen tersebut saling terhubung dan bergantung satu sama lain.
+~Active Directory
+#Salah. Active Directory mengelola identitas, otentikasi, dan hak akses pengguna di jaringan, bukan konfigurasi sistem secara menyeluruh.
+~Knowledge Base
+#Salah. Knowledge Base berisi artikel pemecahan masalah untuk helpdesk, bukan peta relasi komponen TI.
+}
+
+::Domain 4 - 27::
+Perbedaan paling mendasar antara proses IT Asset Management (ITAM) dan Configuration Management adalah:
+{
+~ITAM hanya melacak perangkat lunak, sedangkan Configuration Management melacak perangkat keras.
+#Salah. Keduanya melacak perangkat keras maupun lunak.
+~ITAM dilakukan oleh fungsi keuangan, sedangkan Configuration Management dilakukan oleh fungsi audit.
+#Salah. Keduanya merupakan bagian dari fungsi manajemen TI operasional.
+=ITAM berfokus pada siklus hidup finansial dan fisik dari sebuah aset (biaya, lisensi, depresiasi), sedangkan Configuration Management berfokus pada hubungan logis operasional antar aset untuk mendukung layanan TI.
+#Benar! ITAM melacak aset dari sudut pandang nilai, akuntansi, dan kepelilikan. Configuration Management melacak aset (CI) dari sudut pandang teknis, melihat bagaimana kegagalan satu komponen akan berdampak pada layanan lainnya.
+~ITAM melacak data historis masa lalu, sedangkan Configuration Management memprediksi teknologi masa depan.
+#Salah. Keduanya melacak kondisi aset saat ini.
+}
+
+::Domain 4 - 28::
+Dalam kerangka kerja ITIL, perjanjian yang dibuat secara internal antara departemen TI dan departemen internal lainnya (misalnya antara tim Helpdesk dan tim Jaringan) untuk mendukung pencapaian Service Level Agreement (SLA) secara keseluruhan disebut:
+{
+~Non-Disclosure Agreement (NDA)
+#Salah. NDA adalah perjanjian kerahasiaan.
+~Underpinning Contract (UC)
+#Salah. UC adalah perjanjian antara penyedia layanan TI dengan vendor pihak ketiga/eksternal.
+=Operational Level Agreement (OLA)
+#Benar! Operational Level Agreement (OLA) adalah perjanjian internal yang mendefinisikan tanggung jawab dan batas waktu antar tim di dalam organisasi TI yang sama, untuk memastikan SLA ke pihak pelanggan bisnis dapat terpenuhi.
+~Memorandum of Understanding (MoU)
+#Salah. MoU adalah dokumen kesepahaman yang umumnya kurang mengikat secara operasional terukur dibanding OLA.
+}
+
+::Domain 4 - 29::
+IS Auditor menemukan bahwa banyak tiket insiden memiliki deskripsi penyelesaian (resolution) yang tertulis "Sistem di-restart, layanan kembali normal." Risiko tata kelola TERBESAR dari praktik ini adalah:
+{
+~Waktu kerja staf Helpdesk menjadi tidak efisien.
+#Salah. Me-restart justru sangat cepat, sehingga dari sisi waktu helpdesk mungkin terlihat efisien jangka pendek.
+~Kapasitas server akan cepat penuh akibat sering di-restart.
+#Salah. Restart tidak secara langsung menghabiskan kapasitas disk server.
+=Akar masalah (root cause) tidak pernah diselidiki dan diatasi, sehingga insiden yang sama akan terus berulang di masa depan dan menyebabkan downtime akumulatif.
+#Benar! Menggunakan workaround (seperti restart) tanpa meneruskannya ke proses Problem Management untuk mencari Root Cause Analysis (RCA) berarti organisasi menerima risiko bahwa kegagalan sistem tersebut akan terjadi berulang-ulang tanpa perbaikan permanen.
+~Pengguna bisnis tidak akan percaya lagi pada kemampuan departemen TI.
+#Salah. Meskipun ini dampak tidak langsung (reputasi), risiko operasional utamanya adalah kegagalan sistem yang terus berulang tanpa mitigasi.
+}
+
+::Domain 4 - 30::
+Teknik analisis akar masalah (Root Cause Analysis) yang menggunakan diagram visual untuk memetakan hubungan sebab-akibat dari sebuah kegagalan sistem operasional ke dalam kategori-kategori (seperti manusia, metode, mesin) disebut:
+{
+~Pareto Chart
+#Salah. Pareto (Aturan 80/20) digunakan untuk mengidentifikasi masalah mana yang paling sering terjadi (frekuensi).
+=Fishbone Diagram (Ishikawa Diagram)
+#Benar! Diagram Tulang Ikan (Fishbone/Ishikawa) adalah alat visual yang sangat efektif dalam Problem Management untuk melakukan sesi brainstorming dan mengkategorikan berbagai potensi penyebab dari sebuah insiden operasional TI.
+~Gantt Chart
+#Salah. Gantt chart digunakan untuk melacak jadwal manajemen proyek.
+~PERT Chart
+#Salah. PERT digunakan untuk memetakan ketergantungan tugas dan jalur kritis proyek.
+}
+
+::Domain 4 - 31::
+Sebuah proses operasional batch akuntansi dibatalkan (aborted) di tengah malam karena file input mengalami korupsi data. Untuk mencegah kegagalan beruntun pada modul lain, sistem otomatis menghentikan proses selanjutnya. Mekanisme ini disebut sebagai:
+{
+~Spooling
+#Salah. Spooling adalah menyimpan data sementara ke buffer (seperti saat mencetak dokumen).
+~Deadlock
+#Salah. Deadlock adalah kebuntuan saat dua proses saling menunggu sumber daya.
+=Exception Handling / Error Trapping
+#Benar! Penanganan pengecualian (Exception Handling) adalah mekanisme pemrograman operasional yang mendeteksi kesalahan (error), menghentikan proses agar tidak merusak data lain, dan biasanya mencatat kejadian tersebut ke dalam log untuk diinvestigasi.
+~Paging
+#Salah. Paging adalah teknik manajemen memori sistem operasi.
+}
+
+::Domain 4 - 32::
+Dalam operasional basis data, kondisi di mana dua transaksi saling menunggu satu sama lain untuk melepaskan kunci (lock) pada baris data, sehingga kedua transaksi tersebut berhenti (hang) selamanya tanpa dapat diselesaikan, disebut:
+{
+~Data Normalization
+#Salah. Normalisasi adalah teknik desain database relasional.
+~Spooling
+#Salah. Menyimpan data ke buffer antrean perangkat antarmuka.
+=Deadlock
+#Benar! Deadlock (kebuntuan) terjadi ketika Transaksi A mengunci Tabel 1 dan butuh Tabel 2, sementara Transaksi B mengunci Tabel 2 dan butuh Tabel 1. DBMS biasanya mendeteksi hal ini dan harus membunuh (kill/rollback) salah satu transaksi agar yang lain bisa berjalan.
+~Commitment
+#Salah. Commit adalah proses menyimpan transaksi secara permanen.
+}
+
+::Domain 4 - 33::
+Mekanisme jaringan operasional yang digunakan untuk memprioritaskan jenis lalu lintas tertentu (misalnya, memberikan prioritas bandwidth pada komunikasi Voice over IP / VoIP dibandingkan dengan unduhan file biasa) agar tidak terjadi jeda panggilan (latency/jitter) disebut:
+{
+~Network Address Translation (NAT)
+#Salah. NAT mengubah alamat IP privat menjadi publik untuk akses internet.
+~Virtual Private Network (VPN)
+#Salah. VPN mengamankan lalu lintas data melalui enkripsi tunneling.
+=Quality of Service (QoS)
+#Benar! Quality of Service (QoS) adalah teknologi manajemen jaringan yang memungkinkan administrator memprioritaskan paket data dari aplikasi kritis (seperti suara atau video) agar tetap lancar meskipun jaringan sedang mengalami kemacetan lalu lintas (congestion).
+~Demilitarized Zone (DMZ)
+#Salah. DMZ adalah sub-jaringan terisolasi untuk keamanan layanan publik.
+}
+
+::Domain 4 - 34::
+Dalam arsitektur jaringan modern, pendekatan yang memisahkan "Control Plane" (otak pengambil keputusan routing) dari "Data Plane" (perangkat keras yang meneruskan paket) menjadi sebuah pengontrol logis terpusat berbasis perangkat lunak dikenal sebagai:
+{
+~Virtual Local Area Network (VLAN)
+#Salah. VLAN membagi jaringan fisik menjadi segmen logis, tetapi tidak memisahkan control plane secara arsitektural di tingkat enterprise.
+=Software-Defined Networking (SDN)
+#Benar! SDN adalah arsitektur di mana kontrol jaringan dilepaskan dari perangkat keras fisik (router/switch) dan dipusatkan ke pengontrol perangkat lunak, memungkinkan provisioning, manajemen, dan keamanan jaringan dikendalikan secara sangat dinamis melalui API.
+~Multiprotocol Label Switching (MPLS)
+#Salah. MPLS adalah teknik routing untuk mempercepat aliran lalu lintas di jaringan telekomunikasi yang besar.
+~Intrusion Prevention System (IPS)
+#Salah. IPS adalah sistem keamanan detektif/preventif untuk mencegah ancaman siber.
+}
+
+::Domain 4 - 35::
+Kebijakan Retensi Data (Data Retention Policy) menetapkan bahwa email operasional hanya disimpan selama 3 tahun. Apa risiko kepatuhan (compliance risk) jika administrator basis data memilih untuk tidak pernah menghapus arsip email tersebut secara permanen?
+{
+~Biaya penyimpanan hard disk akan menurun.
+#Salah. Biaya penyimpanan akan meningkat, bukan menurun, tetapi ini risiko finansial operasional, bukan kepatuhan.
+~Waktu yang dibutuhkan untuk melakukan pencadangan harian (backup) menjadi lebih cepat.
+#Salah. Waktu backup akan semakin lama karena volume data terus membengkak.
+=Organisasi dapat dikenakan sanksi denda privasi dan diwajibkan menyerahkan data yang memberatkan selama proses litigasi hukum (e-discovery) yang seharusnya sudah boleh dihancurkan secara legal.
+#Benar! Menyimpan data lebih lama dari yang dipersyaratkan oleh kebijakan retensi berarti organisasi meningkatkan eksposurnya. Jika terjadi tuntutan hukum, semua data yang *masih ada* (meski usianya 10 tahun) wajib diserahkan, padahal secara hukum boleh dihancurkan di tahun ke-3.
+~Organisasi akan kehilangan semua data keuangannya.
+#Salah. Menyimpan terlalu lama tidak menyebabkan data hilang, melainkan memunculkan risiko penemuan data yang tidak diinginkan.
+}
+
+::Domain 4 - 36::
+Perbedaan utama antara aktivitas "Data Backup" (Pencadangan Data) dan "Data Archiving" (Pengarsipan Data) dalam operasional TI adalah:
+{
+~Backup dilakukan ke pita magnetik, sedangkan archiving selalu dilakukan ke cloud.
+#Salah. Media penyimpanan tidak menentukan definisi dari backup atau archiving.
+=Backup menyimpan salinan data operasional aktif untuk pemulihan cepat setelah terjadi kerusakan, sedangkan archiving memindahkan data historis pasif yang sudah tidak aktif dari sistem utama ke penyimpanan jangka panjang untuk tujuan kepatuhan/sejarah.
+#Benar! Pencadangan (Backup) adalah untuk pemulihan bencana sistem produksi (recovery). Pengarsipan (Archiving) adalah memindahkan data yang sudah "dingin" (tidak digunakan operasional harian) keluar dari database utama agar kinerja sistem tetap cepat, dan menyimpannya demi regulasi hukum.
+~Backup hanya mencadangkan sistem operasi, sedangkan archiving mengarsipkan file pengguna.
+#Salah. Backup mencadangkan keseluruhan data dan sistem yang penting.
+~Backup dilakukan setahun sekali, sedangkan archiving dilakukan setiap hari.
+#Salah. Sebaliknya; backup umumnya harian, sedangkan archiving bisa bulanan atau tahunan.
+}
+
+::Domain 4 - 37::
+Seorang auditor sedang meninjau operasional Service Desk. Praktik yang dikenal dengan istilah "Shift-Left" dalam ITSM merujuk pada inisiatif untuk:
+{
+~Memindahkan seluruh staf Service Desk untuk bekerja pada shift malam hari.
+#Salah. Shift-Left bukan tentang rotasi jadwal kerja shift malam.
+=Memindahkan penyelesaian masalah ke garis depan sedekat mungkin dengan pengguna, seperti menggunakan portal self-service (mandiri) atau memberikan dokumentasi resolusi agar staf Tier 1 dapat memecahkan masalah tanpa eskalasi ke Tier 2/3.
+#Benar! Konsep "Shift-Left" adalah menggeser resolusi teknis ke arah "kiri" (ke level yang lebih rendah/murah). Ini memberdayakan pengguna (self-help) atau staf meja layanan tingkat pertama untuk memecahkan masalah secara langsung, mempercepat waktu penyelesaian dan menghemat biaya tenaga ahli senior.
+~Mengubah orientasi menu aplikasi dari sisi kanan layar ke sisi kiri layar.
+#Salah. Ini adalah urusan desain User Interface (UI).
+~Mengalihdayakan (outsource) operasional pusat data ke vendor eksternal.
+#Salah. Outsourcing bukan pengertian dari Shift-Left.
+}
+
+::Domain 4 - 38::
+Pada saat meninjau proses antar-muka (Interface Processing) antara Sistem HR dan Sistem Penggajian, IS Auditor menemukan bahwa record dibongkar ke dalam flat file dan ditransmisikan. Pengendalian operasional mana yang PALING TEPAT untuk memverifikasi bahwa seluruh record berhasil ditransfer utuh tanpa hilang?
+{
+~Pengecekan Tipe Data (Data Type Checks) di sistem penggajian.
+#Salah. Ini hanya memverifikasi bahwa format (huruf/angka) sudah benar, bukan kelengkapan jumlah baris.
+=Rekonsiliasi total kontrol (Control Totals) seperti Record Count atau Hash Totals antara file yang dikirim oleh HR and file yang diterima oleh Penggajian.
+#Benar! Saat mentransmisikan data dari satu sistem ke sistem lain, menjumlahkan baris (record count) atau membuat total hash di sistem sumber lalu membandingkannya dengan perhitungan di sistem tujuan adalah kontrol kelengkapan (completeness) yang paling solid.
+~Enkripsi data file selama proses transmisi (Data in Transit).
+#Salah. Enkripsi memastikan kerahasiaan, namun tidak mendeteksi jika ada lima baris yang terputus atau hilang di tengah transmisi.
+~Melakukan pemindaian virus (antivirus scan) pada flat file sebelum diproses.
+#Salah. Antivirus memitigasi malware, bukan memvalidasi kelengkapan jumlah baris transaksi.
+}
+
+::Domain 4 - 39::
+Dalam sebuah lingkungan operasional TI berisiko tinggi, terdapat prinsip bahwa administrator yang mengoperasikan jadwal dan sistem komputer produksi (Computer Operator) tidak boleh diizinkan untuk:
+{
+~Menjalankan skrip pencadangan (backup) data harian.
+#Salah. Ini adalah salah satu tugas utama dari Operator Komputer.
+~Memonitor pemanfaatan memori dan CPU server.
+#Salah. Pemantauan infrastruktur juga merupakan tugas operasional.
+=Mengubah, memperbaiki, atau memiliki akses tulis (write access) ke kode sumber program (source code).
+#Benar! Sesuai prinsip Pemisahan Tugas (SoD), Operator tidak boleh menjadi Programmer. Jika operator memiliki akses ke kode sumber, mereka bisa memodifikasi kode secara diam-diam saat menjalankan operasional sistem tanpa terdeteksi, yang berpotensi memicu kecurangan (fraud).
+~Membaca dokumentasi panduan operasional (Runbooks).
+#Salah. Operator justru sangat diwajibkan membaca runbooks (panduan eksekusi harian).
+}
+
+::Domain 4 - 40::
+Sebuah peringatan (alert) keamanan jaringan muncul ratusan kali per hari karena kesalahan konfigurasi ambang batas (threshold), menyebabkan staf operasional kelelahan dan akhirnya mengabaikan peringatan tersebut. Risiko operasional di mana insiden kritis yang sebenarnya terlewatkan akibat terlalu banyak alarm palsu disebut:
+{
+~Denial of Service (DoS)
+#Salah. DoS adalah serangan dari luar yang melumpuhkan sistem, bukan kelelahan psikologis operasional.
+~Zero-day Exploit
+#Salah. Ini adalah serangan menggunakan kerentanan yang belum diketahui vendor.
+=Alert Fatigue (Kelelahan Peringatan)
+#Benar! Alert fatigue terjadi ketika sistem pemantauan (seperti SIEM atau IDS) membanjiri operator dengan terlalu banyak informasi atau false positives. Akibatnya, operator menjadi kebal (desensitized) dan berpotensi besar mengabaikan peringatan yang benar-benar menandakan intrusi nyata.
+~Social Engineering
+#Salah. Ini adalah manipulasi psikologis dari penyerang, bukan kelelahan alarm sistem.
+}
+
+::Domain 4 - 41::
+IS Auditor mengevaluasi praktik "Release Management" organisasi. Ketika sebuah patch keamanan baru didorong (deployed) ke server produksi dan menyebabkan kerusakan sistem yang parah, apa fungsi langsung dari prosedur rilis yang seharusnya diterapkan seketika?
+{
+~Incident Management untuk membuat laporan RCA (Root Cause Analysis).
+#Salah. RCA (Root cause) dilakukan oleh Problem Management nanti, bukan seketika saat rilis gagal.
+=Menjalankan Rencana Mundur (Rollback / Backout Plan) untuk memulihkan sistem kembali ke versi stabil sebelumnya secara instan.
+#Benar! Jika peluncuran/rilis baru merusak operasi produksi, kontrol manajemen rilis menetapkan bahwa tim harus segera menghentikan peluncuran dan mengeksekusi Rollback Plan yang telah disiapkan untuk meminimalkan durasi kegagalan layanan bisnis.
+~Melakukan wawancara ulang dengan vendor pembuat patch.
+#Salah. Wawancara tidak akan mengembalikan fungsi operasional bisnis yang sedang terhenti.
+~Menghidupkan generator cadangan pusat data (UPS).
+#Salah. Kegagalan rilis perangkat lunak tidak berkaitan dengan pemadaman listrik fisik.
+}
+
+::Domain 4 - 42::
+Dalam model komputasi awan (Cloud Computing), jika organisasi membeli layanan "Infrastructure as a Service (IaaS)", maka pembaruan (patching) Sistem Operasi (Operating System) dari mesin virtual yang disewa merupakan tanggung jawab:
+{
+~Penyedia Layanan Cloud (Cloud Provider) sepenuhnya.
+#Salah. Pada model IaaS, penyedia cloud hanya mengelola perangkat keras fisik dan lapisan hypervisor/virtualisasi.
+=Organisasi Pelanggan (Cloud Consumer) sepenuhnya.
+#Benar! Dalam model IaaS (seperti Amazon EC2 atau Google Compute Engine), pelanggan bertanggung jawab atas segala sesuatu yang berada di atas lapisan virtualisasi, termasuk menginstal, mengonfigurasi, mengamankan, dan melakukan patching secara rutin pada Sistem Operasi.
+~Pihak Ketiga independen.
+#Salah. Tidak ada tanggung jawab inheren pihak ketiga independen dalam pengelolaan operasional dasar.
+~Tanggung jawab bersama, vendor yang mengunduh dan pelanggan yang menginstal.
+#Salah. Batas tanggung jawab pada IaaS sangat jelas: OS dikelola 100% oleh pelanggan.
+}
+
+::Domain 4 - 43::
+Sebuah proses operasional memantau waktu respons (response time) dari aplikasi web pelanggan. Jika rata-rata waktu respons melebihi 3 detik, server tambahan secara otomatis dinyalakan (provisioned) untuk menangani beban. Fitur ini merupakan karakteristik dari:
+{
+~High Availability (HA)
+#Salah. HA mengacu pada desain toleransi kesalahan untuk memastikan tidak ada downtime saat satu server mati.
+~Disaster Recovery (DR)
+#Salah. DR menangani pemulihan dari bencana katastropik yang melumpuhkan data center.
+=Scalability / Elasticity (Skalabilitas / Elastisitas)
+#Benar! Skalabilitas atau Elastisitas (biasa di cloud computing sebagai Auto-Scaling) adalah kemampuan infrastruktur TI untuk secara dinamis dan otomatis menambah atau mengurangi sumber daya (seperti server) sebanding dengan peningkatan atau penurunan beban kerja operasional saat itu.
+~Network Segmentation
+#Salah. Segmentasi adalah memecah jaringan demi keamanan dan isolasi (VLAN).
+}
+
+::Domain 4 - 44::
+Database Administrator (DBA) perusahaan menggunakan alat administratif yang memungkinkannya masuk ke basis data dengan hak istimewa superuser (root/sysadmin). Apa kontrol operasional PALING KUAT yang dapat diterapkan IS Auditor untuk memastikan DBA tidak melakukan manipulasi data rahasia?
+{
+~Mewajibkan DBA mengganti kata sandi setiap 30 hari.
+#Salah. Penggantian kata sandi mengamankan akses dari orang lain, namun tidak menghentikan DBA yang sah untuk melakukan fraud di dalam sistem.
+~Memastikan DBA memiliki latar belakang teknis (sertifikasi) yang sesuai.
+#Salah. Sertifikasi memastikan kompetensi, bukan integritas atau kontrol perilaku.
+=Mengimplementasikan perangkat lunak Database Activity Monitoring (DAM) yang secara otomatis mencatat dan memberikan peringatan (alert) atas aktivitas query dari akun berhak istimewa ke tim keamanan yang independen.
+#Benar! Karena DBA adalah superuser yang bisa membypass kontrol level aplikasi, kontrol kompensasi yang paling kuat adalah Pemantauan Aktivitas Basis Data (DAM) yang tidak dapat dimatikan oleh DBA, dan hasil log-nya dipantau oleh departemen independen (seperti InfoSec).
+~Menyimpan kunci ruang server (data center) di bawah kendali satpam.
+#Salah. Manipulasi data oleh DBA hampir selalu dilakukan dari jarak jauh (remote desktop/jaringan), tidak harus masuk ke ruang server secara fisik.
+}
+
+::Domain 4 - 45::
+Manakah dari aktivitas berikut yang merupakan tugas administratif yang seharusnya dijalankan oleh spesialis "Quality Assurance (QA)" operasional, bukan oleh pengembang (developer)?
+{
+~Mengubah skema basis data produksi untuk mengakomodasi tabel baru.
+#Salah. Ini adalah tugas DBA (Database Administrator).
+~Menulis kode program untuk memperbaiki bug yang ditemukan oleh pengguna akhir.
+#Salah. Menulis dan memperbaiki kode program secara definitif adalah tugas developer.
+=Menyusun rencana pengujian (test plan), melakukan black-box testing pada fitur yang baru dirilis, dan mendokumentasikan cacat (defect logging).
+#Benar! Sesuai prinsip pemisahan tugas, tim QA bertugas melakukan verifikasi independen terhadap perangkat lunak melalui perencanaan pengujian, eksekusi tes (tanpa melihat kode/black-box), dan pencatatan masalah untuk dikembalikan kepada pengembang.
+~Menerapkan paket aplikasi (deployment) ke server produksi.
+#Salah. Ini adalah fungsi dari Manajemen Rilis/Operasi (Release Management/IT Ops).
+}
+
+::Domain 4 - 46::
+Metode mana yang paling memadai bagi manajemen untuk mengevaluasi secara operasional apakah perangkat keras warisan (legacy hardware) masih hemat biaya untuk dipertahankan atau sebaiknya diganti dengan yang baru?
+{
+~Menggunakan tarif pajak depresiasi standar pemerintah.
+#Salah. Depresiasi pajak adalah perhitungan buku finansial, tidak mencerminkan efisiensi operasional atau biaya pemeliharaan di lapangan.
+=Menghitung dan membandingkan Total Cost of Ownership (TCO) perangkat keras lama, termasuk lonjakan biaya pemeliharaan dan konsumsi daya, terhadap biaya pembelian dan pemeliharaan perangkat baru.
+#Benar! Evaluasi perangkat keras terbaik menggunakan Total Cost of Ownership (TCO), yang menjumlahkan tidak hanya nilai buku/harga perangkat, tetapi juga biaya pemeliharaan, konsumsi energi, suku cadang, dan biaya dukungan yang biasanya meroket pada perangkat usang.
+~Menunggu sampai perangkat keras tersebut mati dan tidak bisa diperbaiki lagi.
+#Salah. Menunggu perangkat keras usang mati di lingkungan produksi akan membahayakan kelangsungan bisnis (Run-to-Failure method tidak disarankan untuk perangkat kritis).
+~Melakukan pemindaian kerentanan port jaringan (vulnerability port scan).
+#Salah. Pemindaian port menilai risiko keamanan siber, bukan evaluasi efisiensi biaya penggantian aset.
+}
+
+::Domain 4 - 47::
+Dalam manajemen pusat data (Data Center Management), sistem pemantauan lingkungan mencatat suhu operasional yang sangat tinggi di salah satu lorong rak server (Hot Aisle). Langkah operasional apa yang umumnya dirancang untuk mengatur aliran udara dan mendinginkan ruang server secara efisien?
+{
+~Memasang kipas tambahan langsung pada motherboard setiap server.
+#Salah. Itu memodifikasi perangkat keras dan tidak menyelesaikan suhu lingkungan ruang server.
+~Meninggikan tegangan dari Uninterruptible Power Supply (UPS).
+#Salah. Tegangan daya tidak menurunkan suhu, justru dapat merusak peralatan.
+=Menggunakan desain tata letak lantai layang (Raised Floor) dan isolasi Lorong Panas/Lorong Dingin (Hot Aisle/Cold Aisle Containment).
+#Benar! Tata letak udara HVAC standar di pusat data enterprise adalah desain Hot Aisle/Cold Aisle, di mana udara dingin diembuskan melalui lantai layang ke depan server (Cold Aisle), dan udara panas knalpot dibuang ke belakang (Hot Aisle) untuk disedot kembali, menjaga efisiensi termal.
+~Mengurangi kecepatan pemrosesan CPU (Underclocking) pada siang hari.
+#Salah. Memperlambat kinerja bisnis demi suhu adalah solusi yang buruk bagi operasional TI skala besar.
+}
+
+::Domain 4 - 48::
+Organisasi Anda memiliki aplikasi berbasis web yang dihosting secara internal. Untuk mencegah peretas (hacker) mengeksploitasi kerentanan protokol lapisan aplikasi spesifik seperti serangan SQL Injection (SQLi) dan Cross-Site Scripting (XSS), perangkat infrastruktur apa yang secara khusus harus dipasang di area DMZ?
+{
+~Network Firewall konvensional (Stateful Inspection)
+#Salah. Firewall jaringan biasa umumnya membiarkan port 80/443 terbuka, ia tidak menganalisis isi payload protokol web untuk mencari injeksi.
+~Virtual Private Network (VPN) Concentrator
+#Salah. VPN mengamankan komunikasi pekerja jarak jauh, tidak menginspeksi serangan SQLi ke web publik.
+=Web Application Firewall (WAF)
+#Benar! Berbeda dengan firewall standar, WAF secara khusus beroperasi pada Lapisan 7 (Application Layer) untuk menganalisis isi dari lalu lintas HTTP/HTTPS dan memblokir muatan berbahaya yang ditargetkan pada aplikasi web (seperti SQLi, XSS, dan direktori traversal).
+~Load Balancer
+#Salah. Load balancer mendistribusikan lalu lintas secara merata antar server, bukan menahan serangan injeksi kode (kecuali memiliki modul WAF terintegrasi).
+}
+
+::Domain 4 - 49::
+Dalam manajemen kinerja jaringan (Network Performance Management), alat penganalisa sniffer jaringan menemukan peningkatan jumlah "Packet Loss" dan "Retransmission" secara substansial. Dampak paling langsung pada pengalaman pengguna akhir akibat kondisi operasional ini adalah:
+{
+~Kata sandi pengguna menjadi lebih mudah diretas oleh penyerang.
+#Salah. Packet loss memengaruhi ketersediaan dan kinerja transmisi, bukan melemahkan kriptografi kata sandi.
+~Seluruh perangkat keras komputer akan mengalami panas berlebih (overheating).
+#Salah. Proses transmisi ulang tidak membebani perangkat keras komputer (CPU) hingga tingkat overheating ekstrim.
+=Terjadinya kelambatan aplikasi (latency yang tinggi) dan koneksi internet yang terasa sangat lambat (sluggish response times) karena sistem secara otomatis harus mengirim ulang data yang hilang.
+#Benar! Jika paket data hilang di jalan (packet loss), protokol seperti TCP akan meminta pengiriman ulang (retransmission). Proses pengiriman ulang ini memakan waktu bolak-balik ekstra, yang secara langsung dirasakan pengguna sebagai kelambatan jaringan (latency).
+~Alamat IP dari perangkat pengguna berubah secara otomatis.
+#Salah. Perubahan IP diatur oleh server DHCP, tidak dipicu oleh paket data yang hilang.
+}
+
+::Domain 4 - 50::
+Seorang IS Auditor menilai proses "End-of-Life" (EOL) atau pemensiunan perangkat keras. Terdapat banyak server yang masih tersambung daya di rak pusat data meskipun aplikasi yang berjalan di dalamnya telah dinonaktifkan setahun lalu (sering disebut "Zombie Servers"). Apa risiko operasional dan keamanan utama dari fenomena ini?
+{
+~Server tersebut akan secara otomatis memulai serangan DDoS ke jaringan eksternal.
+#Salah. Server yang diabaikan tidak secara magis menjadi penyerang kecuali ia lebih dulu terinfeksi botnet.
+~Server tersebut akan otomatis menghapus file log audit keamanan di server lain.
+#Salah. Zombie server adalah server mati/idle, tidak mengambil tindakan otomatis menghapus log eksternal.
+=Mengkonsumsi ruang fisik, daya listrik, dan pendingin (HVAC) yang mahal tanpa memberikan nilai bisnis (pemborosan operasional), serta berisiko menjadi celah keamanan karena OS-nya tidak lagi menerima tambalan pembaruan (unpatched).
+#Benar! "Zombie servers" sangat merugikan operasi TI karena mereka memboroskan daya listrik dan sumber daya lingkungan data center. Lebih buruk lagi, karena terlupakan, mereka jarang diperbarui (patched) sehingga menciptakan kerentanan keamanan yang terbuka bagi jaringan internal perusahaan.
+~Pihak vendor perangkat keras akan mendenda perusahaan karena menyimpan barang terlalu lama.
+#Salah. Setelah perangkat keras dibeli, vendor tidak mengatur lama ketersimpanannya.
+}
+
+::Domain 4 - 51::
+Dalam proses penyusunan Rencana Kelangsungan Bisnis (BCP), apa keluaran (output) UTAMA dari fase Business Impact Analysis (BIA)?
+{
+~Daftar seluruh perangkat keras dan perangkat lunak yang digunakan oleh organisasi.
+#Salah. Ini adalah inventaris aset TI, bukan output utama BIA.
+~Strategi teknis untuk melakukan pencadangan data ke cloud.
+#Salah. Strategi teknis pencadangan ditentukan setelah BIA selesai.
+=Identifikasi proses bisnis yang kritis, penetapan Maximum Tolerable Downtime (MTD), serta target RTO dan RPO.
+#Benar! Tujuan utama dan output dari BIA adalah memahami dampak dari gangguan, mengidentifikasi fungsi bisnis yang paling kritis, dan menetapkan parameter pemulihan dasar (MTD, RTO, dan RPO).
+~Penunjukan vendor pihak ketiga untuk menyediakan fasilitas situs cadangan.
+#Salah. Pemilihan vendor dilakukan pada fase pengembangan strategi DRP.
+}
+
+::Domain 4 - 52::
+Tim Respons Insiden (Incident Response Team) baru saja mengonfirmasi bahwa sebuah server web telah disusupi oleh peretas. Berdasarkan siklus hidup respons insiden, langkah yang harus dilakukan SEGERA setelah identifikasi ini adalah:
+{
+~Eradication (Pemberantasan)
+#Salah. Pemberantasan dilakukan setelah penahanan (containment) berhasil diimplementasikan.
+~Recovery (Pemulihan)
+#Salah. Pemulihan ke operasi normal dilakukan setelah ancaman diberantas.
+=Containment (Penahanan)
+#Benar! Setelah insiden teridentifikasi, langkah paling mendesak adalah Penahanan (Containment) untuk membatasi kerusakan dan mencegah penyebaran insiden ke sistem atau jaringan lain (misalnya dengan mengisolasi server dari jaringan).
+~Lessons Learned (Pelajaran yang Dipetik)
+#Salah. Ini adalah langkah terakhir setelah insiden selesai ditangani.
+}
+
+::Domain 4 - 53::
+Sebuah perusahaan ingin melakukan pengujian Rencana Pemulihan Bencana (DRP) untuk memastikan semua staf memahami peran mereka, namun tanpa menimbulkan risiko gangguan pada operasional produksi sehari-hari. Jenis pengujian apa yang paling sesuai?
+{
+~Full Interruption Test
+#Salah. Pengujian ini menghentikan operasi produksi secara nyata dan sangat berisiko.
+~Parallel Test
+#Salah. Parallel test memakan banyak sumber daya karena menjalankan sistem cadangan bersamaan dengan sistem produksi.
+=Tabletop Exercise / Structured Walkthrough
+#Benar! Latihan simulasi di atas meja (tabletop exercise) melibatkan anggota tim berkumpul dan membahas skenario bencana secara lisan atau langkah demi langkah sesuai dokumen, sehingga sangat aman bagi produksi namun efektif untuk validasi peran.
+~Penetration Test
+#Salah. Ini adalah uji keamanan siber, bukan uji prosedur pemulihan bencana.
+}
+
+::Domain 4 - 54::
+IS Auditor mengevaluasi lokasi fasilitas penyimpanan cadangan di luar lokasi (offsite backup storage). Faktor apa yang PALING PENTING untuk dipertimbangkan dalam memilih lokasi tersebut?
+{
+~Lokasi offsite harus berada di gedung yang sama tetapi di lantai yang berbeda.
+#Salah. Ini sangat berisiko jika gedung tersebut mengalami bencana fisik (seperti kebakaran).
+~Lokasi offsite harus disediakan oleh vendor yang sama dengan penyedia internet perusahaan.
+#Salah. Tidak ada keharusan teknis atau tata kelola untuk hal ini.
+=Lokasi offsite harus cukup jauh agar tidak terkena dampak dari peristiwa bencana (alam atau regional) yang sama yang mungkin melumpuhkan fasilitas utama.
+#Benar! Jarak geografis adalah kunci. Lokasi penyimpanan harus terhindar dari profil risiko lingkungan yang sama (misal banjir, gempa bumi, atau pemadaman listrik kota) yang dapat melanda pusat data utama.
+~Lokasi offsite harus menggunakan sistem operasi yang berbeda dari pusat data utama.
+#Salah. Sistem operasi penyimpanan tidak harus berbeda, asalkan kompatibel untuk pemulihan.
+}
+
+::Domain 4 - 55::
+Sebuah situs alternatif untuk pemulihan bencana (DR site) hanya menyediakan ruang fisik, daya listrik, kondisi lingkungan (HVAC), dan koneksi jaringan, namun TIDAK dilengkapi dengan perangkat keras server komputer atau data. Ini adalah deskripsi dari:
+{
+~Hot Site
+#Salah. Hot site memiliki perangkat keras dan data yang disinkronkan secara real-time.
+~Warm Site
+#Salah. Warm site memiliki beberapa perangkat keras namun datanya mungkin belum yang terbaru.
+=Cold Site
+#Benar! Cold site adalah fasilitas kosong yang siap digunakan. Jika terjadi bencana, organisasi harus membawa, menginstal perangkat keras, dan memulihkan data sendiri, yang membuat RTO-nya sangat panjang namun biayanya paling murah.
+~Mirrored Site
+#Salah. Ini adalah tingkat tertinggi dari Hot Site dengan redundansi penuh.
+}
+
+::Domain 4 - 56::
+Dalam metrik kelangsungan bisnis, nilai Recovery Point Objective (RPO) berbanding lurus dengan parameter operasional TI apa?
+{
+~Waktu yang dibutuhkan untuk teknisi tiba di pusat data.
+#Salah. Ini berkaitan dengan respons SLA staf.
+=Frekuensi atau siklus waktu pelaksanaan pencadangan (backup) data.
+#Benar! RPO menentukan berapa banyak data (dalam hitungan waktu) yang boleh hilang. Jika RPO adalah 4 jam, maka operasional TI harus menjadwalkan siklus pencadangan setidaknya setiap 4 jam sekali.
+~Kecepatan pemrosesan unit CPU pada server cadangan.
+#Salah. CPU memengaruhi kecepatan aplikasi, bukan toleransi kehilangan data historis.
+~Kapasitas total bandwidth internet organisasi.
+#Salah. Bandwidth membantu kecepatan transfer, tetapi frekuensi backup-lah yang menentukan tercapainya RPO.
+}
+
+::Domain 4 - 57::
+Saat meninjau Rencana Kelangsungan Bisnis (BCP), IS Auditor menemukan bahwa rencana tersebut belum diperbarui selama tiga tahun. Risiko operasional TERBESAR dari temuan ini adalah:
+{
+~Organisasi akan dikenakan denda oleh vendor perangkat keras.
+#Salah. Vendor tidak mendenda klien karena dokumen internal yang kadaluarsa.
+~Pusat data utama akan mengalami pemadaman listrik.
+#Salah. BCP yang usang tidak menyebabkan pemadaman fisik.
+=Prosedur pemulihan mungkin tidak lagi relevan dengan arsitektur sistem saat ini, sehingga rencana tersebut kemungkinan besar akan gagal saat bencana sungguhan terjadi.
+#Benar! Sistem TI, proses bisnis, dan personel terus berubah. BCP yang tidak dipelihara (diperbarui dan diuji) kemungkinan besar akan mengandalkan prosedur, kontak, atau teknologi yang sudah usang, menyebabkan kegagalan pemulihan di saat kritis.
+~Auditor internal harus menulis ulang dokumen tersebut secara mandiri.
+#Salah. Auditor tidak menulis BCP; itu melanggar independensi.
+}
+
+::Domain 4 - 58::
+Mekanisme "High Availability" (Ketersediaan Tinggi) manakah yang melibatkan dua atau lebih server yang secara aktif memproses transaksi secara bersamaan, dan jika satu gagal, beban kerjanya langsung didistribusikan ke server yang tersisa?
+{
+~Active-Passive Clustering
+#Salah. Dalam mode aktif-pasif, satu server siaga (standby) dan tidak memproses transaksi sampai server aktif mati.
+~Cold Standby Server
+#Salah. Server ini mati dan harus dihidupkan manual.
+=Active-Active Clustering
+#Benar! Dalam kluster aktif-aktif, semua simpul (nodes) dalam kluster tersebut beroperasi secara paralel untuk menyeimbangkan beban. Jika salah satu node gagal, node lain yang sudah berjalan akan mengambil alih beban tanpa ada interupsi inisialisasi.
+~Data Archiving
+#Salah. Ini adalah penyimpanan data historis, bukan mekanisme server komputasi.
+}
+
+::Domain 4 - 59::
+Metode replikasi data ke situs pemulihan bencana dapat dilakukan secara sinkron (synchronous) atau asinkron (asynchronous). Kendala teknis UTAMA yang membatasi penggunaan replikasi sinkron adalah:
+{
+~Perbedaan zona waktu secara logis pada sistem operasi.
+#Salah. Sinkronisasi waktu jaringan (NTP) dapat mengatasi ini.
+~Jenis perangkat keras CPU yang berbeda antara situs utama dan cadangan.
+#Salah. Replikasi data di tingkat penyimpanan sering tidak bergantung pada merek CPU.
+=Jarak geografis (latensi jaringan) antara situs utama dan situs cadangan.
+#Benar! Replikasi sinkron mengharuskan setiap transaksi ditulis ke situs utama dan situs cadangan sebelum transaksi dikonfirmasi selesai. Jika jaraknya terlalu jauh, latensi jaringan akan sangat memperlambat respons sistem produksi.
+~Hanya dapat digunakan untuk data yang tidak terenkripsi.
+#Salah. Data terenkripsi tetap dapat direplikasi.
+}
+
+::Domain 4 - 60::
+Dalam manajemen keamanan fasilitas pusat data operasional, fungsi utama dari sistem "Mantrap" adalah:
+{
+~Menjebak virus komputer agar tidak masuk ke segmen jaringan lain.
+#Salah. Ini adalah konsep honeypot pada jaringan, bukan mantrap.
+~Memadamkan api menggunakan gas pencekik oksigen secara otomatis.
+#Salah. Ini adalah fungsi dari sistem pencegah kebakaran (Fire Suppression System).
+=Mencegah akses mengekor (tailgating/piggybacking) dengan memastikan hanya satu orang yang diotorisasi yang dapat melewati dua pintu keamanan yang saling terkunci (interlocking doors) pada satu waktu.
+#Benar! Mantrap adalah kontrol keamanan fisik ruang ganda. Pintu pertama harus ditutup sebelum pintu kedua dapat dibuka, sehingga mencegah orang yang tidak berwenang masuk secara diam-diam mengikuti personel yang sah.
+~Mengidentifikasi sidik jari staf melalui pemindai biometrik tunggal.
+#Salah. Mantrap menggunakan pintu fisik untuk kontrol alur, sementara biometrik hanyalah salah satu cara otentikasinya.
+}
+
+::Domain 4 - 61::
+IS Auditor meninjau kebijakan "Telecommuting" (Bekerja dari Rumah) yang diterapkan sebagai bagian dari strategi kelangsungan bisnis alternatif selama pandemi. Kontrol jaringan mana yang PALING krusial untuk melindungi data perusahaan dalam skenario ini?
+{
+~Mewajibkan penggunaan kabel LAN di rumah alih-alih Wi-Fi.
+#Salah. Sulit dipaksakan secara logistik dan tidak melindungi data di internet publik.
+~Mematikan fungsi Bluetooth di semua laptop perusahaan.
+#Salah. Baik untuk keamanan perangkat, namun bukan kontrol jaringan krusial untuk koneksi jarak jauh.
+=Mewajibkan semua koneksi jarak jauh menggunakan Virtual Private Network (VPN) dengan Autentikasi Multi-Faktor (MFA).
+#Benar! Saat karyawan bekerja di luar jaringan perusahaan yang aman (misalnya dari jaringan rumah atau kafe), VPN menciptakan terowongan terenkripsi untuk melindungi data in transit, dan MFA mencegah peretas masuk meskipun mereka mencuri kata sandi karyawan.
+~Mengirimkan data perusahaan dalam bentuk flash disk terenkripsi via pos.
+#Salah. Tidak praktis untuk operasional real-time.
+}
+
+::Domain 4 - 62::
+Siapakah yang seharusnya memegang otoritas untuk meresmikan penutupan insiden (Incident Closure) dalam siklus hidup respons insiden keamanan siber berskala besar?
+{
+~Staf Helpdesk Lapisan Pertama (Tier 1).
+#Salah. Staf Tier 1 tidak memiliki visibilitas atas mitigasi ancaman tingkat lanjut.
+~Penyedia Perangkat Lunak Antivirus.
+#Salah. Vendor eksternal hanya memberi perangkat, bukan mengontrol status operasional bisnis.
+=Manajemen Senior (Incident Commander) setelah verifikasi bahwa ancaman telah sepenuhnya dieradikasi dan sistem telah pulih serta diuji berfungsi normal.
+#Benar! Penutupan insiden besar bukanlah sekadar tugas administratif; ini merupakan persetujuan eksekutif/manajemen bahwa semua tahap penanganan telah selesai dengan sukses, risiko telah tertangani, dan operasional bisnis aman untuk dilanjutkan tanpa ancaman tersisa.
+~Analis Forensik Eksternal.
+#Salah. Analis forensik memberikan laporan bukti, namun keputusan penutupan operasional berada pada manajemen klien.
+}
+
+::Domain 4 - 63::
+Fasilitas layanan pusat data pihak ketiga mengklaim bahwa mereka "Tier 4 Certified" (bersertifikat Tier 4) menurut standar Uptime Institute. Secara operasional, apa arti karakteristik infrastruktur ini bagi perusahaan Anda?
+{
+~Pusat data tersebut menggunakan sepenuhnya energi matahari (solar power).
+#Salah. Tingkatan Tier tidak berkaitan langsung dengan sumber energi terbarukan.
+~Pusat data tersebut menyediakan empat jenis firewall yang berbeda.
+#Salah. Ini bukan standar keamanan siber, melainkan ketersediaan fasilitas.
+=Pusat data sepenuhnya tahan terhadap kegagalan komponen (fault-tolerant) dengan infrastruktur berpendingin dan jalur daya yang redundan aktif secara ganda (2N atau 2N+1) sehingga tidak ada downtime meskipun ada kegagalan komponen fisik.
+#Benar! Sertifikasi Tier IV adalah level ketersediaan tertinggi. Ini berarti fasilitas tersebut memiliki fault tolerance fisik (dua jalur pendingin dan listrik aktif terpisah yang sepenuhnya redundan), menjamin uptime operasional mendekati 100%.
+~Pusat data tersebut berada di bawah tanah untuk menahan serangan nuklir.
+#Salah. Perlindungan fasilitas spesifik bukan definisi dari kriteria 2N Tier 4.
+}
+
+::Domain 4 - 64::
+Organisasi telah menyewa layanan Cloud Storage untuk menyimpan cadangan data DRP. Saat mengaudit strategi ini, IS Auditor harus memverifikasi bahwa:
+{
+~Semua file disusupi dengan perangkat lunak ransomware tiruan untuk pengujian.
+#Salah. Ini berisiko merusak integritas cadangan.
+~Karyawan menggunakan akun pribadi mereka untuk masuk ke panel penyimpanan cloud.
+#Salah. Penggunaan akun pribadi (shadow IT) melanggar keamanan perusahaan.
+=Data perusahaan selalu dienkripsi sebelum ditransmisikan ke cloud dan kunci enkripsi (encryption keys) tersebut dikelola secara eksklusif oleh organisasi (klien), bukan oleh vendor cloud.
+#Benar! Praktik tata kelola keamanan cloud terbaik untuk cadangan adalah mengenkripsi data di sisi klien (client-side encryption) dan mempertahankan kontrol atas kunci enkripsi. Jika cloud provider diretas atau ditekan secara hukum, data tersebut tetap aman karena vendor tidak memiliki kunci untuk membacanya.
+~Kecepatan mengunduh data dari cloud harus lebih cepat dari kecepatan mengunggah.
+#Salah. Ini bergantung pada bandwidth asimetris ISP lokal, bukan kontrol keamanan utama audit DRP.
+}
+
+::Domain 4 - 65::
+Sistem operasional di bank mensyaratkan toleransi nol terhadap hilangnya transaksi finansial meskipun terjadi kegagalan server total. Metode manajemen data apa yang paling sesuai untuk memenuhi persyaratan ketat ini?
+{
+~Asynchronous Data Replication
+#Salah. Replikasi asinkron memungkinkan sedikit kehilangan data (lag waktu) jika situs utama mati secara tak terduga.
+~Daily Differential Backup ke Tape
+#Salah. Backup harian dapat kehilangan transaksi sepanjang hari kerja berjalan (RPO tinggi).
+=Synchronous Data Replication (Replikasi Data Sinkron) ke situs jarak pendek.
+#Benar! Untuk RPO = 0 (nol kehilangan data), sistem basis data harus menggunakan replikasi sinkron. Transaksi tidak akan dicatat selesai di situs utama sampai ada konfirmasi tertulis bahwa transaksi itu juga sukses disalin ke situs pemulihan.
+~Offsite Archiving
+#Salah. Archiving adalah untuk data mati (historis).
+}
+
+::Domain 4 - 66::
+Perbedaan utama antara "Contingency Planning" (Perencanaan Kontinjensi) operasional TI dan "Disaster Recovery Planning" (DRP) adalah:
+{
+~Contingency Planning mengabaikan aspek perangkat lunak.
+#Salah.
+=Contingency Planning umumnya berfokus pada solusi taktis untuk mengatasi gangguan komponen sistem individu (seperti server crash atau router mati) agar operasi tetap berjalan, sedangkan DRP dirancang untuk pemulihan dari bencana berskala besar yang melumpuhkan seluruh pusat data.
+#Benar! Rencana kontinjensi sering diterapkan untuk keadaan darurat tingkat sistem tunggal atau kecil yang dapat dikelola dalam fasilitas yang sama (misal server failover lokal). DRP adalah untuk skenario bencana katastropik yang mengharuskan pemindahan seluruh fungsi ke lokasi pemrosesan alternatif.
+~Contingency Planning tidak membutuhkan persetujuan manajemen, sedangkan DRP membutuhkannya.
+#Salah. Keduanya butuh persetujuan manajemen.
+~Contingency planning adalah istilah medis, bukan TI.
+#Salah.
+}
+
+::Domain 4 - 67::
+Dalam tahap "Eradication" (Pemberantasan) pada respons insiden serangan malware, tindakan yang paling mungkin diambil oleh tim TI adalah:
+{
+~Memutuskan kabel LAN dari komputer yang terinfeksi.
+#Salah. Ini adalah tindakan Penahanan (Containment) yang dilakukan sebelumnya.
+~Mengembalikan operasional ke jaringan utama.
+#Salah. Ini adalah tindakan Pemulihan (Recovery) setelah sistem bersih.
+=Menghapus malware dari semua sistem, menambal kerentanan yang dieksploitasi, dan menghapus akun pengguna tidak sah yang mungkin telah dibuat oleh penyerang.
+#Benar! Fase Eradication bertujuan untuk menghilangkan akar penyebab dari lingkungan secara permanen. Ini mencakup menghapus malware, menambal celah masuk (patching), serta menghilangkan jejak atau pintu belakang (backdoor) penyerang.
+~Menyusun laporan kepada penegak hukum.
+#Salah. Ini biasanya bagian dari fase tindak lanjut atau komunikasi.
+}
+
+::Domain 4 - 68::
+Saat mengevaluasi "Maximum Tolerable Downtime" (MTD) dari proses bisnis organisasi, konsep yang paling penting bagi auditor untuk dipahami adalah:
+{
+~MTD harus selalu lebih kecil dari nilai RTO (Recovery Time Objective).
+#Salah. MTD adalah batas absolut, RTO (target) justru harus lebih kecil atau sama dengan MTD.
+~MTD hanya berlaku untuk masalah jaringan internet eksternal.
+#Salah. MTD berlaku untuk penghentian segala jenis proses kritis bisnis.
+=Jika waktu penghentian sistem (downtime) melewati batas MTD, maka kerusakan finansial, operasional, atau reputasi terhadap organisasi akan menjadi tidak dapat dipulihkan secara permanen (irreversible).
+#Benar! MTD (atau MTPD - Maximum Tolerable Period of Disruption) adalah batas waktu maksimum bisnis dapat bertahan tanpa layanan tersebut sebelum kelangsungan hidup perusahaan (enterprise survival) itu sendiri terancam hancur total.
+~MTD ditentukan oleh tim TI berdasarkan kecepatan hardware mereka.
+#Salah. MTD ditentukan secara eksklusif oleh manajemen/pemilik bisnis berdasarkan analisis dampak bisnis (BIA).
+}
+
+::Domain 4 - 69::
+Praktik pengujian "Desk Checking" untuk dokumen Rencana Kelangsungan Bisnis (BCP) paling baik dideskripsikan sebagai:
+{
+~Menyalakan komputer cadangan untuk melihat apakah aplikasi menyala.
+#Salah. Itu adalah pengujian komponen teknis.
+~Mengirim tim pemulihan secara fisik ke situs cadangan.
+#Salah. Itu adalah bagian dari Full atau Simulation test.
+=Pemeriksaan dokumen rencana secara mandiri oleh penulis atau satu peninjau (auditor/manajer) untuk memverifikasi keakuratan kontak, ejaan, format, dan kelogisan dasar tanpa keterlibatan tim secara kolektif.
+#Benar! Desk check (tinjauan meja) adalah bentuk pengujian paling mendasar di mana dokumen BCP sekadar dibaca dan diperiksa keakuratannya oleh satu atau beberapa individu (biasanya penulisnya) untuk memastikan informasi dasar seperti nama dan nomor telepon sudah diperbarui.
+~Menjalankan sistem lama dan baru secara paralel.
+#Salah. Itu adalah strategi implementasi paralel.
+}
+
+::Domain 4 - 70::
+Seorang auditor menemukan bahwa tim respons insiden menolak untuk mendokumentasikan pelanggaran data keamanan ke dalam laporan karena takut memengaruhi bonus tahunan mereka. Risiko budaya (cultural risk) ini melanggar prinsip dari tahapan respons insiden yang mana?
+{
+~Preparation
+#Salah. Preparation adalah persiapan sebelum insiden.
+~Containment
+#Salah.
+=Lessons Learned / Post-Incident Activities
+#Benar! Kegagalan atau penolakan untuk mencatat dan melaporkan insiden karena budaya menyalahkan (blame culture) akan menghancurkan tahap Lessons Learned. Organisasi kehilangan kesempatan untuk mengevaluasi akar masalah dan menutup celah keamanan, yang pasti akan dieksploitasi lagi.
+~Identification
+#Salah.
+}
+
+::Domain 4 - 71::
+Metode mana yang memberikan kemampuan perlindungan keamanan paling komprehensif untuk mencegah penyusup fisik mencuri perangkat keras keras (hard disk) secara diam-diam dari dalam pusat data operasional?
+{
+~Mengharuskan karyawan memakai seragam perusahaan.
+#Salah. Seragam mudah dipalsukan.
+~Menempatkan kamera CCTV palsu di sudut ruangan.
+#Salah. CCTV palsu mungkin mencegah sebagian kejahatan, tapi tidak menahan penyusup mahir.
+=Mengimplementasikan kontrol fisik berlapis seperti keamanan perimeter, autentikasi biometrik berlapis di pintu masuk server (mantrap), dan rak server (cages) yang secara individual terkunci rapat.
+#Benar! Konsep Defense-in-Depth (Pertahanan Berlapis) untuk keamanan fisik mengharuskan banyak lapis rintangan: mulai dari petugas keamanan di luar, mantrap biometrik, hingga rak baja (server racks/cages) yang terkunci yang menyulitkan pencuri membawa lari server fisik.
+~Melakukan enkripsi file pada setiap flash disk karyawan.
+#Salah. Enkripsi file pada USB tidak mencegah pencurian fisik hard disk server (meskipun enkripsi disk penuh akan melindungi datanya, tetapi tidak mencegah pencurian fisiknya).
+}
+
+::Domain 4 - 72::
+Tim TI operasional secara rutin menonaktifkan akun karyawan yang sedang mengambil cuti melahirkan yang panjang. Ini merupakan contoh penerapan dari kontrol keamanan:
+{
+~Mandatory Vacations (Cuti Wajib)
+#Salah. Cuti wajib dirancang memaksa orang berlibur untuk mengungkap fraud, bukan tentang mengunci akun staf yang sah saat cuti panjang (meski mekanismenya mirip).
+~Non-repudiation
+#Salah. Ini tentang kemampuan menyangkal transaksi.
+=Least Privilege (Hak Akses Minimal) dan Principle of Suspension.
+#Benar! Menonaktifkan akses akun karyawan yang sedang tidak aktif bekerja untuk waktu yang lama adalah kontrol administratif yang sangat baik. Hal ini mencegah peretas internal/eksternal menyusup menggunakan akun sah yang sedang tidak dipantau oleh pemilik aslinya.
+~Data Masking (Penyamaran Data)
+#Salah. Ini adalah kontrol penyembunyian isi data, bukan penonaktifan identitas logis.
+}
+
+::Domain 4 - 73::
+Organisasi telah menyetujui implementasi pemulihan menggunakan "Hot Site". Tanggung jawab finansial tahunan yang berkelanjutan terkait hal ini akan paling terbebani oleh:
+{
+~Biaya mempekerjakan konsultan audit.
+#Salah. Biaya audit hanya keluar sekali-sekali.
+~Biaya untuk memesan server cadangan jika bencana terjadi.
+#Salah. Di Hot site, server tidak dipesan saat bencana; mereka sudah ada di sana.
+=Biaya untuk menyewa fasilitas fisik cadangan secara terus-menerus dan mempertahankan sinkronisasi data telekomunikasi (hardware dan bandwidth) secara real-time.
+#Benar! Hot site sangat mahal karena organisasi pada dasarnya mengoperasikan dua pusat data penuh yang hidup secara bersamaan. Biaya operasional sewa gedung, listrik, lisensi server redundan, dan bandwidth sinkronisasi real-time akan membebani anggaran tahunan.
+~Biaya untuk membawa staf ke cold site.
+#Salah. Skenario menanyakan Hot site, bukan Cold site.
+}
+
+::Domain 4 - 74::
+IS Auditor meninjau proses klasifikasi insiden (Incident Classification) di Helpdesk. Mengapa klasifikasi yang akurat (seperti tingkat prioritas Low, Medium, High, Critical) pada setiap tiket insiden sangat penting bagi operasional TI?
+{
+~Agar auditor memiliki bahan untuk laporan tahunan.
+#Salah. Ini mungkin benar untuk data historis, namun bukan alasan operasional yang utama.
+~Untuk menentukan apakah staf TI akan mendapat bayaran lembur.
+#Salah. Lembur didasarkan pada kebijakan HR, bukan sekadar klasifikasi tiket.
+=Untuk memandu alokasi sumber daya operasional yang terbatas secara efektif dan menentukan target waktu penyelesaian (Resolution SLA) berdasarkan urgensi dan dampaknya pada bisnis.
+#Benar! Sistem tidak memiliki staf tanpa batas. Klasifikasi insiden memastikan bahwa insiden berprioritas tinggi (misalnya server mati) ditangani lebih dahulu dibandingkan dengan prioritas rendah (misalnya mouse rusak), sehingga operasi TI berjalan efisien sesuai dengan Service Level Agreement.
+~Agar staf Helpdesk dapat mematikan insiden yang mereka anggap tidak penting.
+#Salah. Tidak ada insiden sah yang boleh dibatalkan tanpa penyelesaian.
+}
+
+::Domain 4 - 75::
+Ketika sebuah perangkat keras penyimpan data (magnetic storage/hard drive) tidak dapat lagi digunakan karena rusak secara teknis, metode pembuangan fisik (disposal) apa yang paling direkomendasikan auditor untuk melindungi data rahasia bank yang mungkin masih tersisa di dalamnya?
+{
+~Memformat hard disk tersebut (High-Level Format).
+#Salah. Karena hard disknya rusak secara fisik, Anda bahkan tidak bisa memformatnya via perangkat lunak.
+~Membuangnya ke tempat pembuangan limbah elektronik standar (e-waste).
+#Salah. Membuang utuh sangat berbahaya karena peretas perangkat keras dapat memulihkan piringan magnetik di dalamnya.
+=Menggunakan mesin degausser tingkat industri untuk menghancurkan medan magnetiknya, kemudian secara fisik menghancurkan piringannya (shredding/pulverizing).
+#Benar! Jika hard disk rusak/mati dan tidak bisa dihapus dengan perangkat lunak (secure wipe), piringan fisiknya masih menahan data rahasia. Metode teraman adalah menghancurkan medan magnetiknya (degaussing) dan kemudian menghancurkan piringannya berkeping-keping (shredding/pulverizing) melalui vendor disposal tersertifikasi.
+~Merendam hard disk dalam air sabun.
+#Salah. Air tidak menghancurkan sisa-sisa magnetik data di piringan tertutup.
+}
+
+::Domain 4 - 76::
+Dalam pengujian Rencana Pemulihan Bencana (DRP), jenis pengujian mana yang paling komprehensif namun memiliki risiko tertinggi terhadap terhentinya operasional bisnis normal?
+{
+~Tabletop Exercise
+#Salah. Ini adalah diskusi simulasi di atas meja yang tidak berdampak pada sistem nyata.
+~Parallel Test
+#Salah. Pengujian paralel menjalankan sistem cadangan bersamaan dengan produksi tanpa menghentikan produksi.
+=Full Interruption Test
+#Benar! Pengujian interupsi penuh (Full Interruption Test) menghentikan operasi di situs utama secara nyata dan memindahkan seluruh beban kerja ke situs cadangan. Ini adalah ujian paling realistis namun berisiko tertinggi menyebabkan downtime jika gagal.
+~Checklist Review
+#Salah. Ini hanya peninjauan dokumen dasar.
+}
+
+::Domain 4 - 77::
+Skema rotasi cadangan data (backup) "Grandfather-Father-Son" (GFS) dirancang utamanya untuk memastikan:
+{
+~Proses pencadangan berjalan lebih cepat setiap malam.
+#Salah. Skema GFS tidak menjamin kecepatan, melainkan retensi historis.
+=Ketersediaan arsip data historis yang memadai dengan menyeimbangkan penggunaan media penyimpanan harian, mingguan, dan bulanan.
+#Benar! Skema GFS menyimpan backup harian (Son), mingguan (Father), dan bulanan (Grandfather). Ini memastikan organisasi memiliki titik pemulihan historis jangka panjang tanpa harus menghabiskan media penyimpanan dalam jumlah tak terbatas.
+~Pencadangan selalu dilakukan di fasilitas offsite.
+#Salah. Lokasi offsite penting, tetapi GFS berfokus pada siklus dan jadwal retensi media.
+~Semua data dicadangkan menggunakan metode sinkron.
+#Salah. GFS biasanya menggunakan pencadangan asinkron/batch.
+}
+
+::Domain 4 - 78::
+Sebuah perusahaan multinasional memutuskan untuk menggunakan strategi "Follow the Sun" untuk dukungan operasional meja bantuan (Service Desk). Keuntungan utama dari pendekatan operasional ini adalah:
+{
+~Mengurangi total biaya perangkat keras TI.
+#Salah. Strategi ini terkait dengan dukungan SDM, bukan perangkat keras.
+=Memberikan dukungan teknis kepada pengguna bisnis selama 24 jam sehari, 7 hari seminggu, tanpa mengharuskan staf di satu lokasi untuk bekerja pada shift malam.
+#Benar! Strategi "Follow the Sun" mendistribusikan pusat bantuan di berbagai zona waktu global (misal: Asia, Eropa, Amerika). Pekerjaan diserahkan dari satu zona ke zona lain seiring pergerakan matahari, memastikan dukungan 24/7 dengan staf yang bekerja di jam kerja normal mereka.
+~Meningkatkan kecepatan pemrosesan server secara global.
+#Salah. Ini adalah manfaat dari load balancing atau CDN, bukan Service Desk.
+~Memastikan semua data dicadangkan ke satelit.
+#Salah. Ini tidak relevan dengan meja bantuan.
+}
+
+::Domain 4 - 79::
+Dalam fase "Preparation" (Persiapan) pada siklus manajemen insiden, komponen manakah yang paling krusial untuk memastikan respons yang cepat dan terkoordinasi?
+{
+~Melakukan pemulihan data dari cadangan semalam.
+#Salah. Ini dilakukan pada fase Recovery.
+~Mengisolasi server yang terinfeksi ransomware.
+#Salah. Ini adalah fase Containment.
+=Memiliki Rencana Respons Insiden (Incident Response Plan) yang terdokumentasi, alat yang siap pakai, dan tim dengan peran yang telah didefinisikan secara jelas (CSIRT).
+#Benar! Fase persiapan berfokus pada kesiapan organisasi sebelum insiden terjadi. Ini mencakup pelatihan, penyiapan alat forensik, dokumentasi prosedur, dan pembentukan Computer Security Incident Response Team (CSIRT).
+~Menulis laporan pasca-insiden.
+#Salah. Ini adalah fase Lessons Learned.
+}
+
+::Domain 4 - 80::
+Ketika terjadi insiden keamanan berupa serangan Denial of Service (DoS) yang melumpuhkan server aplikasi, langkah penanganan pertama yang seharusnya diambil oleh tim jaringan sesuai dengan prosedur Containment adalah:
+{
+~Menghapus semua log server agar tidak membebani kapasitas disk.
+#Salah. Menghapus log berarti menghilangkan barang bukti forensik yang penting.
+=Mengalihkan lalu lintas yang masuk (traffic redirection) ke layanan penyaringan (scrubbing center) atau menerapkan aturan pemblokiran IP pada firewall perimeter.
+#Benar! Dalam serangan DoS, penahanan (containment) berfokus pada menghentikan aliran lalu lintas berbahaya agar tidak terus membebani sistem target, misalnya dengan memblokir IP sumber atau menggunakan alat mitigasi DDoS eksternal.
+~Memformat ulang server aplikasi tersebut.
+#Salah. Memformat server adalah langkah drastis yang menghancurkan bukti dan tidak menghentikan serangan dari luar.
+~Mengirimkan email peringatan ke seluruh karyawan untuk tidak menggunakan internet.
+#Salah. Ini tidak memitigasi serangan dari luar ke dalam server publik.
+}
+
+::Domain 4 - 81::
+IS Auditor meninjau kontrol "Database Concurrency". Jika sistem DBMS tidak memiliki mekanisme penguncian (locking) yang memadai ketika dua pengguna mencoba memperbarui satu rekaman data (record) secara bersamaan, masalah apa yang akan terjadi?
+{
+~Data Cleansing
+#Salah. Pembersihan data adalah proses memperbaiki kualitas data.
+=Lost Update (Pembaruan yang Hilang)
+#Benar! Jika tidak ada kontrol konkurensi (seperti row-level locking), pembaruan dari pengguna pertama dapat ditimpa (overwritten) oleh pengguna kedua dalam sepersekian detik, menyebabkan pembaruan dari pengguna pertama hilang secara permanen tanpa peringatan.
+~Data Normalization
+#Salah. Ini adalah proses perancangan skema database.
+~Deadlock
+#Salah. Deadlock justru terjadi ketika mekanisme locking ada dan dua transaksi saling mengunci.
+}
+
+::Domain 4 - 82::
+Dalam audit terhadap fasilitas pusat data (Data Center), konsep keberlanjutan listrik mengharuskan adanya Uninterruptible Power Supply (UPS) dan Generator (Genset). Peran spesifik dari UPS dalam kombinasi ini adalah:
+{
+~Memasok energi listrik untuk operasional pusat data selama berhari-hari saat pemadaman kota.
+#Salah. Ini adalah peran dari Generator (Genset) yang berbahan bakar.
+=Menjembatani jeda waktu pasokan daya yang hilang (ride-through time) selama beberapa detik atau menit hingga Generator berhasil dihidupkan dan mengambil alih beban kelistrikan.
+#Benar! UPS berbasis baterai dirancang untuk memberikan daya bersih yang instan saat pemadaman terjadi, mencegah server mati mendadak, dan memberi waktu bagi generator mekanis untuk menyala, stabil, dan mentransfer beban.
+~Menurunkan suhu operasional di dalam rak server.
+#Salah. Itu adalah fungsi sistem HVAC / pendingin.
+~Mencegah serangan siber pada perangkat jaringan keras.
+#Salah. UPS mengelola daya listrik, bukan keamanan siber logis.
+}
+
+::Domain 4 - 83::
+Saat meninjau log "Change Advisory Board" (CAB), auditor menemukan bahwa perubahan darurat (Emergency Changes) berjumlah 40% dari total semua perubahan sistem bulan lalu. Kesimpulan operasional apa yang paling tepat untuk ditarik dari metrik ini?
+{
+~Proses pengujian perangkat lunak berjalan dengan sangat baik.
+#Salah. Tingginya perubahan darurat justru menunjukkan bahwa perangkat lunak yang dirilis sering rusak dan butuh perbaikan mendadak.
+~Tim operasional sangat efisien dalam menyelesaikan jadwal rilis.
+#Salah. Tingginya angka darurat menunjukkan inefisiensi dan kekacauan jadwal.
+=Prosedur manajemen perubahan reguler, analisis akar masalah (Problem Management), atau proses QA gagal berfungsi secara efektif, menyebabkan instabilitas sistem yang memaksa banyak perbaikan darurat.
+#Benar! Perubahan darurat seharusnya menjadi pengecualian (kurang dari 5-10%). Jika angkanya sangat tinggi, ini merupakan indikator merah (red flag) bahwa ada kelemahan struktural dalam tata kelola kualitas, perencanaan, atau stabilitas operasional TI.
+~Bisnis mengalami peningkatan keuntungan yang pesat.
+#Salah. Metrik darurat TI tidak berkolerasi dengan keuntungan, melainkan risiko.
+}
+
+::Domain 4 - 84::
+Teknologi "Storage Area Network" (SAN) sering diimplementasikan oleh organisasi skala besar utamanya untuk:
+{
+~Menghubungkan komputer pengguna akhir ke internet secara nirkabel.
+#Salah. Itu fungsi Wi-Fi (WLAN).
+=Menyediakan jaringan berkecepatan tinggi dan terdedikasi yang menghubungkan server-server dengan berbagai blok penyimpanan (disk arrays), sehingga memudahkan manajemen dan replikasi data operasional.
+#Benar! SAN adalah arsitektur infrastruktur jaringan khusus yang mengonsolidasikan penyimpanan di tingkat blok. Ini membebaskan LAN dari lalu lintas penyimpanan data dan mempermudah pencadangan serta replikasi di tingkat enterprise.
+~Menyaring lalu lintas web yang masuk ke perusahaan.
+#Salah. Itu fungsi Proxy atau Web Application Firewall.
+~Mengenkripsi data karyawan di dalam laptop perusahaan.
+#Salah. Itu fungsi Full Disk Encryption (FDE), bukan SAN.
+}
+
+::Domain 4 - 85::
+Dalam manajemen keamanan operasional, praktik "Log Monitoring" (Pemantauan Log) sering kali tidak efektif karena volume data log yang terlalu besar dari ratusan perangkat. Solusi infrastruktur apa yang digunakan untuk memusatkan, mengkorelasikan, dan menganalisis data log ini secara real-time?
+{
+~Virtual Private Network (VPN)
+#Salah. VPN adalah lorong enkripsi komunikasi.
+~Intrusion Prevention System (IPS)
+#Salah. IPS memeriksa paket di jaringan, bukan alat manajemen agregasi log terpusat.
+=Security Information and Event Management (SIEM)
+#Benar! SIEM adalah solusi teknologi operasional yang mengumpulkan log kejadian dari seluruh server, firewall, dan aplikasi, lalu mengkorelasikannya secara otomatis untuk mendeteksi anomali atau pola serangan yang tersembunyi.
+~Uninterruptible Power Supply (UPS)
+#Salah. UPS adalah penyedia daya cadangan.
+}
+
+::Domain 4 - 86::
+IS Auditor mengevaluasi topologi jaringan organisasi. Topologi di mana setiap node (perangkat jaringan) terhubung secara langsung dengan setiap node lainnya, memberikan tingkat toleransi kesalahan (fault tolerance) tertinggi, disebut sebagai:
+{
+~Star Topology
+#Salah. Pada topologi bintang, semua perangkat terhubung ke satu titik pusat (switch).
+~Ring Topology
+#Salah. Pada topologi cincin, setiap perangkat terhubung ke dua perangkat lain membentuk lingkaran.
+=Mesh Topology (Topologi Jala)
+#Benar! Dalam topologi Full Mesh, setiap perangkat terhubung ke setiap perangkat lain. Jika satu jalur putus, data masih bisa dialihkan melalui jalur tak terhitung lainnya, memberikan redundansi dan ketersediaan yang sangat tinggi (meski mahal diimplementasikan).
+~Bus Topology
+#Salah. Pada topologi bus, semua perangkat berbagi satu kabel utama tunggal.
+}
+
+::Domain 4 - 87::
+Untuk menjamin agar perangkat lunak bajakan tidak terinstal di komputer perusahaan, alat operasional apa yang dapat mengunci sistem operasi sehingga hanya aplikasi yang masuk dalam daftar persetujuan yang dapat dijalankan?
+{
+~Antivirus berbasis Signature
+#Salah. Antivirus mencari daftar hitam (blacklist) dari malware yang diketahui, bukan memblokir semua aplikasi yang tidak disetujui.
+~Network Firewall
+#Salah. Firewall memblokir lalu lintas jaringan, bukan instalasi aplikasi lokal di sistem operasi.
+=Application Whitelisting (Daftar Putih Aplikasi)
+#Benar! Application whitelisting adalah praktik kontrol titik akhir (endpoint) preventif yang sangat ketat, di mana sistem operasi diatur untuk menolak (deny-by-default) semua program yang dieksekusi, KECUALI program tersebut telah didaftarkan secara eksplisit ke dalam daftar putih.
+~Data Loss Prevention (DLP)
+#Salah. DLP memantau dan mencegah data rahasia keluar dari organisasi.
+}
+
+::Domain 4 - 88::
+Sebagai bagian dari Rencana Kelangsungan Bisnis, "Work Recovery Time" (WRT) adalah metrik yang ditambahkan setelah sistem TI berhasil dipulihkan (RTO tercapai). WRT mencakup aktivitas operasional apa?
+{
+~Waktu yang dibutuhkan untuk mengangkut server ke lokasi pemulihan bencana.
+#Salah. Ini adalah bagian dari RTO.
+=Waktu yang dibutuhkan oleh pengguna bisnis untuk menguji data, merekonsiliasi transaksi manual yang terjadi selama downtime, dan memverifikasi aplikasi sebelum kembali ke operasi bisnis normal.
+#Benar! Setelah TI memulihkan sistem (memenuhi RTO), bisnis memerlukan waktu untuk memulihkan data yang dimasukkan di atas kertas selama sistem mati, memeriksa integritas, dan bersiap melanjutkan operasi. Ini disebut Work Recovery Time (WRT).
+~Waktu yang diizinkan untuk hilangnya data historis.
+#Salah. Ini adalah definisi Recovery Point Objective (RPO).
+~Waktu maksimum di mana organisasi dapat bertahan tanpa sistem TI.
+#Salah. Ini adalah Maximum Tolerable Downtime (MTD).
+}
+
+::Domain 4 - 89::
+Organisasi menggunakan fasilitas vendor "Disaster Recovery as a Service" (DRaaS) berbasis cloud. Dari sudut pandang audit, kelemahan utama mengandalkan solusi DRaaS dibandingkan situs fisik milik sendiri (in-house) adalah:
+{
+~Biaya operasional harian yang lebih mahal daripada membangun fasilitas sendiri.
+#Salah. DRaaS umumnya jauh lebih murah karena mengubah biaya modal (CAPEX) menjadi biaya operasional fleksibel (OPEX).
+~Kecepatan pemuluhan (RTO) selalu lebih lambat.
+#Salah. DRaaS cloud dapat menawarkan RTO yang sangat cepat (hitungan menit).
+=Ketergantungan absolut pada ketersediaan koneksi internet dan potensi benturan kapasitas (resource contention) jika vendor cloud yang sama harus melayani banyak klien yang terkena bencana regional bersamaan.
+#Benar! Jika bencana regional terjadi, banyak klien DRaaS mungkin mencoba melakukan pemulihan (failover) secara bersamaan di infrastruktur vendor cloud tersebut. Ini bisa memicu keterbatasan sumber daya cloud vendor dan kemacetan bandwidth internet publik.
+~Infrastruktur cloud tidak mendukung sistem operasi modern.
+#Salah. DRaaS mendukung hampir semua OS modern melalui virtualisasi.
+}
+
+::Domain 4 - 90::
+Sebuah pesan kesalahan muncul pada panel kontrol kapasitas penyimpanan yang menyatakan bahwa "Disk Defragmentation" diperlukan. Proses fragmentasi disk pada media penyimpanan berputar (HDD) menyebabkan penurunan kinerja karena:
+{
+~Piringan disk berputar lebih lambat dari sebelumnya.
+#Salah. Kecepatan putaran RPM fisik disk tetap konstan.
+~Virus telah mengenkripsi sebagian data di disk.
+#Salah. Fragmentasi adalah kejadian normal pada sistem file, bukan serangan malware.
+=File data tunggal dipecah dan disimpan di berbagai blok fisik yang tersebar di seluruh piringan, sehingga kepala pembaca (read/write head) memerlukan waktu lebih lama secara mekanis untuk mencari dan mengumpulkan potongan-potongan file tersebut.
+#Benar! Fragmentasi terjadi ketika sistem operasi menyimpan potongan file di area kosong yang terpisah-pisah. Akibatnya, kinerja menurun (latency meningkat) karena pergerakan mekanis pembaca disk harus melompat ke berbagai lokasi untuk membaca satu file.
+~Sektor fisik pada hard disk telah rusak secara permanen (bad sectors).
+#Salah. Sektor buruk adalah kerusakan fisik, sedangkan fragmentasi adalah penyebaran logis data yang bisa diperbaiki dengan defragmentasi.
+}
+
+::Domain 4 - 91::
+IS Auditor memeriksa prosedur eskalasi insiden pada SLA pihak ketiga. Dinyatakan bahwa jika insiden Prio 1 tidak ditangani dalam 2 jam, maka penalti finansial akan dikenakan. Kontrol apa yang HARUS ada di dalam sistem meja layanan (Service Desk) untuk menegakkan hal ini?
+{
+~Skrip pemecahan masalah (troubleshooting scripts) otomatis.
+#Salah. Skrip mempermudah perbaikan, tetapi tidak menegakkan batas waktu eskalasi.
+=Mekanisme penandaan waktu (timestamping) otomatis, pelacakan tiket (ticket tracking), dan peringatan eskalasi otomatis (automated escalation alerts) kepada manajer sebelum batas SLA terlampaui.
+#Benar! Untuk mematuhi dan membuktikan SLA, sistem manajemen layanan harus mencatat waktu secara otomatis (audit trail) dan memiliki aturan alur kerja yang memicu peringatan kepada manajemen ketika tiket mendekati batas waktu resolusinya.
+~Portal layan mandiri (self-service) bagi pelanggan.
+#Salah. Portal memudahkan laporan, namun tidak memastikan tim internal mematuhi batas waktu SLA Prio 1.
+~Pencadangan tiket secara fisik (hardcopy).
+#Salah. Pencetakan fisik adalah kontrol administratif kuno yang tidak efisien untuk eskalasi real-time.
+}
+
+::Domain 4 - 92::
+Pada protokol komunikasi, aktivitas menerjemahkan nama domain yang ramah manusia (seperti www.isaca.org) menjadi alamat IP numerik (seperti 192.168.1.1) yang dimengerti oleh perangkat keras jaringan dilakukan oleh layanan:
+{
+~DHCP (Dynamic Host Configuration Protocol)
+#Salah. DHCP meminjamkan alamat IP ke perangkat secara dinamis saat masuk ke jaringan.
+~NAT (Network Address Translation)
+#Salah. NAT mengubah IP privat menjadi publik di perbatasan router.
+=DNS (Domain Name System)
+#Benar! Layanan DNS bertindak sebagai "buku telepon" internet, mengambil nama domain yang diketik oleh pengguna dan menerjemahkannya ke dalam alamat IP yang diperlukan perangkat untuk melakukan rute (routing) data.
+~FTP (File Transfer Protocol)
+#Salah. FTP digunakan untuk transfer file.
+}
+
+::Domain 4 - 93::
+Dalam praktik "Data Sanitization", teknik Degaussing efektif digunakan pada media penyimpanan yang memanfaatkan teknologi:
+{
+~Solid State Drive (SSD)
+#Salah. SSD menyimpan data pada chip memori flash (elektronik statis), bukan magnetik, sehingga kebal terhadap degaussing.
+~Cakram Optik (CD/DVD)
+#Salah. CD/DVD menggunakan lubang mikroskopis dan laser optik, bukan medan magnet.
+=Hard Disk Drive konvensional (HDD) dan Pita Magnetik (Magnetic Tapes).
+#Benar! Degausser adalah perangkat yang menghasilkan medan magnet yang sangat kuat. Ini hanya efektif untuk menghancurkan data yang disimpan dengan teknologi polaritas magnetik, seperti piringan HDD konvensional dan kaset pita magnetik.
+~Flash Disk (USB Drives)
+#Salah. Flash disk berbasis flash memory, sama seperti SSD.
+}
+
+::Domain 4 - 94::
+Tim operasional TI menyewa layanan audit eksternal untuk melakukan simulasi serangan "Phishing" kepada seluruh karyawan perusahaan. Tujuan operasional dari aktivitas ini adalah untuk menilai dan meningkatkan komponen apa dari ketahanan keamanan?
+{
+~Kekuatan sistem filter email (Spam Filter).
+#Salah. Meski filter diuji, tujuan simulasi phishing adalah menguji kesadaran manusia, bukan hanya filternya.
+~Tingkat enkripsi kata sandi Active Directory.
+#Salah. Phishing mencuri kata sandi secara logis melalui penipuan, bukan dengan memecahkan enkripsi.
+=Kesadaran Keamanan (Security Awareness) dari pengguna akhir manusia terhadap rekayasa sosial (social engineering).
+#Benar! Pengguna manusia adalah mata rantai terlemah dalam keamanan TI. Simulasi phishing operasional dirancang untuk melatih dan menilai seberapa kebal staf (human firewall) terhadap upaya rekayasa sosial yang mencoba mencuri kredensial mereka.
+~Keandalan koneksi Virtual Private Network (VPN).
+#Salah. VPN tidak mencegah pengguna yang tertipu untuk memasukkan kredensialnya ke situs palsu.
+}
+
+::Domain 4 - 95::
+Untuk sistem aplikasi berisiko tinggi, kontrol operasional "Dual Control" (Kontrol Ganda) dapat diimplementasikan. Karakteristik utama dari prinsip Dual Control adalah:
+{
+~Sistem memerlukan satu orang untuk melakukan otentikasi biometrik ganda.
+#Salah. Ini adalah Autentikasi Multi-Faktor (MFA), bukan Dual Control.
+=Dua orang yang berbeda, yang masing-masing berwenang sebagian, harus bekerja sama dan memasukkan tindakan mereka pada saat yang bersamaan atau berurutan untuk menyelesaikan suatu transaksi kritis.
+#Benar! Dual control mengharuskan dua pihak yang berbeda bertindak secara kolaboratif untuk menyelesaikan sebuah aksi penting (seperti memutar dua kunci peluncuran rudal bersamaan, atau menyetujui transfer miliaran rupiah). Ini sangat membatasi kemungkinan eksekusi penipuan secara unilateral.
+~Satu orang menginput data dan kemudian orang yang sama memeriksanya keesokan harinya.
+#Salah. Ini tidak memenuhi kriteria independensi dari SoD.
+~Sistem mencadangkan data ke dua server yang terpisah secara fisik.
+#Salah. Itu adalah kontrol redundansi perangkat keras.
+}
+
+::Domain 4 - 96::
+Apa perbedaan mendasar antara Rencana Pemulihan Bencana (DRP) dan Rencana Respons Insiden (IRP)?
+{
+~DRP digunakan untuk serangan siber, sedangkan IRP digunakan untuk bencana alam.
+#Salah. Terbalik atau tidak spesifik.
+~Keduanya adalah dokumen yang sama dengan nama yang berbeda.
+#Salah. Keduanya memiliki pemicu dan cakupan yang berbeda.
+=IRP fokus pada respons jangka pendek untuk menahan dan menetralisir insiden keamanan (seperti malware atau peretasan) di sistem yang berjalan, sedangkan DRP fokus pada pemulihan operasi dan infrastruktur dari lokasi alternatif setelah kerusakan skala besar.
+#Benar! Rencana Respons Insiden (IRP) aktif lebih dulu saat ada anomali untuk mencoba mengendalikan kerusakan (misal isolasi ransomware). Jika insiden tersebut tidak dapat ditahan dan melumpuhkan fasilitas secara fisik atau logis secara luas, barulah manajemen mengeskalasinya dan mendeklarasikan status bencana yang memicu Rencana Pemulihan Bencana (DRP).
+~IRP disusun oleh pihak ketiga, sedangkan DRP disusun oleh manajemen internal.
+#Salah. Keduanya disusun dan dimiliki oleh organisasi internal.
+}
+
+::Domain 4 - 97::
+Manakah dari mekanisme operasional berikut yang paling mungkin disalahgunakan oleh peretas (hacker) jika tidak dihapus setelah penyelesaian proses pengembangan perangkat lunak (development phase)?
+{
+~Check digits (Digit pemeriksa)
+#Salah. Check digit adalah kontrol integritas data.
+~Audit trails (Jejak audit)
+#Salah. Audit trail mencatat log yang merugikan peretas.
+=Maintenance Hooks (Kait pemeliharaan / Backdoors).
+#Benar! Selama pengembangan, programmer sering membuat "maintenance hooks" atau pintu belakang (backdoor) logis untuk mem-bypass kontrol akses guna mempermudah pengujian. Jika pengait ini lupa dihapus saat migrasi ke produksi, peretas dapat menemukannya dan mengeksploitasinya untuk masuk tanpa otentikasi.
+~Encryption keys (Kunci enkripsi)
+#Salah. Kunci enkripsi justru melindungi data.
+}
+
+::Domain 4 - 98::
+Pada fasilitas pusat data modern, penggunaan sistem pemadam kebakaran gas (seperti FM-200 atau Novec) lebih direkomendasikan dibandingkan dengan sistem penyemprot air (water sprinklers). Alasan utamanya adalah karena:
+{
+~Sistem air terlalu mahal untuk dipasang.
+#Salah. Sistem air sebenarnya lebih murah dari sistem gas kimia.
+~Air dapat menyebabkan polusi pada lingkungan sekitar.
+#Salah. Polusi air bukan alasan teknis operasional.
+=Gas kimia memadamkan api dengan memutus reaksi rantai kimia atau mengurangi oksigen tanpa merusak perangkat keras elektronik yang sangat sensitif, sedangkan air akan langsung menyebabkan korsleting dan menghancurkan seluruh server TI.
+#Benar! Perangkat elektronik TI sangat rentan terhadap air. Penggunaan gas pencekik api berbasis kimia pembersih (clean agent) memastikan api padam tanpa meninggalkan residu atau merusak sirkuit elektronik mahal di sekitarnya.
+~Sistem gas dapat menyerap panas dan diubah menjadi listrik untuk server.
+#Salah. Tidak ada sistem pemadam yang memiliki kemampuan konversi daya seperti ini.
+}
+
+::Domain 4 - 99::
+IS Auditor mengevaluasi praktik pembuatan skrip operasional (Operational Scripting) untuk pemeliharaan rutin. Jika skrip tersebut memiliki akses administratif ke server database, kontrol apa yang PALING krusial untuk diterapkan pada file skrip itu sendiri?
+{
+~Menyimpan skrip di hard disk lokal agar lebih cepat dieksekusi.
+#Salah. Penyimpanan lokal berisiko hilang dan tidak terkontrol versinya.
+~Menggunakan kata sandi administratif asli dalam format teks biasa (hardcoded plaintext) di dalam skrip.
+#Salah. Ini adalah kelemahan keamanan kritis yang sangat besar.
+=Membatasi akses izin membaca dan menulis (read/write access) pada file skrip tersebut hanya kepada pengguna yang benar-benar berwenang, dan menyembunyikan/mengenkripsi kredensial otentikasi.
+#Benar! Skrip operasional dengan akses admin dapat dieksploitasi jika sembarang orang bisa membacanya (mencuri kredensial) atau mengubahnya (memasukkan perintah jahat). Hak akses ke file skrip harus dikontrol ketat, dan kredensial di dalamnya harus menggunakan mekanisme penyimpanan kunci/rahasia yang aman.
+~Memastikan skrip ditulis dalam bahasa pemrograman C++.
+#Salah. Bahasa skrip (Python, Bash, PowerShell) tidak menentukan keamanannya secara langsung.
+}
+
+::Domain 4 - 100::
+"Bandwidth Throttling" (Pembatasan Bandwidth) sering digunakan oleh penyedia layanan (ISP) atau administrator jaringan perusahaan pada jam sibuk dengan tujuan:
+{
+~Meningkatkan kecepatan unduh untuk semua pengguna secara merata.
+#Salah. Throttling secara definisi membatasi/menurunkan kecepatan, bukan meningkatkannya.
+~Menghancurkan serangan ransomware sebelum mencapai server.
+#Salah. Throttling tidak memiliki fungsi deteksi atau penghancuran malware.
+=Mencegah terjadinya kemacetan lalu lintas jaringan (network congestion) dengan membatasi jumlah data yang dapat dikirim/diterima oleh aplikasi non-kritis atau pengguna tertentu dalam jangka waktu tertentu.
+#Benar! Throttling adalah teknik operasional lalu lintas jaringan yang secara sengaja memperlambat jenis lalu lintas tertentu (seperti video streaming karyawan atau unduhan torrent) untuk memastikan ketersediaan bandwidth yang cukup untuk aplikasi kritis perusahaan.
+~Mengganti alamat MAC (Media Access Control) dari komputer yang menggunakan bandwidth terlalu banyak.
+#Salah. Throttling tidak memodifikasi alamat fisik perangkat jaringan.
+}

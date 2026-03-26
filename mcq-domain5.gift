@@ -1,0 +1,1303 @@
+// Domain 5: Protection of Information Assets
+// Tipe Soal: Pilihan Ganda (MCQ) dengan Taksonomi Bloom (Mengingat hingga Menganalisis)
+// Topik: Information Asset Protection, Physical Security, IAM, Cryptography, Network Security
+
+::Domain 5 - 1::
+Dalam konsep "CIA Triad" pada keamanan informasi, mekanisme apa yang secara khusus dirancang untuk memastikan bahwa informasi hanya dapat diubah oleh pihak yang memiliki otorisasi yang sah?
+{
+~Confidentiality (Kerahasiaan)
+#Salah. Kerahasiaan memastikan data tidak dibaca oleh pihak yang tidak berwenang.
+~Availability (Ketersediaan)
+#Salah. Ketersediaan memastikan data dapat diakses saat dibutuhkan.
+=Integrity (Integritas)
+#Benar! Integritas (Integrity) adalah prinsip yang menjamin bahwa data akurat, lengkap, dan tidak dimodifikasi, dirusak, atau dihapus oleh pihak yang tidak memiliki otorisasi.
+~Non-repudiation (Nirsangkal)
+#Salah. Nirsangkal memastikan pengirim tidak dapat menyangkal telah mengirimkan pesan.
+}
+
+::Domain 5 - 2::
+Siapakah yang memiliki tanggung jawab UTAMA untuk mengklasifikasikan aset informasi (data) ke dalam tingkat sensitivitas tertentu (misalnya: Publik, Internal, Rahasia)?
+{
+~Chief Information Security Officer (CISO)
+#Salah. CISO memastikan kebijakan klasifikasi diterapkan, bukan mengklasifikasikan setiap data secara langsung.
+~Database Administrator (DBA)
+#Salah. DBA adalah Data Custodian (Kustodian) yang mengamankan data sesuai aturan, bukan mengklasifikasikannya.
+=Data Owner (Pemilik Data)
+#Benar! Data Owner (biasanya manajemen bisnis) adalah pihak yang paling memahami nilai dan sensitivitas bisnis dari data tersebut, sehingga merekalah yang memegang tanggung jawab akhir untuk menentukan klasifikasi dan hak akses data.
+~Data Custodian (Kustodian Data)
+#Salah. Kustodian (seperti departemen TI) hanya menerapkan kontrol teknis pelindung yang diamanatkan oleh Pemilik Data.
+}
+
+::Domain 5 - 3::
+Saat mengevaluasi efektivitas sistem otentikasi biometrik, indikator metrik apa yang paling baik digunakan untuk membandingkan tingkat keakuratan keseluruhan antara berbagai sistem biometrik?
+{
+~False Acceptance Rate (FAR)
+#Salah. FAR hanya mengukur tingkat sistem salah menerima penyusup.
+~False Rejection Rate (FRR)
+#Salah. FRR hanya mengukur tingkat sistem salah menolak pengguna sah.
+=Crossover Error Rate (CER) / Equal Error Rate (EER)
+#Benar! Crossover Error Rate (CER) adalah titik temu di mana tingkat FAR sama dengan FRR. Semakin rendah nilai CER, semakin akurat dan andal sistem biometrik tersebut secara keseluruhan.
+~True Positive Rate (TPR)
+#Salah. Ini bukan metrik standar komparasi kalibrasi biometrik utama.
+}
+
+::Domain 5 - 4::
+Organisasi berencana mengimplementasikan sistem "Single Sign-On" (SSO). Meskipun SSO meningkatkan kemudahan pengguna dan mengurangi masalah reset kata sandi, risiko keamanan (disadvantage) TERBESAR dari SSO adalah:
+{
+~Sistem SSO membutuhkan kata sandi yang jauh lebih pendek.
+#Salah. SSO justru sering dipadukan dengan kebijakan kata sandi yang sangat ketat atau MFA.
+=Jika kredensial pengguna berhasil dicuri oleh peretas, peretas tersebut akan mendapatkan akses seketika ke seluruh aplikasi dan sistem yang terhubung dengan SSO.
+#Benar! Risiko utama SSO adalah "Single Point of Compromise". Sekali otentikasi berhasil dijebol, penyerang mendapatkan akses ke berbagai sumber daya (seperti email, HR, dan keuangan) tanpa perlu meretas sistem satu per satu.
+~Sistem SSO tidak dapat digunakan dengan metode otentikasi biometrik.
+#Salah. SSO sangat kompatibel dan sering diintegrasikan dengan biometrik.
+~Pengguna harus menghafal berbagai aturan kata sandi yang berbeda untuk setiap aplikasi.
+#Salah. Ini justru masalah yang diselesaikan (dihilangkan) oleh SSO.
+}
+
+::Domain 5 - 5::
+Faktor lingkungan di pusat data (Data Center) harus dikontrol dengan sangat ketat. Apa risiko utama bagi perangkat keras elektronik jika tingkat kelembaban relatif (relative humidity) berada pada level yang sangat RENDAH?
+{
+~Kondensasi air pada papan sirkuit.
+#Salah. Kondensasi (pengembunan) terjadi jika kelembaban terlalu tinggi, bukan terlalu rendah.
+~Komponen server akan mengalami panas berlebih (overheating).
+#Salah. Overheating berkaitan dengan pendinginan (suhu/AC), bukan kelembaban.
+=Terjadinya pelepasan listrik statis (Static Electricity / Electrostatic Discharge) yang dapat merusak sirkuit elektronik mikro secara permanen.
+#Benar! Jika udara terlalu kering (kelembaban rendah di bawah 40%), risiko penumpukan dan pelepasan listrik statis (ESD) meningkat secara dramatis, yang dapat langsung membakar sirkuit memori dan motherboard server.
+~Terjadinya pertumbuhan jamur dan karat pada rak server.
+#Salah. Jamur dan korosi terjadi di lingkungan dengan kelembaban sangat tinggi.
+}
+
+::Domain 5 - 6::
+Manakah dari mekanisme perlindungan kebakaran berikut yang paling disarankan untuk memadamkan api di dalam ruang server utama (Pusat Data) agar tidak merusak infrastruktur TI?
+{
+~Dry-pipe water sprinkler system
+#Salah. Meskipun lebih baik dari wet-pipe, air tetap akan merusak sirkuit elektronik secara instan.
+~Portable CO2 Extinguishers
+#Salah. Alat pemadam portabel (APAR) manual tidak otomatis dan CO2 dalam jumlah besar membahayakan pernapasan staf di ruangan tertutup.
+=Clean Agent Gas Suppression System (seperti FM-200 atau Novec).
+#Benar! Sistem pencekik api berbasis gas kimia ("clean agents") adalah standar untuk pusat data karena memadamkan api tanpa meninggalkan residu, tidak merusak komponen elektronik, dan aman untuk peralatan TI.
+~Wet-pipe water sprinkler system
+#Salah. Pipa basah adalah yang paling berbahaya karena jika bocor air langsung menetes ke server.
+}
+
+::Domain 5 - 7::
+Dalam kriptografi, fungsi "Hashing" (seperti SHA-256) bersifat satu arah (one-way). Tujuan keamanan UTAMA dari penggunaan fungsi Hashing pada sebuah file adalah untuk memvalidasi:
+{
+~Kerahasiaan (Confidentiality) file tersebut.
+#Salah. Hash tidak menyembunyikan atau mengenkripsi isi file agar tidak bisa dibaca.
+~Identitas pengirim (Authentication).
+#Salah. Hash dasar tanpa HMAC atau Tanda Tangan Digital tidak memvalidasi siapa pengirimnya.
+=Integritas (Integrity) bahwa file tersebut tidak mengalami perubahan sedikit pun sejak di-hash.
+#Benar! Hashing digunakan untuk menjamin integritas. Jika ada satu bit saja yang berubah pada file, nilai hash yang dihasilkan akan berubah total secara dramatis (avalanche effect), membuktikan bahwa file telah dimodifikasi (tampered).
+~Ketersediaan (Availability) dari server yang menyimpan file.
+#Salah. Hash tidak ada hubungannya dengan ketersediaan jaringan.
+}
+
+::Domain 5 - 8::
+Saat membuat sebuah "Tanda Tangan Digital" (Digital Signature) untuk membuktikan non-repudiation (nirsangkal) dan otentikasi dari sebuah email yang dikirim, kunci apa yang digunakan oleh pengirim untuk mengenkripsi nilai hash pesan tersebut?
+{
+~Kunci publik pengirim (Sender's public key).
+#Salah. Jika dienkripsi dengan kunci publik pengirim, hanya pengirim sendiri yang bisa membukanya.
+~Kunci publik penerima (Receiver's public key).
+#Salah. Mengenkripsi dengan kunci publik penerima bertujuan untuk kerahasiaan pesan, bukan untuk tanda tangan digital.
+=Kunci privat pengirim (Sender's private key).
+#Benar! Untuk tanda tangan digital, pengirim mengenkripsi hash dokumen menggunakan Kunci Privat-nya (Private Key) sendiri. Siapa pun dapat memverifikasinya menggunakan kunci publik pengirim, membuktikan bahwa hanya pemegang kunci privat tersebut yang bisa membuatnya.
+~Kunci privat penerima (Receiver's private key).
+#Salah. Kunci privat penerima tidak pernah boleh diketahui atau digunakan oleh pengirim.
+}
+
+::Domain 5 - 9::
+Kriptografi asimetris (Public Key Infrastructure) lebih aman dalam hal distribusi kunci dibandingkan kriptografi simetris. Namun, mengapa organisasi TIDAK menggunakan enkripsi asimetris untuk mengenkripsi aliran data bervolume sangat besar (seperti hard disk)?
+{
+~Enkripsi asimetris sangat mudah diretas oleh komputer biasa.
+#Salah. Enkripsi asimetris dengan panjang kunci yang tepat (misal RSA 2048) secara matematis sangat kuat.
+~Kunci asimetris kedaluwarsa dalam hitungan menit.
+#Salah. Kunci asimetris dapat berlaku selama berbulan-bulan atau bertahun-tahun.
+=Proses komputasi matematis enkripsi asimetris sangat lambat dan memakan banyak sumber daya (CPU) dibandingkan enkripsi simetris.
+#Benar! Enkripsi asimetris sekitar 100 hingga 1.000 kali lebih lambat dari enkripsi simetris karena algoritma matematisnya yang sangat kompleks (faktorisasi prima/kurva eliptik). Oleh karena itu, ia biasanya hanya digunakan untuk bertukar kunci atau tanda tangan, bukan untuk mengenkripsi file raksasa.
+~Enkripsi asimetris tidak mendukung ukuran kunci yang panjang.
+#Salah. Kunci asimetris justru memiliki ukuran kunci yang jauh lebih panjang (misal 2048-bit atau 4096-bit).
+}
+
+::Domain 5 - 10::
+Dalam arsitektur Public Key Infrastructure (PKI), sebuah sertifikat digital dapat dicabut sebelum masa berlakunya habis (misalnya jika kunci privat pemiliknya bocor). Fasilitas apa yang HARUS diperiksa oleh klien untuk memastikan bahwa sertifikat yang diterimanya belum dicabut?
+{
+~Sistem Manajemen Basis Data Kunci Privat (Private Key DBMS).
+#Salah. Kunci privat tidak boleh disimpan di database publik.
+~File hosts pada sistem operasi lokal klien.
+#Salah. File hosts adalah untuk translasi DNS manual lokal.
+=Certificate Revocation List (CRL) atau Online Certificate Status Protocol (OCSP).
+#Benar! CRL adalah daftar sertifikat yang telah dicabut oleh Certificate Authority (CA) sebelum masa berlakunya habis. Metode modern yang lebih cepat adalah menggunakan OCSP untuk menanyakan status satu sertifikat secara real-time.
+~Hash Key Generator di sisi router batas (edge router).
+#Salah. Hash generator tidak memberikan informasi status validitas sertifikat dari otoritas.
+}
+
+::Domain 5 - 11::
+IS Auditor meninjau konfigurasi Firewall jaringan. Firewall jenis apakah yang tidak hanya memeriksa informasi port dan IP pada paket jaringan, melainkan juga melacak status dan fase koneksi jaringan yang sedang berlangsung untuk memblokir paket yang tidak masuk akal dalam sesi tersebut?
+{
+~Packet Filtering Firewall
+#Salah. Packet filter hanya melihat IP dan Port tanpa mempedulikan konteks/status percakapan.
+~Web Application Firewall (WAF)
+#Salah. WAF melihat payload/isi dari data lapisan aplikasi web (HTTP), bukan status sesi TCP dasar.
+=Stateful Inspection Firewall
+#Benar! Stateful firewall adalah standar firewall modern yang "mengingat" status koneksi (state table). Jika ada paket TCP "Acknowledge" masuk tanpa ada paket awal "Synchronize" yang dicatat di tabel statusnya, firewall akan langsung memblokir paket anomali tersebut.
+~Circuit-Level Gateway
+#Salah. Circuit-level memantau handshake TCP tetapi lebih sederhana dibandingkan stateful inspection modern.
+}
+
+::Domain 5 - 12::
+Salah satu kerentanan umum pada pengelolaan kata sandi pengguna adalah serangan "Rainbow Table", di mana peretas membandingkan hash kata sandi yang dicuri dengan tabel hash pra-komputasi (pre-computed hash table). Teknik kriptografi terbaik yang diimplementasikan pada database untuk MENGGAGALKAN serangan ini adalah:
+{
+~Mengharuskan kata sandi diubah setiap hari.
+#Salah. Ini menyulitkan pengguna dan tidak mengatasi akar masalah jika database hash dicuri.
+~Mengenkripsi file database menggunakan enkripsi simetris DES.
+#Salah. DES adalah algoritma lemah (usang), dan enkripsi database tidak sekuat teknik spesifik proteksi kata sandi.
+=Menambahkan nilai acak yang unik (Salting) pada setiap kata sandi pengguna sebelum dilakukan proses hashing.
+#Benar! "Salting" berarti menambahkan string karakter acak (salt) ke password pengguna sebelum di-hash. Ini membuat setiap hash menjadi unik (meskipun ada 10 pengguna dengan password yang sama "123456", hash mereka akan berbeda). Hal ini membuat serangan tabel prabentuk (Rainbow Table) sama sekali tidak berguna dan mustahil dilakukan.
+~Mengganti fungsi hash SHA-256 menjadi algoritma MD5.
+#Salah. MD5 sangat lemah dan sangat rentan terhadap kolisi, yang justru mempermudah peretas.
+}
+
+::Domain 5 - 13::
+Model Kontrol Akses Logis (Logical Access Control) di mana hak akses pengguna secara ketat ditentukan dan diberikan oleh sistem/administrator berdasarkan posisi jabatan, fungsi pekerjaan, dan tugas operasional mereka dalam organisasi dikenal sebagai:
+{
+~Discretionary Access Control (DAC)
+#Salah. DAC mengizinkan pemilik file (kreator) untuk bebas memberikan akses ke siapa saja yang mereka pilih.
+~Mandatory Access Control (MAC)
+#Salah. MAC bergantung pada label klasifikasi data kaku (misal: "Top Secret") yang dikendalikan secara sentral, biasanya di militer.
+=Role-Based Access Control (RBAC)
+#Benar! Dalam RBAC (Kontrol Akses Berbasis Peran), izin tidak diberikan per individu, melainkan dikaitkan pada sebuah 'Peran' (misalnya: Peran "Teller Bank"). Saat staf dipekerjakan sebagai Teller, mereka ditugaskan ke peran tersebut dan otomatis mewarisi semua hak aksesnya.
+~Physical Access Control
+#Salah. Ini adalah keamanan pintu dan gedung.
+}
+
+::Domain 5 - 14::
+Mekanisme "Data Loss Prevention" (DLP) dirancang utamanya untuk melindungi aset informasi dengan cara:
+{
+~Memblokir virus ransomware yang masuk dari internet.
+#Salah. Ini adalah fungsi dari sistem Antivirus atau Endpoint Detection & Response (EDR).
+~Memastikan data yang hilang dapat dipulihkan melalui tape backup.
+#Salah. Pemulihan kehilangan data adalah fungsi dari Sistem Pencadangan (Backup System).
+=Memantau, mendeteksi, dan memblokir data sensitif organisasi (seperti nomor kartu kredit atau rahasia dagang) agar tidak sengaja atau sengaja dikirim/bocor ke luar batas jaringan organisasi.
+#Benar! DLP adalah sistem keamanan (berbasis endpoint maupun network) yang menganalisis konten yang sedang dikirim (in-motion) atau digunakan. Jika mendeteksi pola data rahasia (misal format nomor KTP) dikirim via email eksternal atau disalin ke USB, DLP akan memblokirnya.
+~Meningkatkan kecepatan koneksi internet menggunakan kompresi data.
+#Salah. Ini adalah optimasi jaringan, bukan pencegahan kehilangan data.
+}
+
+::Domain 5 - 15::
+Auditor menemukan adanya kerentanan pada portal aplikasi web di mana penyerang dapat memasukkan skrip JavaScript berbahaya ke dalam kolom komentar. Skrip ini nantinya akan dieksekusi di browser milik pengunjung lain yang membaca komentar tersebut. Jenis serangan ini dikenal sebagai:
+{
+~SQL Injection (SQLi)
+#Salah. SQLi bertujuan mengeksekusi perintah manipulasi database (SQL) di backend, bukan skrip di browser pengguna lain.
+~Denial of Service (DoS)
+#Salah. DoS menargetkan pelumpuhan server, bukan menyuntikkan skrip ke browser klien.
+=Cross-Site Scripting (XSS)
+#Benar! Cross-Site Scripting (XSS) terjadi ketika aplikasi web yang tidak memvalidasi input secara benar mengizinkan peretas menyimpan skrip (Stored XSS) yang kemudian akan diunduh dan dieksekusi secara tanpa sadar oleh browser pengguna lain, sering kali untuk mencuri cookie sesi mereka.
+~Man-in-the-Middle (MitM)
+#Salah. MitM adalah pencegatan lalu lintas jaringan di tengah jalan.
+}
+
+::Domain 5 - 16::
+Kontrol keamanan mana yang merupakan pertahanan mitigasi TERBAIK dan PALING FUNDAMENTAL terhadap keberhasilan serangan Social Engineering (seperti Phishing, Baiting, dan Tailgating)?
+{
+~Pemasangan Intrusion Prevention System (IPS) yang mahal.
+#Salah. IPS tidak dapat mendeteksi karyawan yang dengan sukarela memberikan kata sandinya melalui telepon kepada peretas.
+~Konfigurasi firewall perimeter yang kuat.
+#Salah. Phishing via email biasanya melewati firewall karena port email/web dibuka untuk keperluan bisnis.
+=Program Pelatihan Kesadaran Keamanan (Security Awareness Training) yang dilakukan secara rutin dan komprehensif untuk seluruh karyawan.
+#Benar! Social engineering tidak menyerang kerentanan teknis, melainkan memanipulasi kelemahan psikologis manusia (kepercayaan, kepanikan, ketidaktahuan). Satu-satunya mitigasi paling efektif adalah menjadikan karyawan sebagai "Human Firewall" melalui edukasi dan pelatihan keamanan rutin.
+~Pembaruan tanda tangan antivirus setiap jam.
+#Salah. Antivirus tidak membantu jika karyawan mentransfer uang ke rekening palsu karena penipuan CEO Fraud (Business Email Compromise).
+}
+
+::Domain 5 - 17::
+Pada sebuah investigasi insiden, ditemukan bahwa sebuah program jahat bersembunyi jauh di dalam kernel sistem operasi. Program ini mampu menyembunyikan proses, file, dan koneksi jaringannya sehingga sistem Antivirus gagal mendeteksinya secara normal. Jenis malware ini diklasifikasikan sebagai:
+{
+~Ransomware
+#Salah. Ransomware sangat kentara karena ia mengenkripsi file dan meminta tebusan secara terang-terangan.
+~Worm
+#Salah. Worm adalah program yang mereplikasi dirinya sendiri secara otomatis melintasi jaringan.
+=Rootkit
+#Benar! Rootkit adalah jenis malware siluman yang sangat berbahaya karena ia menanamkan dirinya di level hak akses terdalam (level kernel/root). Ia mengubah fungsi sistem operasi itu sendiri sehingga alat keamanan standar akan "dibohongi" dan tidak melihat keberadaannya.
+~Spyware
+#Salah. Spyware mengamati pengguna, tetapi belum tentu memiliki kemampuan teknik siluman tingkat OS kernel (meski rootkit bisa memfasilitasi spyware).
+}
+
+::Domain 5 - 18::
+IS Auditor mengevaluasi praktik "Access Management" perusahaan. Tindakan operasional "Access Review" (Peninjauan Hak Akses) secara berkala yang dilakukan oleh manajer bisnis diperlukan utamanya untuk:
+{
+~Mempercepat sistem proses login (Single Sign-On).
+#Salah. Meninjau akses secara manual memakan waktu administratif, tidak mempercepat proses login logis.
+~Menyediakan anggaran TI tambahan.
+#Salah. Peninjauan akses tidak terkait penganggaran.
+=Memastikan kepatuhan terhadap prinsip hak akses minimal (Least Privilege) dan mencegah akumulasi hak akses berbahaya akibat perpindahan posisi karyawan (Privilege Creep).
+#Benar! Karyawan yang sering dimutasi atau berganti proyek cenderung mengumpulkan hak akses dari jabatan lamanya yang tidak pernah dihapus (Privilege Creep/Accumulation). Peninjauan ulang akses oleh manajer secara periodik memastikan akses yang tidak lagi relevan segera dicabut.
+~Mengubah nama pengguna (username) menjadi anonim.
+#Salah. Peninjauan tidak menganonimkan identitas.
+}
+
+::Domain 5 - 19::
+Sistem Antivirus tradisional (berbasis signature) kesulitan mendeteksi virus "Zero-Day" (ancaman baru yang belum pernah dilihat sebelumnya). Teknologi pertahanan Endpoint modern (seperti EDR / Endpoint Detection and Response) mengatasi keterbatasan ini dengan menggunakan:
+{
+~Database tanda tangan (signature) yang diunduh secara manual oleh pengguna.
+#Salah. Menambah signature tetap tidak akan mendeteksi varian virus baru yang belum ada signature-nya.
+~Pemberlakuan kata sandi biometrik saat membuka file PDF.
+#Salah. Kata sandi tidak mendeteksi perilaku kode jahat.
+=Analisis heuristik dan analisis perilaku (Behavioral Analysis) untuk mendeteksi eksekusi tindakan anomali dari sebuah program, terlepas dari apa nama atau struktur kodenya.
+#Benar! Teknologi EDR modern dan Antivirus Next-Gen tidak sekadar mencocokkan pola file (signature). Mereka menganalisis *perilaku* file saat dicoba dijalankan (misal: "Mengapa kalkulator.exe ini mencoba mengubah kunci registri OS dan mengontak IP Rusia?"). Analisis perilaku (Heuristik) memungkinkan sistem memblokir ancaman zero-day secara seketika.
+~Otomatis format sistem jika komputer dihidupkan.
+#Salah. Hal ini akan menghancurkan data pengguna.
+}
+
+::Domain 5 - 20::
+Untuk mengamankan manajemen perangkat seluler (BYOD - Bring Your Own Device), organisasi mengimplementasikan teknologi Mobile Device Management (MDM) dengan fitur "Containerization" (Kontainerisasi). Fungsi utama fitur keamanan ini adalah:
+{
+~Menghapus semua file foto pribadi pengguna secara otomatis.
+#Salah. Containerization justru dirancang untuk tidak menyentuh area privasi pengguna.
+~Memblokir sinyal GPS sehingga karyawan tidak dapat dilacak secara fisik.
+#Salah. Ini bukan tujuan pengelolaan keamanan data BYOD.
+=Memisahkan ruang penyimpanan dan eksekusi antara aplikasi dan data milik perusahaan dengan area personal (pribadi) milik karyawan di dalam perangkat ponsel yang sama.
+#Benar! Kontainerisasi menciptakan "ruang terisolasi" (sandbox) di dalam ponsel pribadi karyawan. Jika karyawan keluar dari perusahaan, TI hanya menghapus (remote wipe) area kontainer bisnis (email, aplikasi kantor) tanpa menghapus kontak atau foto pribadi karyawan, menjaga keseimbangan keamanan dan privasi.
+~Mengenkripsi data lalu lintas nirkabel pengguna dari peretas eksternal.
+#Salah. Itu adalah fungsi dari aplikasi VPN seluler, bukan kontainerisasi penyimpanan data.
+}
+
+::Domain 5 - 21::
+Apa perbedaan krusial antara "Vulnerability Assessment" (Penilaian Kerentanan) dan "Penetration Testing" (Uji Penetrasi)?
+{
+~Vulnerability Assessment adalah uji coba serangan secara manual, sedangkan Pen Test dilakukan sepenuhnya dengan skrip otomatis.
+#Salah. Terbalik. Pen test biasanya membutuhkan banyak usaha kreatif manual oleh ethical hacker.
+~Vulnerability Assessment mencari kerentanan keamanan fisik gedung, sedangkan Pen Test mencari celah sistem komputer logis.
+#Salah. Keduanya berfokus pada kerentanan sistem komputer/jaringan TI.
+=Vulnerability Assessment menggunakan pemindai untuk mengidentifikasi dan melaporkan celah potensial secara luas (detektif pasif), sedangkan Pen Test secara aktif menguji dan mencoba mengeksploitasi celah tersebut untuk membuktikan dampak kerusakannya secara nyata (eksplorasi aktif).
+#Benar! Penilaian kerentanan (scanning) bersifat luas namun pasif; ia hanya memberi daftar kelemahan ("Pintu ini tampaknya rusak"). Uji Penetrasi selangkah lebih jauh: ahli keamanan siber akan secara aktif mencoba menerobos ("Ayo kita coba dobrak pintunya dan lihat apakah kita bisa mencuri data"), membuktikan tingkat risiko siber yang sebenarnya.
+~Vulnerability Assessment hanya dapat dilakukan sekali setahun, sedangkan Pen Test dilakukan setiap minggu.
+#Salah. Vulnerability assessment (scan) justru lebih sering dilakukan (harian/mingguan), sedangkan Pen Test yang memakan waktu lama dilakukan tahunan atau setelah perubahan besar.
+}
+
+::Domain 5 - 22::
+Dalam prinsip perlindungan informasi (Privasi), standar seperti GDPR (General Data Protection Regulation) menekankan pada "Data Minimization" (Minimisasi Data). Artinya organisasi diwajibkan untuk:
+{
+~Hanya menyimpan data dalam bentuk kompresi algoritma yang sangat kecil (ZIP).
+#Salah. Minimisasi data berkaitan dengan hak dan privasi hukum pengumpulan informasi, bukan teknik kompresi ukuran file komputer.
+~Menyimpan semua data pelanggan selamanya sebagai bentuk pengarsipan sejarah perusahaan.
+#Salah. Menyimpan tanpa batas justru melanggar prinsip retensi privasi modern.
+=Hanya mengumpulkan dan memproses jumlah data pribadi yang benar-benar relevan dan mutlak diperlukan untuk mencapai tujuan layanan bisnis tertentu, tanpa mengumpulkan data ekstra yang berlebihan.
+#Benar! Minimisasi Data adalah prinsip hukum privasi fundamental. Jika perusahaan menjalankan layanan pengiriman berita email (newsletter), mereka cukup mengumpulkan nama dan alamat email; mereka dilarang meminta Nomor Induk Kependudukan (NIK) atau agama, karena tidak relevan/berlebihan untuk tujuan layanan tersebut.
+~Membagi data di berbagai basis data yang berbeda di luar negeri.
+#Salah. Ini adalah arsitektur distribusi data, sering kali bertentangan dengan keamanan jika disimpan di negara dengan privasi lemah.
+}
+
+::Domain 5 - 23::
+Organisasi Anda mengaktifkan layanan "Intrusion Detection System" (IDS) pada jaringan. Sensor IDS mengirimkan log peringatan bahwa ada serangan "SQL Injection", namun lalu lintas jaringan aplikasi tidak pernah terhenti dan sistem backend berhasil dikompromikan. Mengapa sistem IDS gagal melindungi server?
+{
+~Sensor IDS kehabisan memori.
+#Salah. Kegagalan mencegah bukan karena kehabisan memori, melainkan sifat arsitekturnya.
+~Tanda tangan (signature) SQL Injection di IDS tersebut kadaluwarsa.
+#Salah. Karena IDS "mengirimkan log peringatan", berarti IDS mendeteksinya; masalahnya adalah tindakannya.
+=IDS beroperasi sebagai sistem keamanan detektif pasif; ia dirancang hanya untuk memantau, mendeteksi, dan membunyikan alarm log anomali, BUKAN untuk secara otomatis memblokir atau menolak lalu lintas jaringan yang sedang berlangsung (seperti IPS).
+#Benar! Karakteristik bawaan dari Sistem Deteksi Intrusi (IDS) adalah *Out-of-band* (mendengarkan salinan lalu lintas). Ia tidak bisa menggugurkan paket data yang jahat. Untuk secara otomatis memblokir ancaman, organisasi harus menggunakan Sistem Pencegahan Intrusi (Intrusion Prevention System / IPS).
+~IDS salah mengklasifikasikannya sebagai aktivitas legal pengguna akhir.
+#Salah. Pernyataan menyebutkan bahwa IDS mengirimkan peringatan (alarm), jadi ia tidak salah mengklasifikasikan.
+}
+
+::Domain 5 - 24::
+IS Auditor mengevaluasi metode penghancuran data pada berbagai fasilitas departemen. Menghancurkan piringan keras (hard disk) menggunakan palu secara fisik dinilai kurang memadai dibandingkan mesin penghancur khusus (shredder/pulverizer) untuk data yang sangat rahasia. Alasan teknis utamanya adalah:
+{
+~Memukul dengan palu tidak menghancurkan sirkuit papan memori RAM.
+#Salah. Data rahasia utamanya berada di piringan magnetik (platter) hard disk, bukan RAM.
+~Palu dapat menyebabkan percikan api yang merusak ruang data center.
+#Salah. Masalah utamanya ada pada sisa pemulihan data, bukan sekadar K3 fisik (meski berbahaya).
+=Sebuah hantaman palu mungkin hanya membengkokkan piringan atau memecahkan rangka luar, sementara kepingan piringan utuh berukuran kecil masih dapat direkonstruksi oleh alat forensik canggih untuk memulihkan datanya.
+#Benar! Piringan magnetik memiliki kepadatan data ekstrem (jutaan bit dalam satu inci). Hanya melengkungkan atau memukul casing hard disk tidak cukup aman. Pecahan sekecil apapun dari piringan yang utuh secara mikroskopik masih dapat dibaca kembali dengan mikroskop magnetik (Magnetic Force Microscopy). Shredder menghancurkan piringan menjadi partikel debu tak berguna.
+~Perusahaan asuransi menolak membayar denda atas hard disk yang dipukul.
+#Salah. Asuransi tidak berkaitan dengan mekanisme kontrol kerahasiaan forensik ini.
+}
+
+::Domain 5 - 25::
+"Virtual Private Network" (VPN) memungkinkan akses aman staf jarak jauh ke jaringan perusahaan. Protokol keamanan VPN manakah yang paling banyak digunakan di industri karena kemampuannya memberikan otentikasi, integritas, dan enkripsi yang sangat kuat pada level Network Layer (Layer 3)?
+{
+~Secure Shell (SSH)
+#Salah. SSH umumnya digunakan untuk akses terminal remote spesifik, bukan untuk men-tunnel seluruh lalu lintas jaringan level-3 ke intranet.
+~File Transfer Protocol (FTP)
+#Salah. FTP mengirim data tanpa enkripsi secara default (plaintext).
+=IPsec (Internet Protocol Security)
+#Benar! IPsec adalah rangkaian protokol tangguh (menggunakan sub-protokol AH dan ESP) yang beroperasi pada lapisan Jaringan (Layer 3). Ia merupakan standar de-facto tingkat perusahaan untuk mengamankan koneksi VPN Site-to-Site maupun Remote Access dengan enkripsi lalu lintas data yang tidak tertembus.
+~Hypertext Transfer Protocol Secure (HTTPS)
+#Salah. HTTPS (SSL/TLS) bekerja pada level Aplikasi/Transport (sering digunakan untuk SSL VPN portal), tetapi IPsec lebih komprehensif pada level Layer 3 untuk konektivitas jaringan penuh.
+}
+
+::Domain 5 - 26::
+Dalam skema pertukaran identitas berfederasi (Federated Identity Management) antar organisasi yang berbeda, standar protokol berbasis XML manakah yang paling sering digunakan untuk menukar data otentikasi dan otorisasi secara aman?
+{
+~OpenID Connect
+#Salah. OpenID Connect dibangun di atas OAuth 2.0 dan menggunakan JSON/REST, bukan XML.
+~Kerberos
+#Salah. Kerberos digunakan untuk otentikasi di dalam satu jaringan lokal (seperti Active Directory), tidak dirancang untuk batas antar-organisasi secara natif.
+=Security Assertion Markup Language (SAML)
+#Benar! SAML adalah standar terbuka berbasis XML yang sangat luas digunakan dalam manajemen identitas berfederasi dan Single Sign-On (SSO) tingkat enterprise untuk menukar klaim keamanan antara Identity Provider (IdP) dan Service Provider (SP).
+~Lightweight Directory Access Protocol (LDAP)
+#Salah. LDAP adalah protokol untuk menanyakan dan memodifikasi layanan direktori, bukan standar federasi identitas berbasis XML.
+}
+
+::Domain 5 - 27::
+Perbedaan paling mendasar dalam operasional kriptografi algoritma simetris dan asimetris adalah:
+{
+~Kriptografi simetris menggunakan dua kunci yang berbeda, sedangkan asimetris menggunakan satu kunci.
+#Salah. Terbalik. Simetris menggunakan satu kunci, asimetris menggunakan dua kunci.
+=Kriptografi simetris menggunakan kunci rahasia yang sama untuk mengenkripsi dan mendekripsi data, sedangkan asimetris menggunakan sepasang kunci (publik dan privat) yang terkait secara matematis.
+#Benar! Dalam enkripsi simetris (seperti AES), kunci yang sama memegang peran enkripsi dan dekripsi. Dalam enkripsi asimetris (seperti RSA), satu kunci (publik) digunakan untuk mengenkripsi, dan kunci pasangannya (privat) digunakan untuk mendekripsi.
+~Kriptografi simetris jauh lebih lambat dalam memproses data dalam jumlah besar.
+#Salah. Kriptografi simetris justru jauh lebih cepat dan efisien untuk data berukuran besar.
+~Kriptografi asimetris tidak dapat digunakan untuk membuat tanda tangan digital.
+#Salah. Tanda tangan digital sangat bergantung pada penggunaan kunci privat dalam kriptografi asimetris.
+}
+
+::Domain 5 - 28::
+Algoritma enkripsi manakah di bawah ini yang merupakan standar algoritma kriptografi simetris yang direkomendasikan secara global untuk mengamankan data sensitif pemerintah dan komersial modern?
+{
+~Rivest-Shamir-Adleman (RSA)
+#Salah. RSA adalah algoritma enkripsi asimetris (kunci publik).
+~Data Encryption Standard (DES)
+#Salah. DES adalah algoritma simetris yang sudah usang dan terbukti tidak aman karena ukuran kuncinya yang pendek (56-bit).
+=Advanced Encryption Standard (AES)
+#Benar! AES (terutama AES-128, AES-192, dan AES-256) adalah standar enkripsi simetris modern yang sangat kuat, efisien, dan menjadi standar global de-facto untuk mengamankan data saat istirahat (data-at-rest) maupun saat transit.
+~Elliptic Curve Cryptography (ECC)
+#Salah. ECC adalah bentuk kriptografi asimetris yang sangat efisien, bukan simetris.
+}
+
+::Domain 5 - 29::
+Di dalam Public Key Infrastructure (PKI), apa peran dari Registration Authority (RA)?
+{
+~Menerbitkan dan menandatangani sertifikat digital secara kriptografis.
+#Salah. Menerbitkan dan menandatangani sertifikat adalah peran utama dari Certificate Authority (CA).
+~Mencabut sertifikat digital yang disusupi.
+#Salah. Pencabutan (revocation) adalah wewenang CA yang memelihara CRL.
+=Memverifikasi identitas pengguna atau perangkat yang meminta sertifikat digital sebelum permintaan tersebut diteruskan ke Certificate Authority (CA).
+#Benar! RA bertindak sebagai "petugas verifikasi identitas" (front-end). RA mengumpulkan bukti identitas dari pemohon, memvalidasinya, dan kemudian menginstruksikan CA untuk membuat dan menerbitkan sertifikat.
+~Menyimpan kunci privat pengguna sebagai cadangan (key escrow).
+#Salah. Menyimpan kunci privat cadangan bukan fungsi operasional utama RA.
+}
+
+::Domain 5 - 30::
+Teknologi kontrol keamanan yang digunakan untuk memverifikasi postur keamanan dari perangkat titik akhir (endpoint) seperti mengecek keberadaan antivirus yang aktif dan OS yang ter-patch sebelum mengizinkan perangkat tersebut terhubung ke jaringan internal disebut:
+{
+~Data Loss Prevention (DLP)
+#Salah. DLP memantau aliran data keluar untuk mencegah kebocoran informasi.
+~Virtual Private Network (VPN)
+#Salah. VPN membuat koneksi terenkripsi, tetapi tidak secara inheren memverifikasi kesehatan perangkat lokal.
+=Network Access Control (NAC)
+#Benar! NAC memeriksa profil kesehatan/postur (health check) dari sebuah perangkat saat mencoba mengakses jaringan. Jika perangkat tidak memenuhi kebijakan keamanan (misal: antivirus mati), NAC akan menempatkannya di jaringan karantina (quarantine VLAN) hingga diperbaiki.
+~Intrusion Prevention System (IPS)
+#Salah. IPS memblokir serangan pada lalu lintas jaringan, bukan memeriksa status agen di perangkat klien.
+}
+
+::Domain 5 - 31::
+Sebuah sistem dirancang untuk meniru layanan jaringan perusahaan yang rentan, dengan tujuan memancing peretas agar menyerangnya sehingga tim keamanan dapat mempelajari metode dan taktik serangan tanpa membahayakan sistem produksi yang asli. Sistem ini dikenal sebagai:
+{
+~Demilitarized Zone (DMZ)
+#Salah. DMZ adalah segmen jaringan nyata untuk mengekspos layanan publik secara aman.
+~Walled Garden
+#Salah. Walled garden adalah lingkungan terbatas yang mengontrol akses ke konten (seperti portal internet seluler).
+=Honeypot
+#Benar! Honeypot (atau Honeynet untuk skala jaringan) adalah umpan (decoy) yang dirancang agar terlihat seperti sistem yang memiliki kerentanan berharga untuk menarik penyerang, mencatat aktivitas mereka, dan mengalihkan perhatian dari aset produksi sesungguhnya.
+~Bastion Host
+#Salah. Bastion host adalah server khusus yang diperkuat secara maksimal yang berada di DMZ.
+}
+
+::Domain 5 - 32::
+Dalam klasifikasi ancaman keamanan informasi, serangan di mana pelaku mencoba berbagai kombinasi karakter secara sistematis satu per satu hingga menemukan kata sandi yang benar disebut sebagai:
+{
+~Dictionary Attack
+#Salah. Serangan kamus menggunakan daftar kata yang sudah ada sebelumnya (kamus) dan variasinya, bukan mencoba setiap kombinasi karakter yang memungkinkan.
+~Phishing Attack
+#Salah. Phishing menggunakan manipulasi sosial, bukan tebakan teknis otomatis.
+=Brute Force Attack
+#Benar! Serangan Brute Force adalah metode pemecahan kata sandi (atau enkripsi) dengan mencoba setiap kombinasi huruf, angka, dan simbol yang memungkinkan secara sistematis (exhaust search) sampai berhasil.
+~Man-in-the-Middle Attack
+#Salah. Ini adalah teknik pencegatan komunikasi, bukan penebakan kata sandi lokal.
+}
+
+::Domain 5 - 33::
+Manakah dari kontrol keamanan berikut yang paling tepat diterapkan untuk memitigasi risiko dari serangan "Dictionary Attack" dan "Brute Force Attack"?
+{
+~Menggunakan kata sandi yang mudah diingat dan menggantinya setiap 30 hari.
+#Salah. Kata sandi yang mudah diingat sangat rentan terhadap serangan kamus, terlepas dari seberapa sering diganti.
+~Menerapkan filter alamat IP lokal pada portal login.
+#Salah. Peretas menggunakan proksi atau botnet dengan IP berbeda untuk menghindari pemblokiran IP sederhana.
+=Menerapkan kebijakan kerumitan kata sandi (password complexity), panjang minimum, serta mengaktifkan fungsi penguncian akun otomatis (account lockout) setelah beberapa kali percobaan gagal.
+#Benar! Kata sandi yang panjang dan kompleks (huruf besar, kecil, angka, simbol) meningkatkan waktu komputasi serangan brute force hingga tingkat yang tidak masuk akal. Account lockout menggagalkan upaya serangan dengan langsung mengunci akun setelah misalnya 5 kali tebakan salah.
+~Memasang sertifikat SSL/TLS pada halaman login web.
+#Salah. SSL/TLS melindungi kata sandi dari penyadapan saat transit, namun tidak mencegah peretas mencoba login berulang kali.
+}
+
+::Domain 5 - 34::
+Data Loss Prevention (DLP) dirancang untuk melindungi data dalam tiga status utamanya. Saat solusi DLP diinstal pada perangkat laptop pengguna untuk memblokir aktivitas penyalinan data sensitif ke USB flash drive, DLP tersebut sedang melindungi data dalam status:
+{
+~Data in Transit (Data saat Berpindah)
+#Salah. Data in transit merujuk pada data yang bergerak melalui jaringan (misalnya email keluar).
+~Data at Rest (Data saat Istirahat)
+#Salah. Perlindungan data at rest utamanya melibatkan enkripsi hard disk/database secara keseluruhan.
+=Data in Use (Data saat Digunakan)
+#Benar! Saat data sedang diakses, dibuka, diproses di memori RAM, atau akan disalin ke clipboard/perangkat portabel oleh pengguna, data tersebut berada dalam status "Data in Use" (Data saat Digunakan). Endpoint DLP sangat fokus melindungi status ini.
+~Data in Cloud (Data di Awan)
+#Salah. Ini bukan salah satu dari tiga klasifikasi status data fundamental dalam arsitektur DLP.
+}
+
+::Domain 5 - 35::
+Dalam skenario serangan rekayasa sosial (Social Engineering), penyerang secara spesifik menargetkan individu berpangkat tinggi (seperti CEO, CFO, atau anggota dewan direksi) dengan pesan khusus yang dibuat agar terlihat sangat sah. Jenis serangan ini diklasifikasikan sebagai:
+{
+~Vishing (Voice Phishing)
+#Salah. Vishing menggunakan media telepon suara.
+~Spear Phishing biasa
+#Salah. Spear phishing memang ditargetkan ke individu tertentu, namun istilah yang lebih spesifik digunakan untuk menargetkan eksekutif tingkat atas.
+=Whaling
+#Benar! Whaling (perburuan paus) adalah sub-kategori khusus dari Spear Phishing di mana targetnya adalah individu yang memiliki profil sangat tinggi dan otoritas besar (eksekutif level-C), karena akses mereka bernilai sangat tinggi bagi peretas.
+~Pharming
+#Salah. Pharming mengarahkan lalu lintas dari situs web yang sah ke situs web palsu melalui peracunan DNS.
+}
+
+::Domain 5 - 36::
+Sebuah pesan diubah bentuknya secara kriptografis menggunakan kunci publik milik penerima. Untuk mengubah pesan tersebut kembali ke format yang dapat dibaca, penerima harus menggunakan:
+{
+~Kunci publik miliknya sendiri.
+#Salah. Kunci publik hanya dapat mengenkripsi, tidak dapat mendekripsi pesannya sendiri dalam sistem asimetris.
+~Kunci privat milik pengirim.
+#Salah. Penerima tidak pernah memiliki atau mengetahui kunci privat pengirim.
+=Kunci privat miliknya sendiri.
+#Benar! Dalam kriptografi asimetris yang dirancang untuk kerahasiaan, pesan dienkripsi dengan kunci publik penerima, sehingga HANYA pemegang kunci privat yang berpasangan dengan kunci publik tersebut (yaitu penerima itu sendiri) yang dapat mendekripsinya.
+~Kunci simetris berbasis Hash.
+#Salah. Ini adalah percampuran konsep yang tidak relevan.
+}
+
+::Domain 5 - 37::
+IS Auditor menemukan bahwa pengembang menyimpan kata sandi administrator untuk basis data secara "hardcoded" di dalam baris kode sumber aplikasi. Risiko keamanan TERBESAR dari praktik yang buruk ini adalah:
+{
+~Kata sandi tersebut tidak dapat diubah tanpa harus menulis ulang dan mengompilasi ulang seluruh aplikasi.
+#Benar! Selain fakta bahwa siapa pun yang dapat membaca kode sumber dapat melihat kata sandinya, secara operasional, jika kata sandi di-hardcode, organisasi kehilangan kemampuan untuk mengganti kata sandi secara berkala (rotasi sandi) tanpa melakukan perubahan kode aplikasi yang sangat mahal dan lambat.
+~Sistem tidak akan dapat terkoneksi ke server basis data pihak ketiga.
+#Salah. Hardcoded password tetap dapat digunakan untuk terkoneksi, namun secara tidak aman.
+~Aplikasi akan berjalan jauh lebih lambat karena harus membaca kode.
+#Salah. Hardcoded password dieksekusi sangat cepat, masalahnya bukan pada kinerja melainkan pada keamanan.
+~Fungsi Hashing pada basis data akan otomatis dinonaktifkan.
+#Salah. Hardcoding kata sandi aplikasi tidak memengaruhi pengaturan hashing di dalam mesin database itu sendiri.
+}
+
+::Domain 5 - 38::
+Arsitektur keamanan "Zero Trust" didasarkan pada prinsip fundamental bahwa:
+{
+~Semua pengguna dari internet luar dipercaya setelah melewati firewall perimeter, sedangkan pengguna dalam tidak dipercaya.
+#Salah. Zero Trust justru menghapus asumsi tersebut.
+~Hanya perangkat yang disediakan oleh perusahaan yang diizinkan terhubung ke jaringan.
+#Salah. Zero trust memungkinkan perangkat BYOD asalkan memenuhi syarat verifikasi keamanan.
+=Organisasi tidak boleh secara otomatis mempercayai entitas apa pun (baik di dalam maupun di luar perimeter jaringannya) dan harus memverifikasi setiap upaya akses sebelum memberikan otorisasi.
+#Benar! Konsep utama Zero Trust adalah "Never trust, always verify" (Jangan pernah percaya, selalu verifikasi). Tidak ada lagi batas jaringan yang dapat dipercaya; setiap pengguna, perangkat, dan permintaan koneksi aplikasi (bahkan dari dalam LAN perusahaan) harus diautentikasi dan diotorisasi secara terus-menerus.
+~Semua lalu lintas jaringan internal tidak perlu dienkripsi untuk menghemat beban CPU.
+#Salah. Zero Trust justru sangat menganjurkan enkripsi end-to-end (bahkan di dalam jaringan internal) karena tidak ada segmen yang dianggap sepenuhnya aman.
+}
+
+::Domain 5 - 39::
+Dalam penanganan insiden forensik digital (Digital Forensics), dokumen yang digunakan untuk secara ketat melacak setiap individu yang menemukan, mengumpulkan, memindahkan, menyimpan, dan menganalisis barang bukti dari lokasi kejadian hingga ruang sidang disebut:
+{
+~Incident Response Plan (Rencana Respons Insiden)
+#Salah. Ini adalah prosedur penanganan serangan, bukan pelacakan bukti.
+~Business Impact Analysis (Analisis Dampak Bisnis)
+#Salah. BIA adalah dokumen untuk kelangsungan bisnis.
+=Chain of Custody (Rantai Penjagaan)
+#Benar! Chain of Custody adalah dokumentasi kronologis yang memvalidasi bagaimana bukti disita, dikontrol, ditransfer, dan dianalisis. Ini sangat krusial di pengadilan untuk membuktikan bahwa bukti digital (seperti hard disk) tidak diubah atau diganti secara tidak sah oleh siapapun sejak diamankan.
+~Service Level Agreement (SLA)
+#Salah. SLA adalah kontrak layanan TI komersial.
+}
+
+::Domain 5 - 40::
+Prinsip "Defense in Depth" (Pertahanan Berlapis) dalam melindungi aset informasi Paling Baik dicontohkan dengan:
+{
+~Membeli firewall paling mahal dari vendor terkemuka dan menjadikannya satu-satunya titik pengamanan jaringan.
+#Salah. Mengandalkan satu komponen tunggal, betapapun mahalnya, adalah kebalikan dari pertahanan berlapis.
+~Menggabungkan tugas pengembangan aplikasi dan operasional jaringan di bawah satu manajer.
+#Salah. Ini adalah pelanggaran pemisahan tugas.
+=Menerapkan kombinasi kebijakan keamanan tertulis, kartu akses pintu masuk fisik, firewall perimeter, dan enkripsi data di dalam basis data untuk melindungi informasi pelanggan.
+#Benar! Defense in Depth berarti jika satu lapis kendali gagal atau berhasil ditembus peretas (misal: mereka melewati pintu depan), masih ada beberapa lapisan kontrol lain (seperti firewall dan enkripsi data) yang harus mereka tembus sebelum dapat mencuri aset sesungguhnya.
+~Mengenkripsi data hanya pada saat dikirim melalui email, namun membiarkannya terbuka di dalam server internal.
+#Salah. Ini meninggalkan lapisan "data at rest" tanpa perlindungan.
+}
+
+::Domain 5 - 41::
+Jenis perangkat jaringan apa yang secara spesifik dirancang untuk menghubungkan dan mengatur keamanan bagi karyawan jarak jauh (remote workers) ke jaringan intranet perusahaan melalui terowongan yang aman?
+{
+~Proxy Server
+#Salah. Proxy utamanya untuk mengatur lalu lintas keluar ke internet.
+~Intrusion Detection System (IDS)
+#Salah. IDS hanya memantau lalu lintas jaringan.
+=VPN Concentrator
+#Benar! VPN Concentrator adalah perangkat keras jaringan khusus (atau perangkat lunak) yang dirancang untuk membuat, mengelola, dan mengautentikasi banyak terowongan VPN (Virtual Private Network) dari pengguna jarak jauh yang datang secara bersamaan dengan kinerja enkripsi yang sangat cepat.
+~Layer 2 Switch
+#Salah. Switch mengatur lalu lintas fisik di dalam satu LAN.
+}
+
+::Domain 5 - 42::
+Dalam model keamanan Control Akses Diskresioner (Discretionary Access Control / DAC), siapa yang memiliki wewenang untuk menentukan dan mengubah hak akses terhadap sebuah file data?
+{
+~Chief Information Security Officer (CISO).
+#Salah. Dalam DAC, keamanan tidak dikontrol secara sentral.
+~Administrator Jaringan yang terpusat.
+#Salah. Ini lebih mendekati MAC (Mandatory Access Control).
+=Kreator atau Pemilik (Owner) dari file data tersebut.
+#Benar! Dalam DAC, pemilik aset/objek memiliki "kebijaksanaan" (discretion) penuh untuk memberikan atau mencabut akses kepada pengguna lain di dalam sistem (misalnya mengubah permission file di Windows/Linux).
+~Sistem secara otomatis berdasarkan label klasifikasi data.
+#Salah. Kontrol berdasarkan label klasifikasi sentral adalah Mandatory Access Control (MAC).
+}
+
+::Domain 5 - 43::
+Sebuah pesan email dari pimpinan proyek (Project Manager) ditangkap dalam perjalanan oleh peretas. Peretas mengubah jumlah anggaran di dalam email tersebut lalu meneruskannya ke departemen keuangan tanpa mengubah informasi pengirim aslinya. Serangan ini dikenal sebagai:
+{
+~Denial of Service (DoS)
+#Salah. DoS menargetkan kelumpuhan layanan, bukan memodifikasi isi pesan rahasia.
+~Eavesdropping (Penyadapan)
+#Salah. Penyadapan hanya membaca informasi (kompromi kerahasiaan), bukan memodifikasinya (kompromi integritas).
+=Man-in-the-Middle Attack (MitM)
+#Benar! Dalam serangan MitM (Orang-di-Tengah), penyerang secara rahasia mencegat relai komunikasi antara dua pihak. Penyerang tidak hanya bisa membaca (mengendus) data, tetapi juga mengubah isi data secara dinamis (tampering) tanpa disadari oleh kedua belah pihak.
+~Ransomware
+#Salah. Ransomware mengenkripsi data dan meminta uang tebusan.
+}
+
+::Domain 5 - 44::
+Pada proses forensik terhadap hard disk server yang disita, analis menggunakan alat untuk membuat "Bit-Stream Copy" (salinan sektor demi sektor). Mengapa salinan bit-stream jauh lebih disukai daripada melakukan salinan file standar (drag and drop)?
+{
+~Salinan bit-stream melakukan kompresi otomatis untuk menghemat ruang penyimpanan barang bukti.
+#Salah. Bit-stream justru menghasilkan file sebesar ukuran fisik hard disk aslinya.
+~Salinan bit-stream langsung mendekripsi file yang terkunci oleh peretas.
+#Salah. Menyalin tidak mendekripsi data.
+=Salinan bit-stream merekam keadaan fisik disk secara identik mutlak, termasuk sektor yang buruk, file yang telah dihapus (deleted files), dan data tersembunyi di area sisa ruang (slack space) yang tidak terjangkau oleh salinan sistem file biasa.
+#Benar! Forensik harus menghasilkan cerminan mutlak (forensic image). Salinan file sistem standar (drag-and-drop) akan melewatkan metadata penting, file yang dihapus, dan slack space di mana peretas sering kali menyembunyikan bukti digital (steganografi).
+~Salinan file standar terlalu cepat dan menyebabkan masalah pemanasan memori.
+#Salah. Kecepatan bukan masalah utama di sini.
+}
+
+::Domain 5 - 45::
+Untuk mengamankan jaringan Wi-Fi perusahaan dari akses ilegal, standar otentikasi nirkabel mana yang diwajibkan (best practice) yang mengintegrasikan titik akses Wi-Fi dengan server otentikasi terpusat (seperti RADIUS) sehingga setiap karyawan menggunakan akun mereka masing-masing, bukan satu kata sandi bersama?
+{
+~WPA2 Personal (Pre-Shared Key / PSK)
+#Salah. PSK berarti semua orang menggunakan satu kata sandi yang sama.
+~Wired Equivalent Privacy (WEP)
+#Salah. WEP adalah protokol usang yang sangat rentan diretas dan hanya menggunakan kunci bersama (PSK).
+=WPA2/WPA3 Enterprise (dengan protokol 802.1X)
+#Benar! Model Enterprise (WPA2/3 Enterprise) menggunakan protokol otentikasi IEEE 802.1X. Alih-alih satu sandi umum untuk semua, setiap pengguna memvalidasi koneksi nirkabel mereka menggunakan kredensial login unik mereka sendiri melalui server RADIUS perusahaan.
+~MAC Address Filtering (Pemfilteran Alamat MAC)
+#Salah. Pemfilteran MAC sangat lemah dan tidak dapat diskalakan; MAC sangat mudah dipalsukan (spoofed).
+}
+
+::Domain 5 - 46::
+Apa kegunaan utama dari teknik "Steganography" (Steganografi) dalam perlindungan dan transmisi informasi?
+{
+~Menerjemahkan alamat logis IP menjadi alamat fisik MAC.
+#Salah. Ini adalah fungsi dari protokol ARP (Address Resolution Protocol).
+~Memecahkan kode kriptografi tanpa menggunakan kunci aslinya.
+#Salah. Memecahkan enkripsi adalah Cryptanalysis (Kriptanalisis).
+=Menyembunyikan keberadaan dari data rahasia itu sendiri, misalnya dengan menyisipkan file teks ke dalam struktur kode piksel gambar digital biasa (covertext) sehingga tidak menarik kecurigaan.
+#Benar! Berbeda dengan kriptografi (yang membuat data menjadi acak tapi eksistensinya terlihat), steganografi adalah seni menyembunyikan eksistensi atau keberadaan pesan. Jika disisipkan ke dalam foto atau audio, orang awam tidak akan tahu ada pesan tersembunyi di dalamnya.
+~Mencegah serangan virus sektor booting pada komputer desktop.
+#Salah. Ini dilakukan oleh kontrol Secure Boot atau Antivirus.
+}
+
+::Domain 5 - 47::
+Dalam struktur manajemen hak akses (Identity and Access Management), sebuah sistem IAM otomatis menghapus akses karyawan ke sistem finansial perusahaan tepat pada pukul 17:00 di hari terakhir kerja mereka berdasarkan data dari departemen SDM. Proses ini disebut:
+{
+~Provisioning (Penyediaan)
+#Salah. Penyediaan adalah memberikan hak akses kepada karyawan baru.
+~Re-certification (Sertifikasi Ulang)
+#Salah. Ini adalah proses validasi hak akses secara periodik oleh manajer.
+=De-provisioning (Pencabutan Penyediaan / Penonaktifan)
+#Benar! Pencabutan (De-provisioning) adalah fungsi vital dari IAM yang mengotomatisasi penghapusan identitas digital dan pencabutan hak akses secara tepat waktu ketika karyawan mengundurkan diri (offboarding) atau diberhentikan.
+~Data Normalization (Normalisasi Data)
+#Salah. Ini adalah teknik perancangan database.
+}
+
+::Domain 5 - 48::
+Sebuah perangkat keras kriptografis khusus yang dipasang secara fisik pada server untuk mengelola, membuat, dan melindungi penyimpanan kunci digital (keys) secara terenkripsi agar kunci tersebut tidak pernah diekspos ke memori RAM aplikasi disebut sebagai:
+{
+~Trusted Platform Module (TPM)
+#Salah. TPM ada di motherboard PC/Laptop untuk otentikasi boot OS, tanpa modul skalabilitas komersial tingkat server untuk mengelola banyak kunci transaksi.
+~Secure Sockets Layer (SSL)
+#Salah. SSL adalah protokol perangkat lunak untuk lalu lintas web terenkripsi.
+=Hardware Security Module (HSM)
+#Benar! HSM adalah perangkat fisik anti-rusak (tamper-resistant) yang menyediakan komputasi kriptografi dan sangat aman untuk melindungi kunci privat. Sangat esensial dalam infrastruktur perbankan (seperti pemrosesan PIN ATM) dan Certificate Authorities tingkat tinggi.
+~Smart Card Reader
+#Salah. Pembaca kartu pintar (smart card) digunakan untuk akses titik akhir/pengguna.
+}
+
+::Domain 5 - 49::
+IS Auditor memeriksa log firewall jaringan dan menemukan banyak paket dengan alamat IP sumber yang berasal dari blok IP internal privat perusahaan (seperti 10.x.x.x) namun masuk dari arah antarmuka internet luar (eksternal). Ini kemungkinan besar mengindikasikan serangan:
+{
+~Denial of Service (DoS)
+#Salah. DoS dapat menggunakan teknik ini, namun nama teknik spesifik pemalsuan identitas ini memiliki istilah sendiri.
+~Session Hijacking
+#Salah. Pembajakan sesi mengambil alih ID cookie web yang sudah terotentikasi.
+=IP Spoofing
+#Benar! IP Spoofing terjadi ketika penyerang memalsukan struktur paket dengan memodifikasi Alamat IP Sumber agar terlihat seperti berasal dari jaringan internal tepercaya. Firewall yang dikonfigurasi dengan benar (anti-spoofing) harus langsung membuang paket jaringan privat yang masuk dari jalur eksternal.
+~Cross-Site Scripting (XSS)
+#Salah. XSS adalah kelemahan lapisan aplikasi web.
+}
+
+::Domain 5 - 50::
+"Principle of Least Privilege" (Prinsip Hak Istimewa Minimal) yang merupakan pondasi dari arsitektur keamanan Zero Trust mensyaratkan bahwa:
+{
+~Pengguna hanya diberikan hak akses yang secara teknis dibutuhkan untuk jangka waktu yang paling lama.
+#Salah. Hak akses seharusnya diberikan untuk batas waktu yang paling singkat (just-in-time access).
+~Administrator sistem tidak perlu memiliki otentikasi multi-faktor.
+#Salah. Akun berhak istimewa wajib menggunakan MFA.
+=Pengguna, proses komputasi, dan perangkat hanya boleh diberikan hak akses tingkat terendah yang mutlak diperlukan untuk melaksanakan fungsi dan tugas pekerjaan mereka yang sah.
+#Benar! Prinsip dasar akses keamanan (Least Privilege) adalah tidak memberikan akses secara berlebihan (default-deny). Jika staf pemasaran hanya butuh akses "Membaca" (Read-only) data pelanggan, jangan beri mereka akses "Mengubah" (Write/Edit), untuk membatasi kerusakan jika akun mereka diretas.
+~Seluruh direktori data dienkripsi dengan kata sandi pribadi karyawan yang minimal.
+#Salah. Ini berkaitan dengan kebijakan sandi pribadi yang salah kaprah.
+}
+
+::Domain 5 - 51::
+Dalam pengumpulan bukti digital forensik, analis harus mematuhi prinsip "Order of Volatility" (Urutan Volatilitas). Berdasarkan prinsip ini, data manakah yang HARUS dikumpulkan paling pertama saat menginvestigasi server yang masih menyala?
+{
+~File log yang tersimpan di hard disk.
+#Salah. Hard disk adalah penyimpanan non-volatile (data tidak hilang saat listrik mati), sehingga bukan prioritas utama.
+~Cadangan data (backup) di pita magnetik.
+#Salah. Data backup bersifat permanen dan sangat tidak volatile.
+=Isi dari memori RAM (Random Access Memory), register CPU, dan cache.
+#Benar! Menurut order of volatility, bukti yang paling mudah hilang (volatile) jika sistem dimatikan atau waktu berlalu harus diambil pertama kali. Memori RAM, register, dan tabel routing dinamis adalah yang paling volatile.
+~Konfigurasi file sistem operasi di direktori utama.
+#Salah. File konfigurasi di disk tidak akan hilang saat server dimatikan.
+}
+
+::Domain 5 - 52::
+Perbedaan UTAMA antara serangan Cross-Site Scripting (XSS) dan Cross-Site Request Forgery (CSRF) pada keamanan aplikasi web adalah:
+{
+~XSS menargetkan server basis data, sedangkan CSRF menargetkan server web.
+#Salah. Keduanya menargetkan lapisan aplikasi dan browser pengguna, bukan server basis data secara langsung.
+=XSS mengeksploitasi kepercayaan pengguna terhadap sebuah situs web, sedangkan CSRF mengeksploitasi kepercayaan situs web terhadap browser pengguna yang sudah terotentikasi.
+#Benar! XSS menyuntikkan skrip jahat ke situs tepercaya yang kemudian dieksekusi oleh korban (menyerang pengguna). CSRF "memaksa" browser pengguna (yang sedang login) untuk mengirimkan perintah yang tidak diinginkan ke aplikasi web tepercaya tersebut (memanfaatkan sesi pengguna yang sah).
+~XSS menggunakan bahasa SQL, sedangkan CSRF menggunakan bahasa JavaScript.
+#Salah. Keduanya umumnya menggunakan JavaScript atau manipulasi HTTP request, sementara SQL digunakan pada SQL Injection.
+~XSS memanipulasi alamat MAC, sedangkan CSRF memanipulasi alamat IP.
+#Salah. Keduanya adalah serangan lapisan aplikasi (Layer 7), bukan lapisan jaringan/datalink.
+}
+
+::Domain 5 - 53::
+Untuk mengontrol dan memantau penggunaan layanan cloud pihak ketiga oleh karyawan (termasuk mendeteksi Shadow IT dan menegakkan kebijakan keamanan), organisasi sebaiknya mengimplementasikan:
+{
+~Intrusion Prevention System (IPS)
+#Salah. IPS fokus pada ancaman jaringan internal dan perimeter, bukan kontrol spesifik pada aplikasi cloud pihak ketiga.
+~Virtual Private Network (VPN)
+#Salah. VPN mengamankan koneksi, tetapi tidak memantau atau mengontrol fungsi di dalam aplikasi cloud.
+=Cloud Access Security Broker (CASB)
+#Benar! CASB adalah titik penegakan kebijakan keamanan yang ditempatkan antara pengguna layanan cloud dan aplikasi cloud. CASB memantol aktivitas cloud, mengelola identitas, mendeteksi Shadow IT, dan mencegah kebocoran data (DLP) ke layanan cloud eksternal.
+~Web Application Firewall (WAF)
+#Salah. WAF melindungi aplikasi web *milik* organisasi dari serangan, bukan memantau akses karyawan ke cloud eksternal.
+}
+
+::Domain 5 - 54::
+Karakteristik UTAMA yang membedakan "Advanced Persistent Threat" (APT) dari serangan siber biasa (seperti malware atau ransomware umum) adalah:
+{
+~APT selalu menggunakan teknik serangan DDoS bervolume besar.
+#Salah. APT justru sering kali sangat senyap dan menghindari deteksi, berbeda dengan DDoS yang berisik.
+~APT menyerang secara akal ke jutaan pengguna secara bersamaan.
+#Salah. Serangan acak massal adalah karakteristik worm/botnet biasa, sedangkan APT sangat bertarget.
+=APT dilakukan oleh penyerang yang memiliki sumber daya tinggi (seperti aktor yang disponsori negara), sangat terarah, dan bertujuan untuk mempertahankan akses tersembunyi di dalam jaringan selama mungkin guna mencuri data strategis.
+#Benar! APT bukanlah serangan "hit and run". Penyerang APT (Advanced Persistent Threat) menyusup dengan sangat hati-hati, mempertahankan pijakan persisten di jaringan, dan bersembunyi selama berbulan-bulan atau bertahun-tahun untuk mengekstraksi informasi sensitif.
+~APT hanya dapat mengeksploitasi perangkat keras fisik, bukan perangkat lunak.
+#Salah. APT menggunakan berbagai vektor, termasuk eksploitasi perangkat lunak (zero-day) dan rekayasa sosial.
+}
+
+::Domain 5 - 55::
+Dalam manajemen kunci kriptografi (Key Management), mekanisme "Key Escrow" sering kali dipersyaratkan oleh kebijakan perusahaan. Tujuan UTAMA dari praktik ini adalah:
+{
+~Untuk memastikan kunci enkripsi kedaluwarsa secara otomatis setiap bulan.
+#Salah. Kedaluwarsa kunci dikelola oleh siklus hidup sertifikat (PKI), bukan fungsi escrow.
+~Untuk mencegah penggunaan kunci publik palsu.
+#Salah. Validasi kunci publik adalah fungsi dari Certificate Authority (CA) dan Digital Certificates.
+=Untuk memastikan bahwa organisasi atau pihak berwenang dapat mendekripsi data rahasia perusahaan jika kunci privat milik karyawan tersebut hilang, atau jika karyawan tersebut meninggal/keluar dari perusahaan secara tiba-tiba.
+#Benar! Key Escrow adalah penyimpanan salinan kunci kriptografi (biasanya kunci privat/dekripsi) pada pihak ketiga atau repositori terpusat yang aman, sehingga data bisnis yang dienkripsi karyawan tetap dapat dipulihkan jika kunci aslinya hilang atau tidak dapat diakses.
+~Untuk mempercepat proses enkripsi data di jaringan.
+#Salah. Escrow adalah sistem penyimpanan kunci, tidak berdampak pada kecepatan pemrosesan enkripsi.
+}
+
+::Domain 5 - 56::
+IS Auditor mengevaluasi kontrol keamanan nirkabel (Wireless Security). Jenis serangan di mana penyerang memasang titik akses (access point) palsu yang menggunakan nama jaringan (SSID) yang sama persis dengan jaringan resmi perusahaan untuk memancing pengguna agar terhubung, dikenal sebagai:
+{
+~Rogue Access Point
+#Salah. Rogue AP adalah titik akses yang dipasang tanpa izin di jaringan internal (biasanya oleh karyawan), namun tidak selalu meniru SSID resmi.
+=Evil Twin Attack
+#Benar! "Evil Twin" adalah variasi serangan Wi-Fi di mana penyerang sengaja membuat titik akses (AP) dengan SSID dan parameter yang identik dengan jaringan sah (sering kali dengan sinyal yang lebih kuat) agar korban terkecoh dan menghubungkan perangkatnya, sehingga penyerang dapat menyadap lalu lintas mereka (MitM).
+~War Driving
+#Salah. War driving adalah aktivitas berkeliling mencari jaringan Wi-Fi yang tidak aman.
+~MAC Spoofing
+#Salah. Ini adalah teknik mengubah alamat fisik perangkat jaringan.
+}
+
+::Domain 5 - 57::
+Dalam mematuhi regulasi privasi data (seperti GDPR), metode perlindungan data manakah yang bersifat "irreversible" (tidak dapat dibalik) sehingga data tersebut sama sekali tidak dapat lagi dikaitkan dengan individu tertentu, bahkan jika kunci rahasianya digabungkan?
+{
+~Pseudonymization (Pseudonimisasi)
+#Salah. Pseudonimisasi menyembunyikan identitas asli (misal diganti dengan ID acak), namun masih dapat dibalik (reversible) jika seseorang memiliki akses ke tabel pemetaan referensinya.
+~Data Encryption (Enkripsi Data)
+#Salah. Enkripsi dapat dibalik dengan menggunakan kunci dekripsi yang benar.
+=Anonymization (Anonimisasi)
+#Benar! Anonimisasi adalah proses modifikasi data secara permanen dan tidak dapat dibalik (irreversible) sehingga subjek data tidak dapat lagi diidentifikasi secara langsung maupun tidak langsung. Data anonim sering kali berada di luar cakupan regulasi privasi yang ketat.
+~Tokenization (Tokenisasi)
+#Salah. Tokenisasi mengganti data dengan token yang tidak berarti, tetapi sistem aslinya masih menyimpan pemetaan token ke data aslinya (reversible).
+}
+
+::Domain 5 - 58::
+Dalam arsitektur keamanan "Zero Trust", konsep membagi jaringan pusat data menjadi zona-zona kontrol keamanan yang sangat kecil (hingga ke tingkat beban kerja/workload individual) untuk mencegah pergerakan lateral peretas (lateral movement) disebut:
+{
+~Virtual Private Network (VPN)
+#Salah. VPN adalah lorong enkripsi untuk komunikasi, bukan partisi infrastruktur internal.
+~Demilitarized Zone (DMZ)
+#Salah. DMZ memisahkan jaringan internal dari eksternal, namun biasanya berupa segmen besar, bukan partisi hingga tingkat workload individual.
+=Microsegmentation (Mikrosegmentasi)
+#Benar! Mikrosegmentasi menciptakan zona keamanan yang sangat presisi di dalam jaringan (seringkali berbasis perangkat lunak) hingga ke tingkat server atau aplikasi individual. Jika satu server diretas, peretas tidak dapat bergerak ke server di sebelahnya karena tertahan oleh kebijakan mikrosegmentasi.
+~Subnetting
+#Salah. Subnetting adalah pembagian jaringan logis TCP/IP yang luas, namun secara default tidak memiliki kontrol kebijakan keamanan internal (firewalling) seketat mikrosegmentasi.
+}
+
+::Domain 5 - 59::
+Dalam konfigurasi protokol TLS (Transport Layer Security) atau VPN, IS Auditor merekomendasikan penggunaan cipher suite yang mendukung "Perfect Forward Secrecy" (PFS). Keuntungan keamanan UTAMA dari pengaktifan PFS adalah:
+{
+~Meningkatkan kecepatan enkripsi dengan menggunakan algoritma simetris yang lebih pendek.
+#Salah. PFS justru membutuhkan pertukaran kunci difusi yang lebih kompleks, tidak semata-mata mempercepat enkripsi.
+=Memastikan bahwa jika kunci privat jangka panjang (master private key) dari server bocor di masa depan, penyerang tetap tidak akan dapat mendekripsi lalu lintas sesi masa lalu yang telah direkam.
+#Benar! Perfect Forward Secrecy (PFS) menggunakan algoritma seperti Ephemeral Diffie-Hellman (DHE/ECDHE) yang menghasilkan kunci sesi unik dan sementara untuk setiap percakapan. Jika kunci utama server dicuri kelak, lalu lintas lama yang terekam tetap aman karena tidak menggunakan kunci utama tersebut untuk enkripsi sesi.
+~Mencegah pengguna yang tidak memiliki sertifikat klien untuk terhubung ke server.
+#Salah. Ini adalah fungsi dari Mutual TLS (mTLS), bukan PFS.
+~Memungkinkan perangkat keras lama yang tidak mendukung kriptografi modern untuk tetap terhubung.
+#Salah. PFS justru membutuhkan dukungan kriptografi modern (ephemeral keys).
+}
+
+::Domain 5 - 60::
+Dalam pelaksanaan "Penetration Testing", apa yang membedakan pendekatan "Double-Blind Testing" (sering disebut Red Teaming) dari uji penetrasi biasa?
+{
+~Auditor dan penyerang tidak saling mengenal.
+#Salah. Bukan ini maksud dari double-blind.
+~Penyerang tidak diberikan informasi apapun tentang sistem (Blind), dan mereka juga tidak boleh menggunakan alat otomatis.
+#Salah. Penggunaan alat otomatis diizinkan.
+=Penyerang tidak memiliki informasi awal mengenai target (Blind), dan staf operasi/keamanan dari target tidak diberitahu sebelumnya bahwa pengujian sedang berlangsung (sehingga "Blind" ganda).
+#Benar! Pada Double-Blind test, tim penyerang (Red Team) bertindak seolah-olah peretas sungguhan tanpa info awal, DAN tim pertahanan internal (Blue Team) tidak diberi tahu adanya tes ini. Ini mengevaluasi secara riil efektivitas deteksi dan respons dari tim keamanan operasional sehari-hari.
+~Sistem target diuji dua kali oleh dua perusahaan yang berbeda secara bersamaan.
+#Salah. Ini bukan definisi dari metode double-blind.
+}
+
+::Domain 5 - 61::
+IS Auditor meninjau sistem penyimpanan log (Log Management). Agar file log sistem (seperti audit trail) memiliki integritas yang kuat dan dapat diterima sebagai alat bukti forensik/hukum yang sah, infrastruktur penyimpanan sebaiknya menggunakan teknologi:
+{
+~RAID 0 (Disk Striping)
+#Salah. RAID 0 meningkatkan kinerja tetapi tidak memiliki toleransi kesalahan maupun integritas pencegahan modifikasi.
+~Flash Drive (USB)
+#Salah. USB sangat tidak andal dan mudah dimodifikasi atau hilang.
+=WORM (Write Once, Read Many) / Immutable Storage.
+#Benar! Penyimpanan WORM (atau Immutable Storage) memastikan bahwa data log yang telah ditulis ke dalam media penyimpanan sama sekali tidak dapat diubah, ditimpa, atau dihapus oleh siapapun (termasuk administrator) hingga masa retensinya habis, menjamin integritas bukti digital secara absolut.
+~Network Attached Storage (NAS) standar.
+#Salah. NAS standar mengizinkan administrator dengan hak akses untuk mengubah atau menghapus file.
+}
+
+::Domain 5 - 62::
+Untuk mencegah serangan lapisan aplikasi (Layer 7) pada basis data seperti SQL Injection (SQLi), teknik pengkodean (coding) preventif yang PALING EFEKTIF dan harus diterapkan oleh pengembang (developer) adalah:
+{
+~Memasang Firewall Jaringan Stateful.
+#Salah. Firewall jaringan biasa tidak memeriksa payload HTTP untuk serangan SQLi.
+~Mengenkripsi seluruh tabel basis data (TDE).
+#Salah. Enkripsi melindungi data at rest, tetapi jika SQLi berhasil, database akan mendekripsinya secara otomatis bagi penyerang karena perintah tersebut dianggap sah.
+=Menggunakan Parameterized Queries (Kueri Berparameter) atau Prepared Statements.
+#Benar! Parameterized queries (atau Prepared Statements) adalah metode paling kuat mencegah SQLi. Teknik ini memisahkan struktur kode SQL dari data input pengguna, sehingga input jahat hanya akan diperlakukan murni sebagai string teks biasa dan tidak pernah dieksekusi sebagai perintah basis data.
+~Menyembunyikan pesan kesalahan rinci (error messages) dari pengguna.
+#Salah. Ini adalah langkah pengamanan dasar (Obscurity) agar peretas tidak mendapat info struktur DB, tetapi tidak mencegah serangan SQLi dasar.
+}
+
+::Domain 5 - 63::
+Dalam kebijakan "Bring Your Own Device" (BYOD), salah satu risiko keamanan terbesar adalah pencampuran (data mixing) antara data pribadi karyawan dan data rahasia perusahaan pada ponsel yang sama. Teknologi MDM mengatasi hal ini melalui fitur:
+{
+~Geofencing
+#Salah. Geofencing membatasi akses berdasarkan lokasi fisik GPS perangkat.
+~Jailbreak Detection
+#Salah. Ini mendeteksi jika OS perangkat telah dimodifikasi secara tidak aman, bukan untuk memisahkan data.
+=Containerization / Sandboxing
+#Benar! Kontainerisasi (Containerization) menciptakan "ruang terenkripsi terpisah" di dalam perangkat karyawan khusus untuk aplikasi dan data perusahaan. Kebijakan ini mencegah data perusahaan disalin ke aplikasi pribadi (misalnya WhatsApp pribadi), mengatasi masalah pencampuran data.
+~Remote Wipe (Penghapusan Jarak Jauh)
+#Salah. Remote wipe adalah respons reaktif jika perangkat hilang, bukan solusi mencegah pencampuran data saat perangkat masih dipakai.
+}
+
+::Domain 5 - 64::
+Langkah teknis pertama yang dilakukan oleh tim forensik terhadap hard disk yang diduga berisi barang bukti kejahatan siber (setelah disita) sebelum melakukan analisis file adalah:
+{
+~Mencetak seluruh file yang berformat dokumen teks.
+#Salah. Ini mengubah metadata "last accessed" dan merusak integritas bukti.
+~Menjalankan pemindaian anti-virus pada hard disk tersebut.
+#Salah. Antivirus dapat mengubah atau menghapus file (karantina), yang menghancurkan integritas barang bukti.
+=Menghubungkan hard disk tersebut menggunakan alat "Write-Blocker" perangkat keras dan membuat salinan bit-stream (forensic image).
+#Benar! Aturan emas forensik digital adalah *jangan pernah menganalisis bukti asli secara langsung*. Hard disk harus dihubungkan melalui "write-blocker" (alat yang mencegah penulisan sekecil apapun ke disk) untuk membuat "Forensic Image" (salinan bit-ke-bit). Semua analisis selanjutnya HANYA dilakukan pada salinan image tersebut.
+~Menghidupkan ulang (reboot) sistem operasi dari hard disk tersebut untuk melihat riwayat login.
+#Salah. Proses booting akan mengubah ratusan file log dan metadata di hard disk tersebut secara otomatis, merusak barang bukti.
+}
+
+::Domain 5 - 65::
+Praktik keamanan "Port Security" pada perangkat Network Switch di lapisan Data Link (Layer 2) sangat efektif untuk mencegah serangan:
+{
+~Denial of Service (DoS) dari internet publik.
+#Salah. Port security beroperasi di LAN internal, tidak memblokir serangan lapisan internet eksternal.
+~Serangan SQL Injection.
+#Salah. SQLi beroperasi di lapisan aplikasi (Layer 7).
+=MAC Flooding dan pemasangan perangkat tidak sah (Rogue Devices) ke port jaringan di dinding kantor.
+#Benar! Port Security pada switch dikonfigurasi untuk membatasi jumlah dan alamat fisik (MAC Address) tertentu yang diizinkan untuk mengirim data melalui port tersebut. Ini mencegah seseorang mencabut kabel dari printer dan mencolokkannya ke laptop pribadi mereka (rogue device), serta mencegah serangan MAC Flooding yang mencoba membebani tabel memori switch.
+~Serangan Man-in-the-Middle melalui jaringan Wi-Fi.
+#Salah. Port security diaplikasikan pada port fisik switch kabel (wired), bukan Wi-Fi secara inheren.
+}
+
+::Domain 5 - 66::
+Perbedaan konseptual antara prinsip "Need-to-Know" (Kebutuhan untuk Tahu) dan "Least Privilege" (Hak Akses Minimal) adalah:
+{
+~Need-to-Know mengatur hak akses administrator sistem, sedangkan Least Privilege mengatur pengguna biasa.
+#Salah. Keduanya berlaku untuk semua tingkatan pengguna.
+~Keduanya adalah istilah yang dapat dipertukarkan secara teknis (sinonim) dalam IAM.
+#Salah. Keduanya memiliki fokus yang berbeda.
+=Need-to-Know berfokus pada pembatasan akses hanya pada data/informasi spesifik yang dibutuhkan untuk tugas tertentu, sedangkan Least Privilege berfokus pada pemberian tingkat wewenang (seperti baca, tulis, eksekusi) yang paling rendah pada sistem/aplikasi untuk melakukan tugas tersebut.
+#Benar! "Need to Know" menentukan *apa* (informasi/objek) yang boleh Anda lihat (misal: HR hanya boleh melihat data gaji departemennya). "Least Privilege" menentukan *tingkat kontrol* apa yang Anda miliki atas objek tersebut (misal: Anda hanya boleh "Membaca" data tersebut, bukan "Menghapus" atau "Mengeditnya").
+~Need-to-Know adalah prinsip kepatuhan hukum, sedangkan Least Privilege adalah fiksi keamanan TI.
+#Salah. Keduanya adalah prinsip keamanan TI yang valid.
+}
+
+::Domain 5 - 67::
+Dalam siklus penanganan insiden, kapan eskalasi kepada penegak hukum (Law Enforcement) atau otoritas regulasi eksternal seharusnya dipertimbangkan dan dilakukan?
+{
+~Seketika setelah IDS mendeteksi pemindaian port (port scan) dari IP anonim.
+#Salah. Port scan terjadi ribuan kali sehari; melaporkan hal ini tidak logis dan membuang waktu penegak hukum.
+~Setelah tim TI berhasil menghapus semua jejak peretasan agar perusahaan terlihat memiliki kontrol yang baik.
+#Salah. Menghapus jejak (tampering with evidence) justru membuat polisi kesulitan menyelidiki dan merupakan pelanggaran hukum.
+=Setelah insiden tervalidasi sebagai serangan kejahatan siber yang berdampak material (seperti pelanggaran data pelanggan) dan keputusan pelaporan tersebut telah disetujui oleh Tim Hukum dan Manajemen Eksekutif.
+#Benar! Melibatkan penegak hukum memiliki implikasi hukum, reputasi, dan operasional (mereka bisa menyita server sebagai bukti). Keputusan ini harus dikoordinasikan oleh pimpinan eksekutif dan departemen hukum perusahaan setelah insiden tervalidasi dampaknya, atau jika undang-undang (seperti wajib lapor kebocoran data) mengharuskannya.
+~Hanya jika perusahaan asuransi siber (cyber insurance) menolak untuk membayar klaim.
+#Salah. Pelaporan harus berdasarkan regulasi dan kejahatan, bukan sekadar respons atas klaim asuransi yang ditolak.
+}
+
+::Domain 5 - 68::
+Sebuah pesan teks SMS diterima oleh seorang eksekutif perusahaan yang menyatakan bahwa paket kiriman mereka tertahan, disertai dengan tautan berbahaya yang meminta kredensial login. Teknik rekayasa sosial spesifik ini dikenal sebagai:
+{
+~Vishing
+#Salah. Vishing menggunakan telepon (Voice phishing).
+~Pharming
+#Salah. Pharming memanipulasi DNS agar pengguna diarahkan ke situs palsu meski mengetik alamat yang benar.
+=Smishing
+#Benar! Smishing (SMS Phishing) adalah teknik manipulasi psikologis di mana peretas menggunakan pesan teks (SMS atau aplikasi pesan singkat) yang menipu untuk memikat korban agar memberikan informasi pribadi, mengklik tautan jahat, atau mengunduh malware ke ponsel mereka.
+~Tailgating
+#Salah. Tailgating adalah mengikuti seseorang ke gedung tanpa kartu akses (keamanan fisik).
+}
+
+::Domain 5 - 69::
+Arsitektur Internet of Things (IoT) di lingkungan perusahaan sering kali dinilai oleh auditor memiliki profil risiko keamanan yang sangat buruk karena:
+{
+~Perangkat IoT selalu memakan bandwidth jaringan perusahaan secara maksimal.
+#Salah. Perangkat IoT (seperti sensor suhu) seringkali hanya mengirim paket data berukuran kecil (kilobyte).
+~Perangkat IoT tidak dapat diintegrasikan dengan aplikasi seluler.
+#Salah. Perangkat IoT sangat sering dikendalikan melalui aplikasi seluler.
+=Perangkat IoT sering kali memiliki kata sandi default yang di-hardcode (tidak bisa diubah), kurangnya mekanisme pembaruan patch, dan kekuatan pemrosesan yang terlalu kecil untuk menjalankan algoritma enkripsi standar.
+#Benar! Titik kelemahan klasik IoT adalah pabrikannya tidak memprioritaskan keamanan. Banyak perangkat IoT masih menggunakan kata sandi bawaan pabrik, tidak dapat diperbarui (unpatchable), dan CPU-nya terlalu lemah untuk mendukung enkripsi atau autentikasi tingkat lanjut, membuatnya rentan diretas menjadi botnet (misal: Mirai botnet).
+~Perangkat IoT hanya beroperasi dengan menggunakan protokol IP versi 6 (IPv6).
+#Salah. IoT dapat berjalan baik di IPv4 maupun IPv6, ini bukan kelemahan keamanan.
+}
+
+::Domain 5 - 70::
+Seorang IS Auditor meninjau program Manajemen Patch perusahaan. Mereka menemukan bahwa server produksi baru menerima pembaruan (patch) keamanan rata-rata 6 bulan setelah patch tersebut dirilis oleh vendor perangkat lunak. Risiko UTAMA dari kelambatan (lag) yang sangat panjang ini adalah:
+{
+~Vendor perangkat lunak akan mencabut garansi secara otomatis.
+#Salah. Ini mungkin melanggar SLA dukungan, tapi risiko siber lebih mendesak.
+~Tim operasional harus bekerja lembur setiap enam bulan.
+#Salah. Ini masalah logistik staf.
+=Sistem produksi terus terekspos terhadap kerentanan (vulnerability) yang sudah diketahui secara publik (N-day exploits) untuk waktu yang lama, memberikan kesempatan bagi penyerang untuk mengeksploitasi sistem menggunakan alat peretas komersial yang tersedia secara luas.
+#Benar! Ketika patch dirilis, vendor (dan peretas) mendeskripsikan kerentanan yang diperbaikinya. Kerentanan yang tidak ditambal selama berbulan-bulan (disebut 1-day atau N-day exploit) sangat mudah diserang karena alat peretasannya (seperti di Metasploit) sudah dipublikasikan secara terbuka di internet.
+~Server akan otomatis me-restart diri mereka sendiri setiap hari.
+#Salah. Server tidak secara otomatis me-restart karena menunda patch.
+}
+
+::Domain 5 - 71::
+"Buffer Overflow" adalah salah satu kerentanan aplikasi yang paling sering digunakan untuk mengambil alih sistem. Kerentanan ini terjadi utamanya karena kegagalan pengembang perangkat lunak dalam:
+{
+~Menyimpan kunci enkripsi secara asimetris.
+#Salah. Tidak berhubungan dengan enkripsi.
+~Memastikan kompatibilitas aplikasi dengan sistem operasi generasi sebelumnya.
+#Salah. Buffer overflow adalah cacat logika pengkodean, bukan masalah backward compatibility.
+=Melakukan validasi batasan panjang data input (bounds checking) sebelum menyimpan data tersebut ke dalam blok memori yang dialokasikan (buffer).
+#Benar! Buffer overflow terjadi ketika aplikasi menerima input data yang lebih besar dari kapasitas memori (buffer) yang telah dialokasikan. Jika program tidak memvalidasi ukuran inputnya, sisa data tersebut akan melimpah dan menimpa area memori penting lainnya, memungkinkan peretas menyisipkan dan mengeksekusi kode perintah (shellcode) jahat mereka sendiri.
+~Melakukan pemantauan antarmuka lalu lintas jaringan aplikasi.
+#Salah. Pemantauan adalah fungsi keamanan operasional, bukan pencegahan kecacatan penulisan memori di tingkat kode (coding error).
+}
+
+::Domain 5 - 72::
+Dalam postur operasi keamanan tingkat lanjut, aktivitas "Threat Hunting" (Perburuan Ancaman) berbeda dengan Respons Insiden tradisional karena Threat Hunting bersifat:
+{
+~Pasif; hanya bertindak saat firewall memberikan laporan adanya serangan masuk.
+#Salah. Itu adalah sifat reaktif.
+~Diotomatisasi; hanya menggunakan skrip pemindai tanpa campur tangan manusia.
+#Salah. Threat hunting justru sangat bergantung pada analisis dan intuisi manusia.
+=Proaktif dan iteratif; analis secara aktif mencari ancaman tersembunyi yang telah melewati kontrol keamanan yang ada (bypass) dengan berasumsi bahwa jaringan sebenarnya sudah disusupi (Assumed Breach).
+#Benar! Respons insiden biasanya reaktif (menunggu alarm IDS berbunyi). Threat Hunting bersifat sangat proaktif; analis bertolak dari asumsi bahwa jaringan perusahaan "telah diretas", kemudian mereka memburu anomali tersembunyi, beaconing malware, atau pergerakan lateral yang gagal dideteksi oleh alat keamanan otomatis (SIEM/IDS).
+~Reaktif; berfokus semata-mata pada memulihkan file dari ransomware.
+#Salah. Pemulihan adalah fungsi respons insiden dan kelangsungan bisnis.
+}
+
+::Domain 5 - 73::
+Untuk mengamankan akses administratif (remote desktop/SSH) ke server-server penting yang berada di dalam zona keamanan tinggi (seperti CDE/Cardholder Data Environment), IS Auditor merekomendasikan penggunaan "Bastion Host" atau "Jump Box". Apa tujuan keamanan utama dari arsitektur ini?
+{
+~Sebagai server yang menampung cadangan (backup) database secara terenkripsi.
+#Salah. Jump box bukan tempat penyimpanan cadangan data.
+~Sebagai umpan (decoy) untuk menjebak peretas agar tidak menyerang server asli.
+#Salah. Itu adalah fungsi dari Honeypot.
+=Memaksa semua koneksi manajemen administratif dari LAN untuk melalui satu titik masuk tunggal yang dikontrol secara ketat (choke point), dipantau ketat, dan sering kali dilengkapi dengan MFA dan perekaman sesi, sebelum melompat ke server target.
+#Benar! Jump box (Bastion Host) digunakan agar administrator tidak dapat langsung remote (RDP/SSH) dari laptop mereka ke server kritis. Mereka wajib masuk dulu ke Jump Box yang sangat aman ini (choke point). Arsitektur ini mengurangi eksposur dan mempermudah pemantauan ketat (audit logging) terhadap siapa yang mengakses server rahasia.
+~Mempercepat kecepatan transfer data (bandwidth) antara administrator dan server.
+#Salah. Menambah lompatan (hop) jaringan biasanya tidak mempercepat bandwidth, tujuannya murni keamanan kontrol akses.
+}
+
+::Domain 5 - 74::
+Dalam mengamankan Application Programming Interfaces (API) yang terbuka ke internet, mekanisme operasional "Rate Limiting" (Pembatasan Laju) dan "Throttling" sangat dianjurkan untuk diimplementasikan di gerbang API (API Gateway). Tujuan keamanan UTAMANYA adalah untuk melindungi sistem dari:
+{
+~Serangan Injeksi SQL (SQLi).
+#Salah. SQLi dicegah dengan validasi input, bukan pembatasan jumlah akses.
+~Pencurian token otentikasi (OAuth Token Theft).
+#Salah. Pencurian token dimitigasi dengan TLS dan masa kedaluwarsa singkat, bukan rate limiting.
+=Serangan Distributed Denial of Service (DDoS), API Scraping yang berlebihan, dan upaya serangan Brute-Force pada kredensial login.
+#Benar! Rate limiting (misal: membatasi satu IP maksimal 100 permintaan per menit) mencegah aplikasi kewalahan akibat serangan DoS/DDoS lapisan 7, menghentikan bot yang mencoba mengeruk data (scraping) secara massal, dan mencegah peretas mencoba jutaan kata sandi berturut-turut (brute force).
+~Penyusupan virus ke dalam pusat data internal.
+#Salah. Virus ditangani oleh antimalware/endpoint security.
+}
+
+::Domain 5 - 75::
+Di dalam investigasi Forensik Digital, setelah analis membuat salinan bit-stream (forensic image) dari hard disk yang disita, analis menggunakan fungsi "Hashing" (seperti SHA-256) pada disk asli dan file image tersebut. Jika nilai Hash dari keduanya cocok (identik), ini memberikan asuransi/bukti hukum atas:
+{
+~Kerahasiaan (Confidentiality) data dalam disk tersebut belum dibocorkan.
+#Salah. Hash tidak membuktikan data belum dibaca orang lain.
+~Ketersediaan (Availability) dari hard disk tersebut untuk dianalisis lebih lanjut.
+#Salah. Ketersediaan tidak dibuktikan oleh algoritma hashing.
+=Integritas (Integrity) bahwa salinan forensik tersebut adalah replika yang identik dan mutlak sama dengan hard disk asli, membuktikan tidak ada data yang diubah selama proses penyalinan (Chain of Evidence terjamin).
+#Benar! Di pengadilan, Anda harus membuktikan bahwa file yang Anda tunjukkan sebagai bukti belum dimodifikasi/ditanam (tampered) oleh penyelidik. Mencocokkan nilai hash dari sumber asli dan salinan forensik adalah satu-satunya metode matematis yang diterima secara hukum untuk membuktikan integritas (keaslian tak terbantahkan) barang bukti digital.
+~Terkaitnya kunci asimetris pada hard disk tersebut dengan pemiliknya.
+#Salah. Ini mencampuradukkan konsep PKI dengan pembuktian forensik.
+}
+
+::Domain 5 - 76::
+Saat mengaudit program Kesadaran Keamanan (Security Awareness Program) perusahaan, metrik mana yang PALING TEPAT digunakan oleh IS Auditor untuk membuktikan efektivitas program tersebut dalam mengubah perilaku karyawan?
+{
+~Jumlah karyawan yang menghadiri sesi pelatihan tahunan.
+#Salah. Kehadiran hanya mengukur kepatuhan (compliance), bukan efektivitas perubahan perilaku.
+~Persentase karyawan yang lulus ujian tertulis setelah pelatihan.
+#Salah. Lulus ujian teori tidak menjamin karyawan akan bertindak dengan benar di situasi nyata.
+=Penurunan jumlah insiden keamanan yang disebabkan oleh kesalahan pengguna dan penurunan metrik rasio klik (click-rate) pada simulasi phishing internal.
+#Benar! Efektivitas program kesadaran diukur dari perubahan perilaku aktual di lapangan, seperti berkurangnya klik pada tautan phishing atau menurunnya insiden infeksi malware karena kelalaian pengguna.
+~Jumlah poster keamanan yang dipasang di area kantor.
+#Salah. Ini adalah metrik upaya (effort), bukan metrik hasil (outcome).
+}
+
+::Domain 5 - 77::
+Dalam prinsip "Privacy by Design" (Privasi Berdasarkan Desain), pendekatan perlindungan data harus bersifat proaktif dan bukan reaktif. Ini berarti bahwa:
+{
+~Data hanya dilindungi jika ada ancaman serangan yang terdeteksi oleh sistem.
+#Salah. Ini adalah pendekatan reaktif.
+~Privasi hanya diterapkan pada fase akhir pengujian sebelum sistem diluncurkan.
+#Salah. Menerapkan privasi di akhir sering kali sudah terlambat dan mahal.
+=Kontrol privasi dan keamanan data tertanam kuat di dalam arsitektur sistem TI dan proses bisnis sejak tahap perencanaan awal (fase desain).
+#Benar! Privacy by Design mensyaratkan bahwa privasi menjadi pengaturan bawaan (default) dan diintegrasikan ke dalam sistem sejak awal siklus pengembangan (fase desain), bukan ditambahkan sebagai perbaikan (patch) setelah sistem selesai.
+~Organisasi hanya mematuhi regulasi privasi jika diminta oleh regulator.
+#Salah. Pendekatan proaktif berarti kepatuhan sudah melekat tanpa perlu ditegur.
+}
+
+::Domain 5 - 78::
+Sebuah bank mengizinkan karyawannya untuk menggunakan perangkat seluler pribadi untuk mengakses email perusahaan (BYOD). Kontrol mana yang memberikan perlindungan TERBAIK untuk memastikan data perusahaan tidak hilang jika perangkat tersebut dicuri?
+{
+~Mengharuskan pengguna memasang anti-virus di ponsel mereka.
+#Salah. Anti-virus mencegah malware, bukan mengamankan data dari pencurian fisik.
+~Melacak lokasi perangkat menggunakan GPS setiap saat.
+#Salah. Pelacakan GPS melanggar privasi pribadi karyawan dan tidak mencegah pencuri mengekstrak data.
+=Menerapkan solusi Mobile Device Management (MDM) yang memisahkan data perusahaan ke dalam kontainer terenkripsi dan memungkinkan penghapusan jarak jauh (remote wipe) khusus pada data perusahaan.
+#Benar! Solusi MDM dengan fitur kontainerisasi memungkinkan organisasi melindungi dan menghapus data perusahaan dari jarak jauh (remote wipe) jika perangkat hilang, tanpa memengaruhi atau menghapus foto dan data pribadi milik karyawan.
+~Mewajibkan pengguna untuk menandatangani perjanjian kerahasiaan (NDA).
+#Salah. NDA adalah kontrol administratif yang tidak dapat mencegah pencuri mengakses data.
+}
+
+::Domain 5 - 79::
+IS Auditor menemukan bahwa skor CVSS (Common Vulnerability Scoring System) dari sebuah kerentanan di server internal adalah "Kritis" (9.8). Namun, Manajer Keamanan memutuskan untuk menunda penambalan (patching) hingga bulan depan. Alasan bisnis apa yang PALING dapat membenarkan keputusan (risk acceptance) ini?
+{
+~Tim TI terlalu sibuk dengan proyek migrasi cloud.
+#Salah. Kesibukan tim bukan justifikasi yang dapat diterima untuk mengabaikan kerentanan kritis.
+~Server tersebut menjalankan sistem operasi yang sudah usang.
+#Salah. OS usang justru memperparah risiko, bukan membenarkan penundaan.
+=Server tersebut sepenuhnya terisolasi dari internet dan jaringan internal lainnya (air-gapped), dan hanya memproses data uji non-sensitif.
+#Benar! Konteks bisnis dan lingkungan sangat penting. Meskipun skor CVSS teknisnya tinggi, jika server terisolasi (tidak ada vektor serangan dari luar) dan datanya tidak bernilai (dampak rendah), maka risiko aktualnya rendah, sehingga penundaan patch dapat dibenarkan.
+~Patch tersebut belum disertifikasi oleh vendor antivirus.
+#Salah. Patch OS disertifikasi oleh vendor OS, bukan vendor antivirus.
+}
+
+::Domain 5 - 80::
+Fungsi dari sistem "Privileged Access Management" (PAM) dalam lingkungan TI tingkat perusahaan adalah untuk:
+{
+~Mencatat waktu kehadiran karyawan di pintu masuk utama gedung.
+#Salah. Ini adalah sistem kontrol akses fisik (Physical Access Control).
+~Menyaring lalu lintas web yang masuk ke server publik.
+#Salah. Ini adalah fungsi dari Web Application Firewall (WAF).
+=Melindungi, memantau, dan mengelola akses akun tingkat super-user (seperti root atau administrator) melalui brankas kredensial, rotasi sandi otomatis, dan perekaman sesi.
+#Benar! Akun berhak istimewa (privileged accounts) adalah target utama peretas. PAM bertindak sebagai brankas aman; administrator tidak mengetahui kata sandi root secara langsung, melainkan harus "meminjam" akses melalui portal PAM yang merekam setiap tindakan mereka untuk tujuan audit.
+~Memberikan hak akses yang sama kepada seluruh karyawan perusahaan.
+#Salah. Ini melanggar prinsip Least Privilege.
+}
+
+::Domain 5 - 81::
+Model komputasi awan (Cloud Computing) manakah yang membebankan tanggung jawab TERTINGGI kepada pelanggan (organisasi) dalam mengelola kontrol keamanan informasi?
+{
+~Software as a Service (SaaS)
+#Salah. Dalam SaaS, vendor mengelola hampir segalanya, dari infrastruktur hingga keamanan aplikasi.
+~Platform as a Service (PaaS)
+#Salah. Dalam PaaS, vendor mengelola OS dan middleware, klien mengelola aplikasi dan data.
+=Infrastructure as a Service (IaaS)
+#Benar! Dalam IaaS (seperti menyewa VM di AWS/Azure), vendor hanya mengamankan pusat data fisik dan perangkat keras (hypervisor). Pelanggan memikul tanggung jawab penuh untuk mengamankan OS, aplikasi, data, firewall, dan enkripsi.
+~Function as a Service (FaaS)
+#Salah. FaaS (Serverless) membebaskan pelanggan dari manajemen OS dan server.
+}
+
+::Domain 5 - 82::
+Dalam audit terhadap kebijakan privasi perusahaan, auditor menemukan bahwa pelanggan tidak dapat menemukan opsi untuk menolak pengumpulan data pelacakan di situs web perusahaan. Praktik ini secara langsung melanggar prinsip regulasi privasi data terkait dengan:
+{
+~Data Portability (Portabilitas Data)
+#Salah. Portabilitas adalah hak untuk memindahkan data ke layanan lain.
+~Right to be Forgotten (Hak untuk Dilupakan)
+#Salah. Ini adalah hak untuk meminta data dihapus.
+=Consent and Choice (Persetujuan dan Pilihan)
+#Benar! Regulasi privasi modern (seperti GDPR) mensyaratkan bahwa pengumpulan data harus didasari oleh persetujuan (consent) yang jelas, eksplisit, dan pengguna harus diberikan pilihan (opt-out) yang mudah untuk menolak pelacakan.
+~Data Minimization (Minimisasi Data)
+#Salah. Ini berkaitan dengan pembatasan jumlah data yang dikumpulkan.
+}
+
+::Domain 5 - 83::
+Ancaman utama dari perkembangan teknologi Komputasi Kuantum (Quantum Computing) terhadap keamanan informasi saat ini berada pada ranah:
+{
+~Menghancurkan perangkat keras server tradisional melalui radiasi kuantum.
+#Salah. Komputasi kuantum tidak menghancurkan hardware.
+~Memintas sistem keamanan biometrik dengan membuat klon data fisik.
+#Salah. Kloning biometrik tidak terkait dengan algoritma kuantum.
+=Kemampuannya untuk memecahkan algoritma kriptografi asimetris (seperti RSA dan ECC) yang banyak digunakan di internet dalam waktu yang sangat singkat.
+#Benar! Algoritma asimetris saat ini bergantung pada kesulitan matematis faktorisasi prima, yang sangat sulit bagi komputer klasik namun dapat dipecahkan dengan mudah oleh komputer kuantum menggunakan Algoritma Shor, mengancam keamanan infrastruktur PKI (TLS/SSL).
+~Mengubah alamat IP di internet secara acak sehingga lalu lintas tidak dapat dilacak.
+#Salah. Routing jaringan bukan sasaran utama kerentanan kuantum.
+}
+
+::Domain 5 - 84::
+IS Auditor meninjau kontrol keamanan fisik pada fasilitas pusat data. Manakah dari kontrol berikut yang merupakan contoh dari "Detective Physical Control" (Kontrol Fisik Detektif)?
+{
+~Pagar kawat berduri di sekeliling area gedung.
+#Salah. Pagar adalah kontrol fisik preventif (mencegah orang masuk).
+~Kunci pintu biometrik pada ruang server.
+#Salah. Kunci biometrik mencegah akses tidak sah (preventif).
+=Kamera Closed-Circuit Television (CCTV) dan Sensor Gerak (Motion Sensors).
+#Benar! CCTV, sensor gerak, dan alarm tidak secara fisik mencegah seseorang mendobrak pintu, tetapi mereka akan mendeteksi penyusupan dan merekam aktivitas tersebut untuk diinvestigasi (fungsi detektif).
+~Kartu identitas karyawan (ID Badge).
+#Salah. ID Badge digunakan untuk otentikasi/pencegahan.
+}
+
+::Domain 5 - 85::
+Dalam skema keamanan "Defense in Depth", bagaimana sebaiknya organisasi meletakkan sistem deteksi intrusi (IDS) untuk memberikan visibilitas keamanan yang optimal?
+{
+~Hanya diletakkan di luar perimeter firewall menghadap ke internet (eksternal).
+#Salah. Jika hanya di luar, IDS hanya melihat serangan yang mungkin sudah diblokir firewall, dan kehilangan visibilitas serangan internal.
+~Hanya diletakkan di dalam jaringan LAN internal yang terpercaya.
+#Salah. Jika hanya di dalam, organisasi buta terhadap pola serangan dari luar yang belum menembus firewall.
+=Diletakkan di berbagai titik strategis: di luar firewall (melihat ancaman publik), di dalam DMZ (melihat ancaman ke server publik), dan di dalam LAN (mendeteksi pergerakan lateral).
+#Benar! Praktik Defense in Depth mewajibkan penempatan sensor (NIDS) di berbagai titik jaringan untuk mengamati paket yang masuk dari luar, paket yang menembus ke DMZ, serta aktivitas mencurigakan dari karyawan di jaringan internal (lateral movement).
+~Hanya dipasang pada perangkat laptop pengguna akhir.
+#Salah. IDS jaringan (NIDS) tidak dipasang di perangkat pengguna (itu Host-based IDS / HIDS).
+}
+
+::Domain 5 - 86::
+Sebuah institusi kesehatan mengenkripsi seluruh basis data pasien mereka (Data at Rest). Jika terjadi insiden penyusupan dan basis data tersebut berhasil disalin (exfiltrated) oleh peretas, apa alasan UTAMA insiden ini mungkin tidak dianggap sebagai "Pelanggaran Data" (Data Breach) yang wajib dilaporkan secara publik menurut banyak regulasi privasi?
+{
+~Peretas berjanji tidak akan membocorkan data tersebut.
+#Salah. Janji peretas tidak memiliki kekuatan hukum atau kepercayaan keamanan.
+=Data tersebut dienkripsi dengan standar yang kuat dan peretas tidak berhasil mencuri kunci dekripsinya (encryption keys), sehingga data tetap tidak dapat dibaca (unintelligible).
+#Benar! Banyak regulasi privasi (termasuk HIPAA/GDPR) memiliki pengecualian pelaporan (Safe Harbor) jika data yang dicuri telah dienkripsi dengan kuat dan kunci kriptografinya aman. Karena data berupa teks akal yang tak bisa dibaca, privasi pasien tidak terekspos secara nyata.
+~Pihak institusi kesehatan berhasil menemukan alamat IP penyerang.
+#Salah. Mengetahui IP tidak mengurangi dampak kebocoran informasi pribadi.
+~Sistem backup masih memiliki salinan data pasien yang utuh.
+#Salah. Kegagalan ketersediaan (availability) bukan fokus dari pelanggaran privasi (confidentiality).
+}
+
+::Domain 5 - 87::
+IS Auditor merekomendasikan penggantian protokol manajemen jaringan dari SNMPv2 menjadi SNMPv3 pada perangkat router dan switch. Keuntungan utama apa yang ditawarkan oleh SNMPv3 untuk perlindungan aset jaringan?
+{
+~SNMPv3 menggunakan bandwidth yang jauh lebih sedikit daripada SNMPv2.
+#Salah. Kecepatan atau penggunaan bandwidth bukanlah peningkatan utama di v3.
+~SNMPv3 secara otomatis mengonfigurasi IP perangkat (mirip DHCP).
+#Salah. Protokol SNMP digunakan untuk monitoring/manajemen, bukan manajemen IP dinamis.
+=SNMPv3 mendukung otentikasi kriptografis yang kuat dan enkripsi muatan data, sedangkan SNMPv2 mengirimkan string komunitas (community strings) dalam format teks biasa (plaintext).
+#Benar! SNMP versi 1 dan 2c mengirim kredensial (community strings) dalam teks biasa (cleartext), sehingga mudah disadap oleh peretas. SNMPv3 menyediakan fitur keamanan modern berupa otentikasi yang kuat dan enkripsi untuk melindungi manajemen perangkat jaringan dari penyadapan dan pemalsuan.
+~SNMPv3 mampu mendeteksi virus di dalam lalu lintas jaringan.
+#Salah. SNMP adalah protokol manajemen perangkat, bukan mesin pemindai anti-virus.
+}
+
+::Domain 5 - 88::
+Manajemen memutuskan untuk mengimplementasikan solusi "Data Classification" dengan menggunakan perangkat lunak yang memberi label tag metada (metadata tagging) pada dokumen secara otomatis. Agar proses ini efektif dan berjalan dengan baik, persyaratan paling fundamental yang harus diselesaikan LEBIH DULU adalah:
+{
+~Menghapus semua file yang berusia lebih dari satu tahun.
+#Salah. Penghapusan file dilakukan sesuai kebijakan retensi, bukan prasyarat klasifikasi.
+~Membeli sistem penyimpanan cloud berkapasitas sangat besar.
+#Salah. Kapasitas penyimpanan tidak menyelesaikan masalah tata kelola klasifikasi.
+=Manajemen (Data Owner) harus telah mendefinisikan dan mendokumentasikan kebijakan klasifikasi data, kategori sensitivitas, dan aturan bisnisnya secara jelas.
+#Benar! Alat teknis tidak bisa bekerja tanpa aturan logika. Sebelum menerapkan perangkat lunak pelabelan otomatis (DLP/Tagging), organisasi wajib memiliki Tata Kelola Klasifikasi Data (Policy) yang disetujui, mendefinisikan apa itu "Rahasia", "Publik", dan bagaimana menanganinya.
+~Mengenkripsi semua komputer karyawan dengan BitLocker.
+#Salah. Enkripsi disk penuh (FDE) adalah kontrol terpisah dari klasifikasi data logis.
+}
+
+::Domain 5 - 89::
+Dalam penanganan keamanan perangkat titik akhir (Endpoint Security), apa tujuan utama dari mekanisme "Endpoint Detection and Response" (EDR) jika dibandingkan dengan Antivirus tradisional?
+{
+~EDR memindai file setiap kali komputer dihidupkan untuk mencari malware lama.
+#Salah. Ini adalah perilaku Antivirus pemindai disk tradisional.
+=EDR memantau dan mencatat aktivitas perilaku perangkat (seperti proses eksekusi, koneksi jaringan, dan perubahan registri) secara real-time untuk mendeteksi anomali, memberikan kemampuan investigasi forensik jarak jauh, dan merespons ancaman secara dinamis.
+#Benar! Berbeda dengan Antivirus yang hanya memblokir file jahat (preventif pasif), EDR bekerja seperti kotak hitam (black box) pesawat: merekam semua aktivitas perilaku di endpoint untuk memungkinkan tim keamanan mendeteksi intrusi lanjutan (Advanced Threats), melakukan perburuan ancaman (Threat Hunting), dan mengisolasi perangkat secara remote.
+~EDR mengenkripsi koneksi internet karyawan dari kafe publik.
+#Salah. Ini adalah fungsi dari perangkat lunak VPN.
+~EDR secara otomatis menghapus perangkat lunak bajakan yang diinstal pengguna.
+#Salah. Pembersihan lisensi dilakukan oleh alat Software Metering/Asset Management.
+}
+
+::Domain 5 - 90::
+Seorang karyawan berhasil masuk (login) ke portal aplikasi perusahaan, namun tidak diizinkan untuk melihat laporan keuangan kuartalan. Dalam kerangka kerja Identitas dan Akses (IAM), penolakan fungsi spesifik ini disebut sebagai penolakan:
+{
+~Identification (Identifikasi)
+#Salah. Identifikasi adalah saat pengguna mengklaim siapa dirinya (misal memasukkan username).
+~Authentication (Autentikasi)
+#Salah. Karyawan berhasil login, artinya autentikasi (pembuktian identitas via sandi) sudah berhasil.
+=Authorization (Otorisasi)
+#Benar! Otorisasi (Authorization) terjadi SETELAH otentikasi berhasil. Ini adalah proses di mana sistem mengecek hak akses pengguna: "Anda sudah membuktikan Anda adalah Andi (Otentikasi), tapi apakah Anda memiliki izin (Otorisasi) untuk melihat laporan keuangan ini?"
+~Accounting (Akuntansi)
+#Salah. Akuntansi adalah perekaman aktivitas login tersebut ke dalam log audit (audit trail).
+}
+
+::Domain 5 - 91::
+IS Auditor meninjau kontrol fisik bangunan organisasi. Mengapa pintu keluar darurat (fire exits) harus dikonfigurasi sebagai "Fail-Safe" sementara gerbang masuk ruang server dikonfigurasi sebagai "Fail-Secure" jika terjadi pemadaman listrik total?
+{
+~Fail-Safe menghemat daya cadangan baterai, sementara Fail-Secure menggunakan seluruh baterai.
+#Salah. Ini bukan tentang konsumsi daya baterai, melainkan keselamatan vs keamanan.
+=Fail-Safe berarti pintu darurat akan terbuka otomatis saat listrik mati untuk menyelamatkan nyawa manusia, sedangkan Fail-Secure berarti pintu ruang server akan tetap terkunci saat listrik mati untuk melindungi aset fisik dari pencurian.
+#Benar! Keselamatan manusia (Life Safety) selalu menjadi prioritas utama; pintu keluar harus terbuka saat tidak ada daya (Fail-Safe/Fail-Open). Namun, untuk aset informasi, pintu masuk fasilitas harus tetap terkunci saat kehilangan daya (Fail-Secure/Fail-Closed) agar fasilitas tidak disusupi perampok.
+~Fail-Safe melindungi peralatan server dari korsleting, sementara Fail-Secure mengunci staf di dalam ruangan.
+#Salah. Mengunci staf di dalam ruangan saat darurat (tanpa opsi keluar manual) melanggar hukum keselamatan kerja (OSHA).
+~Kedua istilah tersebut merujuk pada pengaturan jaringan yang sama untuk router.
+#Salah. Ini adalah istilah kontrol keamanan fisik gedung.
+}
+
+::Domain 5 - 92::
+Dalam proses manajemen insiden keamanan, dokumentasi yang memuat instruksi langkah demi langkah, terperinci, dan terspesialisasi untuk merespons ancaman siber tertentu (misalnya "Prosedur Menghadapi Infeksi Ransomware") dikenal sebagai:
+{
+~Business Impact Analysis (BIA)
+#Salah. BIA adalah dokumen dampak bisnis.
+~Service Level Agreement (SLA)
+#Salah. SLA adalah perjanjian tingkat layanan bisnis.
+=Playbook atau Runbook
+#Benar! Incident Response Playbook (atau Runbook) adalah prosedur operasional standar (SOP) taktis yang spesifik untuk jenis serangan tertentu. Playbook memastikan tim merespons secara konsisten, tidak panik, dan tidak melewatkan langkah mitigasi penting (seperti "Putuskan kabel jaringan, lalu ubah password admin, dll.").
+~Chain of Custody
+#Salah. Bukti penanganan forensik digital.
+}
+
+::Domain 5 - 93::
+Organisasi yang memproses transaksi kartu kredit harus mematuhi standar PCI-DSS. Salah satu persyaratan utama untuk melindungi Data Pemegang Kartu (Cardholder Data) di jaringan internal perusahaan adalah:
+{
+~Menyimpan nomor kartu (PAN) dan nomor CVV dalam bentuk teks biasa (plaintext) di basis data yang terpisah.
+#Salah. PCI-DSS dengan tegas melarang penyimpanan kode CVV/CVC dalam bentuk apa pun, dan PAN harus dilindungi.
+=Menerapkan segmentasi jaringan (Network Segmentation) untuk memisahkan lingkungan yang memproses data kartu (Cardholder Data Environment / CDE) dari jaringan perusahaan lainnya agar ruang lingkup audit dan paparan risiko menjadi kecil.
+#Benar! Praktik terbaik dan anjuran PCI-DSS adalah mikrosegmentasi atau segmentasi jaringan. Dengan memisahkan jaringan kartu kredit (CDE) dari LAN pengguna umum (misal tempat staf marketing bekerja), organisasi dapat mencegah peretas yang membobol laptop marketing menyebar ke jaringan finansial.
+~Menonaktifkan enkripsi jaringan (TLS) agar proses otorisasi bank lebih cepat.
+#Salah. Ini melanggar mandat enkripsi transmisi (Data in Transit).
+~Mengizinkan pengguna membagikan nomor kartu kredit melalui aplikasi chat internal (seperti Slack).
+#Salah. Aplikasi chat jarang dirancang untuk mengamankan data CDE dan memperluas scope audit secara masif.
+}
+
+::Domain 5 - 94::
+Salah satu kerentanan yang sering dieksploitasi dalam perangkat lunak aplikasi adalah "Race Condition" (Time of Check to Time of Use / TOCTOU). Kondisi ini terjadi ketika:
+{
+~Aplikasi gagal menghapus cache memori setelah proses selesai.
+#Salah. Ini adalah masalah manajemen memori (memory leak/data remanence).
+=Penyerang memanipulasi rentang waktu sepersekian detik antara saat sistem memeriksa izin (check) suatu file dan saat sistem benar-benar menggunakan/mengeksekusi (use) file tersebut, dengan mengganti file asli dengan file jahat.
+#Benar! Race condition (TOCTOU) adalah kelemahan sinkronisasi. Misalnya, sistem mengecek "Apakah User A boleh buka File X?" -> (Sistem menjawab Boleh) -> Di jeda sepersekian milidetik, penyerang mengganti File X menjadi File Virus -> Sistem mengeksekusi Virus karena izin sudah diberikan sebelumnya.
+~Penyerang menebak nomor sesi (Session ID) pengguna yang sah secara acak.
+#Salah. Ini adalah Session Hijacking (pembajakan sesi).
+~Aplikasi mengalami crash karena menerima terlalu banyak paket data.
+#Salah. Ini adalah Buffer Overflow atau Denial of Service.
+}
+
+::Domain 5 - 95::
+Untuk melindungi lalu lintas pesan antara dua server database yang saling mereplikasi data melalui internet publik, kontrol arsitektural manakah yang memberikan keamanan TERTINGGI tanpa memodifikasi kode aplikasi basis data itu sendiri?
+{
+~Menerapkan autentikasi Single Sign-On (SSO) pada server tersebut.
+#Salah. SSO untuk akses pengguna manusia, bukan untuk mengamankan aliran data antar server (server-to-server).
+=Mengkonfigurasi terowongan IPsec VPN Site-to-Site antara kedua router/firewall yang menghubungkan kedua server tersebut.
+#Benar! IPsec VPN tingkat jaringan akan mengenkripsi seluruh lalu lintas komunikasi (Data in Transit) yang keluar dari satu lokasi dan masuk ke lokasi lain, sepenuhnya transparan tanpa mengharuskan modifikasi pada perangkat lunak atau kode sumber database itu sendiri.
+~Menambahkan aturan pemblokiran IP pada firewall berbasis host.
+#Salah. Aturan IP (ACL) tidak mengenkripsi aliran data, sehingga data tetap bisa disadap (sniffing) di internet publik.
+~Memasang sertifikat SSL di browser klien.
+#Salah. Browser klien tidak digunakan dalam proses replikasi back-end antar server.
+}
+
+::Domain 5 - 96::
+Seorang auditor menemukan bahwa organisasi menggunakan kunci USB enkripsi portabel (Hardware Token) untuk MFA. Risiko keamanan TERBESAR yang inheren dari penggunaan token fisik portabel dibandingkan dengan otentikasi biometrik adalah:
+{
+~Hardware token lebih mudah terkena infeksi virus komputer.
+#Salah. Token (seperti YubiKey) biasanya read-only dan kebal terhadap virus.
+~Hardware token sulit diintegrasikan dengan aplikasi web.
+#Salah. Standar seperti FIDO/U2F membuat token fisik sangat mudah diintegrasikan dengan web modern.
+=Hardware token sangat rentan terhadap pencurian, kehilangan, atau dipinjamkan kepada orang yang tidak berhak (sharing credentials).
+#Benar! Kelemahan terbesar dari benda yang Anda *miliki* (token fisik, kartu) adalah benda tersebut bisa dicuri, hilang, atau dengan sengaja dipinjamkan ke rekan kerja, sehingga gagal membuktikan identitas *sebenarnya* dari pengguna yang sedang masuk (sesuatu yang tidak bisa dilakukan biometrik).
+~Hardware token membebani kinerja prosesor server (CPU) secara berlebihan.
+#Salah. Verifikasi kriptografi token fisik sangat cepat dan ringan bagi server.
+}
+
+::Domain 5 - 97::
+Dalam manajemen keamanan fasilitas, kontrol yang dirancang untuk menjaga keberlangsungan pendinginan pusat data dan mencegah server menghisap kembali udara panas (knalpot) yang dikeluarkannya disebut:
+{
+~Fire Suppression System
+#Salah. Sistem pemadam kebakaran tidak menangani sirkulasi termal operasional harian.
+=Hot Aisle / Cold Aisle Containment (Penahanan Lorong Panas/Dingin)
+#Benar! Dengan menyelaraskan rak server secara berhadap-hadapan, udara dingin dihembuskan dari lantai ke lorong depan (Cold Aisle). Udara panas dibuang ke lorong belakang (Hot Aisle) yang disegel dengan tirai plastik/pintu (Containment) agar tidak bercampur, memaksimalkan efisiensi pendinginan (HVAC) server.
+~Faraday Cage (Sangkar Faraday)
+#Salah. Sangkar Faraday memblokir radiasi elektromagnetik, bukan udara panas.
+~Raised Flooring (Lantai Layang)
+#Salah. Lantai layang adalah salurannya, namun konsep penahanan udara adalah "Aisle Containment".
+}
+
+::Domain 5 - 98::
+Sebuah proses persetujuan elektronik mengharuskan dokumen "ditandatangani digital" (Digital Signature). Jika pengguna A menerima dokumen yang ditandatangani oleh pengguna B, pengguna A akan memverifikasi tanda tangan tersebut menggunakan kunci apa?
+{
+~Kunci Privat pengguna A (Receiver's Private Key).
+#Salah. Kunci privat A hanya digunakan oleh A.
+~Kunci Privat pengguna B (Sender's Private Key).
+#Salah. Kunci privat B dirahasiakan dan tidak pernah dibagikan.
+=Kunci Publik pengguna B (Sender's Public Key).
+#Benar! Pengguna B menandatangani dokumen menggunakan Kunci Privat-nya sendiri. Siapapun (seperti pengguna A) yang ingin memverifikasi bahwa B yang menandatangani dokumen tersebut akan menggunakan Kunci Publik milik B (yang tersedia secara bebas).
+~Kunci Publik pengguna A (Receiver's Public Key).
+#Salah. Digunakan jika B ingin mengirim pesan rahasia ke A.
+}
+
+::Domain 5 - 99::
+IS Auditor meninjau program "Bug Bounty" perusahaan. Keuntungan tata kelola TERBESAR dari penyelenggaraan program pengungkapan kerentanan (Vulnerability Disclosure / Bug Bounty) adalah:
+{
+~Menggantikan peran pengembang perangkat lunak internal dalam melakukan pengujian unit (Unit Testing).
+#Salah. Bug bounty tidak menggantikan pengujian dasar internal, melainkan sebagai lapisan tambahan di akhir (produksi).
+~Memastikan tidak ada lagi peretas yang menyerang perusahaan.
+#Salah. Program bug bounty tidak akan menghentikan peretas jahat (black hat) menyerang.
+=Mendorong peneliti keamanan independen (ethical hackers) di seluruh dunia secara terus-menerus mengidentifikasi dan melaporkan celah keamanan yang terlewatkan secara bertanggung jawab sebelum dieksploitasi oleh penjahat siber.
+#Benar! Crowdsourcing keamanan (bug bounty) memanfaatkan keahlian ribuan peretas etis (white hat) di luar perusahaan. Organisasi mendapat keuntungan berupa laporan kerentanan yang belum diketahui tanpa harus mempekerjakan mereka purna waktu, mencegah celah tersebut ditemukan peretas jahat.
+~Mengurangi biaya pembelian perangkat lunak keamanan dari vendor.
+#Salah. Bug bounty tidak menggantikan WAF atau Anti-virus, ini melengkapi pertahanan yang ada.
+}
+
+::Domain 5 - 100::
+Prinsip "Non-repudiation" (Nirsangkal) dalam transaksi bisnis elektronik Paling Baik dicontohkan melalui kombinasi dua teknologi kontrol keamanan yaitu:
+{
+~Kata sandi yang kuat dan pemfilteran alamat MAC.
+#Salah. Kata sandi dapat dicuri dan dibagikan, tidak memberikan bukti tak terbantahkan. MAC address mudah dipalsukan.
+~Enkripsi data simetris dan Virtual Private Network (VPN).
+#Salah. VPN mengamankan kanal komunikasi, tapi tidak membuktikan siapa individu spesifik yang mengirim pesan.
+=Otentikasi Multi-Faktor (MFA) yang kuat dan penggunaan Tanda Tangan Digital (Digital Signatures / PKI).
+#Benar! Nirsangkal berarti pengirim tidak dapat menyangkal (membantah) bahwa ia telah melakukan transaksi. Kombinasi Otentikasi kuat (memastikan bahwa akun benar-benar milik pengguna) dan Tanda Tangan Digital yang terikat pada kunci privat unik mereka memberikan tingkat nirsangkal tertinggi di mata hukum/audit.
+~Kamera CCTV dan pengamanan gedung berlapis.
+#Salah. Ini adalah kontrol fisik, tidak membuktikan transaksi elektronik logis.
+}

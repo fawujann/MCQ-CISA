@@ -1,0 +1,1303 @@
+// Domain 2: Governance and Management of IT
+// Tipe Soal: Pilihan Ganda (MCQ) dengan Taksonomi Bloom (Mengingat hingga Menganalisis)
+// Topik: IT Governance, Strategic Alignment, Policies & Standards, Organizational Structure
+
+::Domain 2 - 1::
+Tanggung jawab tertinggi untuk memastikan bahwa tata kelola TI (IT Governance) berjalan secara efektif di dalam sebuah organisasi berada pada:
+{
+~Chief Information Officer (CIO)
+#Salah. CIO bertanggung jawab atas eksekusi dan manajemen TI sehari-hari, bukan tata kelola tertinggi.
+~Chief Executive Officer (CEO)
+#Salah. CEO adalah pimpinan eksekutif, namun tanggung jawab tata kelola tertinggi berada di tingkat pengawasan.
+=Dewan Direksi (Board of Directors)
+#Benar! Tata kelola TI adalah tanggung jawab dari Dewan Direksi dan manajemen eksekutif (Board of Directors and executive management). Mereka yang menetapkan arah strategis dan mengawasi kinerjanya.
+~Komite Audit (Audit Committee)
+#Salah. Komite audit bertugas melakukan fungsi pengawasan independen, bukan pemegang tanggung jawab utama tata kelola TI secara keseluruhan.
+}
+
+::Domain 2 - 2::
+Tujuan utama dari penyelarasan strategis (strategic alignment) dalam tata kelola TI adalah untuk memastikan bahwa:
+{
+~Proyek TI diselesaikan di bawah anggaran yang ditetapkan.
+#Salah. Efisiensi biaya adalah bagian dari manajemen sumber daya, bukan definisi utama dari penyelarasan strategis.
+=Rencana strategis TI mendukung dan selaras dengan tujuan dan strategi bisnis organisasi.
+#Benar! Penyelarasan strategis berfokus pada memastikan bahwa perencanaan, operasi, dan sasaran TI sepenuhnya mendukung arah dan tujuan bisnis perusahaan (business objectives).
+~Semua risiko keamanan informasi dapat dihilangkan sepenuhnya.
+#Salah. Menghilangkan risiko sepenuhnya adalah hal yang mustahil (risk management), bukan fokus dari penyelarasan strategis.
+~Teknologi terbaru dan paling modern selalu diimplementasikan.
+#Salah. Menggunakan teknologi terbaru tidak selalu selaras dengan kebutuhan atau strategi bisnis perusahaan.
+}
+
+::Domain 2 - 3::
+Perbedaan utama antara Komite Strategi TI (IT Strategy Committee) dan Komite Pengarah TI (IT Steering Committee) adalah:
+{
+=Komite Strategi TI memberikan saran kepada Dewan Direksi, sedangkan Komite Pengarah TI berfokus pada pelaksanaan dan alokasi sumber daya di tingkat eksekutif.
+#Benar! IT Strategy Committee berada di level dewan (board level) untuk memberi masukan strategis, sedangkan IT Steering Committee berada di level manajemen (executive level) untuk memantau proyek dan memprioritaskan alokasi sumber daya.
+~Komite Strategi TI berfokus pada proyek jangka pendek, sedangkan Komite Pengarah TI berfokus pada visi jangka panjang.
+#Salah. Terbalik. Komite Strategi TI berfokus pada arah jangka panjang.
+~Komite Strategi TI dipimpin oleh CIO, sedangkan Komite Pengarah TI dipimpin oleh auditor eksternal.
+#Salah. Auditor eksternal tidak boleh memimpin komite operasional atau pengarah TI karena melanggar independensi.
+~Tidak ada perbedaan; keduanya adalah nama berbeda untuk fungsi yang sama.
+#Salah. Keduanya memiliki fungsi, komposisi, dan tingkat pelaporan (reporting line) yang berbeda dalam struktur tata kelola.
+}
+
+::Domain 2 - 4::
+Dalam hierarki dokumen pengarah organisasi, dokumen manakah yang berada di posisi paling atas, bersifat wajib (mandatory), dan mencerminkan niat serta arahan dari manajemen senior?
+{
+~Standar (Standards)
+#Salah. Standar menetapkan batasan atau metrik teknis yang spesifik, berada di bawah kebijakan.
+=Kebijakan (Policies)
+#Benar! Kebijakan (policies) adalah pernyataan arahan (high-level) dari manajemen senior yang bersifat wajib (mandatory) dan menjadi payung bagi standar, prosedur, dan pedoman.
+~Prosedur (Procedures)
+#Salah. Prosedur adalah langkah demi langkah untuk melaksanakan kebijakan.
+~Pedoman (Guidelines)
+#Salah. Pedoman berisi saran atau rekomendasi (best practices) dan biasanya tidak bersifat wajib.
+}
+
+::Domain 2 - 5::
+Manakah dari dokumen berikut yang paling mungkin diperbarui secara berkala sebagai respons terhadap pembaruan sistem operasi (OS) baru di lingkungan TI?
+{
+~Information Security Policy
+#Salah. Kebijakan keamanan informasi bersifat high-level dan independen terhadap perubahan teknologi yang spesifik.
+~Business Strategic Plan
+#Salah. Rencana strategis bisnis tidak mengatur detail pembaruan sistem operasi.
+=Procedures
+#Benar! Prosedur (Procedures) memuat langkah-langkah detail operasional. Ketika ada sistem baru atau update teknis, prosedur operasional harianlah yang harus diperbarui untuk mencerminkan perubahan tersebut.
+~IT Governance Charter
+#Salah. Piagam tata kelola mengatur struktur wewenang dan tidak terpengaruh oleh update OS.
+}
+
+::Domain 2 - 6::
+Saat mengevaluasi struktur organisasi departemen TI, seorang auditor sistem informasi (IS Auditor) menemukan bahwa seorang pemrogram aplikasi (application programmer) juga memiliki akses tulis (write access) ke sistem basis data produksi (production database). Risiko TERBESAR dari situasi ini adalah:
+{
+~Sistem mungkin mengalami penurunan kinerja (performance degradation).
+#Salah. Akses pengguna tunggal tidak secara langsung menyebabkan penurunan kinerja sistem.
+=Pemrogram dapat melakukan modifikasi kode atau data tanpa otorisasi di lingkungan produksi (unauthorized changes).
+#Benar! Ini adalah pelanggaran prinsip Pemisahan Tugas (Segregation of Duties). Jika pemrogram memiliki akses ke produksi, ia dapat menyisipkan dan mengeksekusi kode berbahaya atau mengubah data tanpa terdeteksi (melewati proses pengujian dan persetujuan).
+~Peningkatan biaya pemeliharaan perangkat lunak.
+#Salah. Biaya pemeliharaan tidak berkorelasi langsung dengan pelanggaran akses produksi ini.
+~Pemrogram akan membutuhkan lebih banyak waktu untuk menyelesaikan kode programnya.
+#Salah. Akses produksi justru sering diklaim "mempercepat" pekerjaan (sebagai alasan auditee), meski risikonya fatal.
+}
+
+::Domain 2 - 7::
+Dalam lingkungan TI skala kecil di mana Pemisahan Tugas (Segregation of Duties / SoD) secara ideal tidak dapat dicapai karena keterbatasan jumlah staf, tindakan terbaik yang harus dievaluasi oleh IS Auditor adalah:
+{
+~Memastikan bahwa CIO mengambil alih seluruh tugas administratif.
+#Salah. CIO tidak seharusnya melakukan tugas administratif teknis harian.
+~Mewajibkan perusahaan merekrut staf baru berapapun biayanya.
+#Salah. Auditor harus menyadari batasan biaya bisnis; memaksa rekrutmen bukan solusi satu-satunya.
+=Adanya penerapan kontrol kompensasi (compensating controls) seperti peninjauan log aktivitas (log reviews) yang ketat oleh pihak independen.
+#Benar! Jika SoD tidak memungkinkan, perusahaan harus menerapkan compensating controls (pengendalian kompensasi), seperti memonitor dan mereview log transaksi dari staf tersebut secara rutin oleh pihak manajemen.
+~Menghapus prosedur manajemen perubahan (change management) agar alur kerja menjadi lebih sederhana.
+#Salah. Menghapus manajemen perubahan akan memperburuk risiko secara drastis.
+}
+
+::Domain 2 - 8::
+Manakah dari pasangan peran TI berikut ini yang jika digabungkan dalam satu individu akan menciptakan konflik Pemisahan Tugas (Segregation of Duties) yang PALING krusial?
+{
+~Systems Analyst dan IT Business Partner
+#Salah. Keduanya berfokus pada analisis kebutuhan bisnis, risikonya rendah jika digabungkan.
+~Helpdesk Support dan PC Technician
+#Salah. Fungsi dukungan pengguna dan teknisi PC sering kali berada di bawah satu atap tanpa risiko material.
+=Database Administrator (DBA) dan Systems Administrator
+#Benar! DBA memiliki kontrol atas data, sementara Systems Administrator memiliki kontrol atas sistem operasi. Menggabungkan keduanya memberikan kontrol penuh tanpa pengawasan (super-user access) yang sangat berbahaya bagi integritas sistem.
+~Network Engineer dan Telecommunication Specialist
+#Salah. Kedua peran ini mengurus infrastruktur komunikasi dan sering kali dapat tumpang tindih secara wajar.
+}
+
+::Domain 2 - 9::
+Enterprise Architecture (EA) sering direkomendasikan dalam praktik tata kelola TI yang baik. Manfaat UTAMA dari penerapan EA bagi organisasi adalah:
+{
+~Mengurangi biaya lisensi perangkat lunak secara langsung.
+#Salah. Pengurangan biaya lisensi bisa menjadi produk sampingan, tetapi bukan manfaat utama EA.
+=Memberikan pemetaan yang jelas antara aset TI dan proses bisnis untuk memfasilitasi pengambilan keputusan strategis.
+#Benar! Enterprise Architecture (EA) memberikan pandangan holistik organisasi, menghubungkan elemen TI (data, aplikasi, infrastruktur) dengan proses dan tujuan bisnis, yang sangat penting untuk analisis dampak dan pengambilan keputusan strategis.
+~Menyediakan langkah-langkah teknis untuk memulihkan server saat terjadi bencana.
+#Salah. Ini adalah fungsi dari Disaster Recovery Plan (DRP), bukan EA.
+~Memastikan semua karyawan mematuhi kode etik perusahaan.
+#Salah. Kepatuhan etika diurus oleh HR dan compliance/governance policies, bukan arsitektur TI.
+}
+
+::Domain 2 - 10::
+Metode mana yang PALING EFEKTIF digunakan oleh Dewan Direksi untuk memantau kinerja TI dan memastikan bahwa TI memberikan nilai tambah (value delivery) bagi organisasi?
+{
+~Peninjauan SLA (Service Level Agreement) dari vendor.
+#Salah. SLA vendor penting untuk operasional, tapi tidak cukup komprehensif untuk memantau keseluruhan kontribusi strategis TI.
+~Penghitungan garis kode (lines of code) yang diproduksi oleh tim developer.
+#Salah. Ini adalah metrik teknis usang yang tidak mencerminkan nilai bisnis.
+=IT Balanced Scorecard (BSC)
+#Benar! IT Balanced Scorecard adalah alat manajemen kinerja yang mengevaluasi operasi TI dari berbagai perspektif (bisnis, pelanggan/pengguna, internal proses, dan inovasi/pembelajaran), sangat efektif bagi dewan untuk mengukur penyelarasan dan pencapaian tujuan TI.
+~Audit log dari firewall jaringan.
+#Salah. Log firewall adalah data operasional teknis, bukan alat pemantauan tata kelola eksekutif.
+}
+
+::Domain 2 - 11::
+Dalam kerangka kerja Capability Maturity Model Integration (CMMI), sebuah organisasi yang proses TI-nya telah didokumentasikan, distandarisasi, dan diintegrasikan ke dalam seluruh fungsi bisnis berada pada level:
+{
+~Level 1: Initial
+#Salah. Pada level 1, proses bersifat ad hoc dan tidak terprediksi.
+~Level 2: Managed
+#Salah. Pada level 2, proses direncanakan dan dieksekusi berdasarkan proyek (belum distandarisasi di seluruh organisasi).
+=Level 3: Defined
+#Benar! Pada Level 3 (Defined), organisasi telah mendokumentasikan, menstandarisasi, dan menetapkan proses di tingkat enterprise/organisasi.
+~Level 5: Optimizing
+#Salah. Level 5 berfokus pada perbaikan dan inovasi proses yang berkelanjutan (continuous improvement).
+}
+
+::Domain 2 - 12::
+Seorang IS Auditor sedang meninjau bagan organisasi. Untuk menjaga independensi pelaporan (reporting independence), kepada siapakah idealnya Chief Information Security Officer (CISO) melapor?
+{
+~Chief Information Officer (CIO)
+#Salah. Melaporkan kepada CIO sering menciptakan konflik kepentingan, karena CIO diukur dari availability dan kecepatan proyek (operasional), sedangkan CISO fokus pada keamanan.
+~Lead Systems Administrator
+#Salah. CISO adalah eksekutif; melapor ke level staf operasional tidak masuk akal.
+=Chief Executive Officer (CEO) atau Chief Risk Officer (CRO)
+#Benar! Untuk menjaga objektivitas dan independensi dari operasional TI harian, praktik terbaik (best practice) adalah CISO melapor ke tingkat eksekutif di luar fungsi operasional TI, seperti CEO, CRO, atau bahkan langsung ke Komite Dewan.
+~Pemilik Proses Bisnis (Business Process Owners)
+#Salah. CISO memantau risiko tingkat enterprise, bukan hanya satu proses bisnis tertentu.
+}
+
+::Domain 2 - 13::
+Indikator Kinerja Utama (Key Performance Indicators / KPIs) yang baik harus memenuhi kriteria "SMART". Apa pentingnya KPI bagi manajemen tata kelola TI?
+{
+=Sebagai metrik prediktif yang menunjukkan apakah suatu proses atau fungsi akan mencapai tujuan utamanya.
+#Benar! KPI berfungsi sebagai indikator (lead indicators) yang memantau kinerja berjalannya suatu aktivitas, memungkinkan manajemen untuk mengambil tindakan korektif sebelum hasil akhir tercapai.
+~Sebagai alat untuk menutupi kekurangan dari manajemen proyek TI.
+#Salah. KPI ditujukan untuk transparansi, bukan menutupi kelemahan.
+~Untuk memastikan bahwa semua staf mendapatkan bonus akhir tahun yang sama.
+#Salah. Metrik keuangan/bonus bisa menggunakan KPI, namun bukan itu tujuan tata kelolanya.
+~Sebagai laporan historis murni setelah seluruh operasional selesai dilakukan.
+#Salah. Indikator yang hanya melihat ke belakang setelah hasil tercapai disebut Key Goal Indicators (KGIs) atau lag indicators, sedangkan KPI berfokus pada kinerja saat ini (ongoing).
+}
+
+::Domain 2 - 14::
+Organisasi Anda melakukan outsourcing untuk manajemen pusat data (data center) kepada vendor pihak ketiga. Dari perspektif Tata Kelola TI, pernyataan manakah yang PALING tepat mengenai pengalihan risiko (outsourcing)?
+{
+~Tanggung jawab atas kepatuhan regulasi data sepenuhnya berpindah ke pihak vendor.
+#Salah. Perusahaan tidak dapat mentransfer (outsource) akuntabilitas atau tanggung jawab kepatuhan utama hukum ke pihak ketiga.
+=Manajemen tetap memiliki akuntabilitas utama (ultimate accountability) atas perlindungan data, meskipun tugas operasional telah dialihkan.
+#Benar! Dalam tata kelola TI, meskipun fungsi operasional di-outsource, akuntabilitas tertinggi (ultimate responsibility/accountability) atas keamanan data, risiko bisnis, dan kepatuhan tetap berada pada organisasi klien (manajemen).
+~Audit sistem informasi tidak lagi diperlukan karena vendor memiliki sertifikasi sendiri.
+#Salah. Auditor tetap harus meninjau tingkat layanan (SLA) dan laporan audit vendor (seperti laporan SOC) untuk asuransi (assurance).
+~SLA (Service Level Agreement) tidak perlu menyertakan klausul hak untuk audit (right to audit).
+#Salah. Klausul "right to audit" sangat krusial agar organisasi klien dapat memverifikasi kontrol vendor.
+}
+
+::Domain 2 - 15::
+Praktik TI "Portfolio Management" (Manajemen Portofolio TI) bertujuan membantu dewan eksekutif dalam hal:
+{
+~Mengamankan port bandwidth jaringan dari serangan luar.
+#Salah. Ini berkaitan dengan network security (port management), bukan IT Portfolio Management.
+~Menyusun jadwal shift teknisi helpdesk.
+#Salah. Ini adalah tugas operasional manajemen layanan, bukan tata kelola level portofolio.
+=Mengoptimalkan kombinasi investasi program dan proyek TI agar menghasilkan nilai (value) maksimal bagi bisnis dengan risiko yang dapat diterima.
+#Benar! IT Portfolio Management mengevaluasi seluruh investasi, program, dan proyek TI secara kolektif (sebagai portofolio) untuk memprioritaskan pendanaan, memastikan keselarasannya dengan strategi bisnis, dan menyeimbangkan risiko vs return.
+~Mengaudit kode sumber (source code) dari aplikasi yang dibeli.
+#Salah. Audit kode sumber adalah review teknis keamanan (code review), bukan manajemen portofolio investasi.
+}
+
+::Domain 2 - 16::
+IS Auditor menemukan bahwa deskripsi pekerjaan (Job Descriptions) untuk sebagian besar staf TI belum diperbarui selama lima tahun terakhir. Risiko utama dari kondisi ini adalah:
+{
+~Karyawan dapat menuntut kenaikan gaji.
+#Salah. Ini mungkin risiko SDM, tetapi bukan risiko operasional TI utama yang menjadi perhatian auditor.
+~Organisasi gagal mematuhi standar enkripsi terbaru.
+#Salah. Standar enkripsi diatur dalam kebijakan keamanan, bukan di deskripsi pekerjaan.
+=Karyawan mungkin melaksanakan tugas yang tidak sesuai dengan perannya, yang dapat mengakibatkan pelanggaran pemisahan tugas dan akuntabilitas yang tidak jelas.
+#Benar! Deskripsi pekerjaan yang tidak akurat menyebabkan kebingungan peran (role confusion). Karyawan mungkin diberikan akses sistem yang tidak diperlukan atau melakukan fungsi yang berkonflik, merusak akuntabilitas dan prinsip pemisahan tugas.
+~Biaya pelatihan karyawan akan menurun secara otomatis.
+#Salah. Tidak ada korelasi langsung antara penurunan biaya pelatihan dengan job description yang kedaluwarsa.
+}
+
+::Domain 2 - 17::
+Manakah dari aktivitas berikut ini yang termasuk dalam kategori Tata Kelola TI (IT Governance) dibandingkan dengan Manajemen TI (IT Management)?
+{
+~Mengonfigurasi pengaturan firewall sesuai standar keamanan perusahaan.
+#Salah. Ini adalah aktivitas teknis Manajemen TI operasional.
+~Merekrut staf jaringan baru untuk menggantikan staf yang mengundurkan diri.
+#Salah. Manajemen SDM operasional adalah bagian dari IT Management.
+=Mengevaluasi dan menyetujui arah strategis serta tingkat toleransi risiko (risk tolerance) TI bagi enterprise.
+#Benar! Tata Kelola TI (Governance) berfokus pada "Evaluate, Direct, and Monitor" (EDM) – menetapkan arah, mengevaluasi sasaran, dan memantau kinerja. Menyetujui batas toleransi risiko adalah aktivitas murni di level tata kelola dewan direksi/manajemen eksekutif.
+~Menjalankan prosedur pemulihan (restore) data dari cadangan semalam.
+#Salah. Prosedur pemulihan data adalah eksekusi teknis (IT Management).
+}
+
+::Domain 2 - 18::
+Penggunaan RACI Chart (Responsible, Accountable, Consulted, Informed) dalam departemen TI merupakan kontrol yang sangat baik untuk memastikan:
+{
+=Kejelasan peran dan akuntabilitas dalam setiap proses atau proyek TI.
+#Benar! RACI chart secara eksplisit memetakan siapa yang melakukan tugas (Responsible), siapa yang memegang tanggung jawab akhir (Accountable), siapa yang perlu dimintai saran (Consulted), dan siapa yang diberi tahu (Informed), sehingga menghilangkan ambiguitas peran.
+~Bahwa data yang dikirim melalui jaringan telah dienkripsi.
+#Salah. RACI chart adalah alat manajemen organisasi, bukan kontrol kriptografi.
+~Bahwa tingkat pergantian karyawan (turnover rate) tetap rendah.
+#Salah. RACI tidak mencegah turnover karyawan, melainkan mengatur pembagian tugas operasional.
+~Kecepatan maksimum prosesor dalam server aplikasi.
+#Salah. Ini adalah spesifikasi teknis hardware, tidak ada hubungannya dengan RACI.
+}
+
+::Domain 2 - 19::
+Sebuah kebijakan keamanan sistem (Information Security Policy) umumnya membutuhkan peninjauan dan persetujuan akhir dari:
+{
+~Network Security Administrator
+#Salah. Administrator jaringan mengimplementasikan kebijakan teknis, tetapi tidak berwenang menyetujui kebijakan tingkat perusahaan.
+~Penyedia layanan eksternal (Outsourced Vendor)
+#Salah. Vendor eksternal harus mematuhi kebijakan, bukan menyetujuinya.
+=Manajemen Eksekutif atau Dewan Direksi
+#Benar! Karena kebijakan menetapkan visi, arahan, dan komitmen organisasi secara menyeluruh, dokumen ini (Policies) harus selalu disetujui oleh level tertinggi dalam organisasi (Manajemen Eksekutif/Dewan Direksi) agar memiliki kekuatan penegakan yang wajib.
+~Auditor Sistem Informasi Independen
+#Salah. Auditor meninjau kepatuhan terhadap kebijakan, namun dilarang menyetujui pembuatannya untuk menjaga independensi.
+}
+
+::Domain 2 - 20::
+Tingkat risiko tertinggi yang bersedia diterima oleh organisasi dalam upayanya mencapai tujuan bisnis, yang ditetapkan pada tingkat tata kelola dewan eksekutif, dikenal sebagai:
+{
+=Risk Appetite
+#Benar! Risk appetite (selera risiko) adalah pandangan strategis umum (broad strategic view) mengenai jumlah risiko yang bersedia diterima oleh manajemen senior atau dewan untuk mencapai objektif organisasi.
+~Risk Mitigation
+#Salah. Ini adalah tindakan mengontrol atau menurunkan risiko.
+~Residual Risk
+#Salah. Sisa risiko setelah kontrol diimplementasikan.
+~Inherent Risk
+#Salah. Tingkat dasar risiko dari suatu aktivitas tanpa adanya kontrol.
+}
+
+::Domain 2 - 21::
+Seorang IS Auditor meninjau metrik kinerja operasional departemen TI dan menemukan bahwa "Uptime Server" adalah satu-satunya metrik yang dilaporkan kepada Direksi. Apa kelemahan utama dari praktik tata kelola ini?
+{
+~Uptime server sulit untuk diukur secara akurat.
+#Salah. Uptime sangat mudah diukur secara teknis menggunakan alat pemantauan.
+=Metrik operasional murni gagal menunjukkan bagaimana TI memberikan nilai langsung pada tujuan bisnis secara keseluruhan.
+#Benar! Laporan tata kelola yang efektif untuk Direksi tidak boleh hanya berfokus pada metrik teknis (seperti uptime 99.9%). Laporan harus dapat menjelaskan konteks nilai bisnis (Business Alignment/Value Delivery), misalnya bagaimana sistem mendukung peningkatan penjualan atau kepuasan pelanggan.
+~Uptime server tidak memengaruhi kepuasan pengguna akhir.
+#Salah. Uptime memengaruhi kepuasan pengguna, tetapi tidak menceritakan gambaran utuh mengenai pencapaian bisnis.
+~Direksi seharusnya yang menghitung uptime server tersebut secara manual.
+#Salah. Direksi tidak bertugas melakukan pengukuran teknis secara manual.
+}
+
+::Domain 2 - 22::
+Dalam struktur manajemen perubahan (Change Management), siapa yang paling tepat untuk menduduki keanggotaan dalam Change Advisory Board (CAB)?
+{
+~Hanya terdiri dari pemrogram aplikasi (developers) yang menulis kode tersebut.
+#Salah. Jika hanya pemrogram, tidak ada tinjauan objektif dan tidak ada representasi dari sisi bisnis atau operasional infrastruktur.
+~Hanya terdiri dari personel keamanan informasi (Information Security).
+#Salah. Personel keamanan penting, namun CAB juga harus menilai fungsi, urgensi bisnis, dan ketersediaan infrastruktur.
+=Perwakilan lintas fungsi yang mencakup perwakilan TI teknis (infrastruktur/pengembangan), keamanan informasi, dan perwakilan dari pemilik proses bisnis (Business Owners).
+#Benar! Praktik terbaik mewajibkan CAB diisi oleh berbagai pihak terkait (stakeholders) untuk mengevaluasi dampak teknis, risiko keamanan, dan dampak operasional bisnis secara komprehensif sebelum suatu perubahan di lingkungan produksi disetujui.
+~Hanya auditor independen yang meninjau lingkungan perubahan tersebut.
+#Salah. Auditor tidak boleh berpartisipasi dalam CAB sebagai pengambil keputusan karena akan merusak objektivitas audit (conflict of interest).
+}
+
+::Domain 2 - 23::
+Sebuah perusahaan mengalami kegagalan pada sistem utamanya. Setelah diperiksa, ditemukan bahwa panduan penanganan masalah darurat yang digunakan oleh staf Helpdesk merupakan panduan "Guidelines" yang diterbitkan tahun lalu. Mengapa panduan ini mungkin tidak diikuti secara seragam oleh seluruh staf Helpdesk?
+{
+~Guidelines terlalu ketat untuk diikuti dalam kondisi darurat.
+#Salah. Karakteristik "Guidelines" justru berkebalikan; mereka longgar.
+~Staf helpdesk tidak memiliki otoritas membaca dokumen teknis.
+#Salah. Staf helpdesk justru pihak yang menggunakan dokumen operasional tersebut.
+=Berdasarkan definisi tata kelola, Guidelines bersifat sebagai rekomendasi (suggested practices), bukan instruksi wajib yang harus ditaati seperti sebuah Prosedur (Procedures).
+#Benar! Dalam hierarki dokumen TI, "Guidelines" (pedoman) bersifat memberikan rekomendasi, praktik terbaik, atau panduan fleksibel, sehingga pengguna (staf) tidak diwajibkan secara ketat untuk mengikutinya, berbeda dengan "Standards" atau "Procedures" yang bersifat wajib.
+~Guidelines selalu kadaluarsa setiap enam bulan.
+#Salah. Tidak ada aturan baku bahwa guidelines otomatis kadaluarsa dalam 6 bulan.
+}
+
+::Domain 2 - 24::
+Dalam penugasan audit terhadap Tata Kelola Keamanan Informasi, auditor menemukan ketiadaan proses Klasifikasi Data (Data Classification). Risiko fundamental apa yang timbul dari tidak adanya tata kelola klasifikasi data ini?
+{
+~Seluruh ruang penyimpanan disk (storage) akan segera penuh.
+#Salah. Ketiadaan klasifikasi tidak memengaruhi kapasitas fisik hard disk, ini lebih terkait kebijakan manajemen data/arsip.
+~Auditor tidak dapat melakukan pengecekan log transaksi jaringan.
+#Salah. Pengecekan log jaringan tidak tergantung pada klasifikasi data.
+=Organisasi berpotensi menerapkan tingkat perlindungan yang seragam (blanket control) yang bisa menyebabkan pemborosan sumber daya pada data tidak penting, atau memberikan perlindungan yang tidak memadai pada data sensitif.
+#Benar! Tanpa klasifikasi data, manajemen tidak tahu mana data yang sifatnya kritikal/rahasia dan mana yang publik. Akibatnya, kontrol pengamanan bisa tidak proporsional (kurang aman untuk data sensitif, terlalu mahal untuk data publik).
+~Departemen legal harus menulis ulang seluruh kontrak karyawan.
+#Salah. Kontrak karyawan mungkin memerlukan klausul kerahasiaan, tetapi tidak harus menulis ulang semuanya hanya karena ketiadaan skema klasifikasi.
+}
+
+::Domain 2 - 25::
+Saat mengaudit program manajemen investasi TI (IT Investment Management), metode atau indikator finansial mana yang PALING tepat dievaluasi oleh auditor untuk memastikan proyek TI menguntungkan secara finansial bagi organisasi?
+{
+~Total Cost of Ownership (TCO)
+#Salah. TCO sangat penting untuk melihat biaya operasional berkelanjutan (jangka panjang), namun tidak mengukur profitabilitas finansial (return) dari sebuah investasi (karena tidak melihat sisi keuntungan/benefit).
+~Time to Market (TtM)
+#Salah. Ini mengukur durasi peluncuran produk, bukan perhitungan keuntungan finansial murni.
+=Return on Investment (ROI) dan Net Present Value (NPV)
+#Benar! Dalam evaluasi kelayakan investasi bisnis TI (Business Case analysis), metrik finansial seperti ROI (Pengembalian Investasi) dan NPV (Nilai Sekarang Bersih) adalah alat utama yang diandalkan tata kelola eksekutif untuk melihat keuntungan finansial dari proyek.
+~Mean Time to Repair (MTTR)
+#Salah. Ini adalah metrik teknis operasional yang mengukur kecepatan pemulihan sistem dari kerusakan operasional.
+}
+
+::Domain 2 - 26::
+Tujuan UTAMA dari implementasi kerangka kerja manajemen risiko TI (IT Risk Management Framework) di dalam sebuah organisasi adalah untuk:
+{
+~Menghilangkan semua risiko operasional yang terkait dengan penggunaan teknologi.
+#Salah. Risiko tidak dapat dihilangkan sepenuhnya, melainkan dikelola hingga tingkat yang dapat diterima.
+=Memastikan bahwa risiko TI dikelola dan dipertahankan pada tingkat yang dapat diterima oleh manajemen senior (acceptable level).
+#Benar! Tujuan utama manajemen risiko adalah mengidentifikasi, mengevaluasi, dan memitigasi risiko TI agar berada pada atau di bawah batas selera risiko (risk appetite) yang ditetapkan oleh manajemen.
+~Mengalihkan semua tanggung jawab hukum kepada penyedia asuransi pihak ketiga.
+#Salah. Organisasi tidak dapat mentransfer tanggung jawab hukum dan akuntabilitas kepatuhan sepenuhnya.
+~Membenarkan anggaran tahunan departemen TI.
+#Salah. Meskipun manajemen risiko memengaruhi anggaran, pembenaran anggaran bukanlah tujuan utamanya.
+}
+
+::Domain 2 - 27::
+Dokumen "Business Case" (Kasus Bisnis) yang komprehensif untuk sebuah investasi TI baru harus selalu mencakup:
+{
+~Kode sumber (source code) dari aplikasi yang akan dibeli.
+#Salah. Kode sumber terlalu teknis dan tidak relevan untuk evaluasi kelayakan investasi awal.
+~Daftar seluruh staf TI yang akan diberhentikan setelah implementasi.
+#Salah. Business case berfokus pada analisis biaya-manfaat tingkat tinggi, bukan daftar spesifik pemberhentian staf.
+=Analisis biaya-manfaat (cost-benefit analysis), keselarasan strategis, alternatif yang dipertimbangkan, dan analisis risiko.
+#Benar! Business case yang baik harus membenarkan investasi dengan menunjukkan keselarasan bisnis, membandingkan biaya dan manfaat (ROI), menyajikan opsi alternatif, dan mengidentifikasi risiko terkait proyek.
+~Laporan log server dari sistem warisan (legacy system) yang ada.
+#Salah. Log server adalah metrik operasional teknis, bukan elemen dari business case eksekutif.
+}
+
+::Domain 2 - 28::
+Siapakah yang memiliki tanggung jawab UTAMA (ultimate accountability) untuk memastikan terwujudnya manfaat yang dijanjikan (benefits realization) dari sebuah proyek implementasi TI yang besar?
+{
+~Manajer Proyek TI (IT Project Manager)
+#Salah. Manajer proyek bertanggung jawab untuk menyelesaikan proyek tepat waktu dan sesuai anggaran, bukan untuk merealisasikan manfaat bisnis jangka panjang.
+=Pemilik Proses Bisnis (Business Process Owner / Sponsor)
+#Benar! Sponsor eksekutif atau Pemilik Proses Bisnis adalah pihak yang mengajukan investasi dan memiliki tanggung jawab penuh untuk memastikan bahwa manfaat operasional/finansial yang dijanjikan dalam Business Case benar-benar tercapai.
+~Manajer Jaminan Kualitas (QA Manager)
+#Salah. QA memastikan produk memenuhi standar kualitas teknis, bukan mengukur dampak bisnis.
+~Auditor Sistem Informasi Independen
+#Salah. Auditor bertugas mengevaluasi independen, bukan bertanggung jawab atas realisasi manfaat.
+}
+
+::Domain 2 - 29::
+Dalam mengelola risiko vendor perangkat lunak yang kritis, organisasi memutuskan untuk menggunakan perjanjian "Source Code Escrow". Kapan klausul ini biasanya akan diaktifkan untuk melindungi organisasi klien?
+{
+~Ketika vendor merilis pembaruan versi mayor dari perangkat lunak tersebut.
+#Salah. Pembaruan versi normal tidak memicu pelepasan source code dari escrow.
+~Ketika klien lupa membayar biaya lisensi tahunan.
+#Salah. Ini adalah pelanggaran kontrak oleh klien, escrow justru melindungi klien dari masalah di sisi vendor.
+=Ketika vendor perangkat lunak mengalami kebangkrutan, likuidasi, atau gagal mempertahankan dukungan pemeliharaan sesuai kontrak.
+#Benar! Source code escrow adalah penitipan kode sumber pada pihak ketiga independen. Kode ini hanya diserahkan kepada klien jika vendor asli bangkrut atau gagal beroperasi, memastikan keberlangsungan bisnis klien.
+~Ketika klien ingin menjual ulang perangkat lunak tersebut kepada pihak lain.
+#Salah. Escrow tidak memberikan hak cipta komersial untuk dijual kembali oleh klien.
+}
+
+::Domain 2 - 30::
+Saat meninjau kontrak outsourcing layanan pusat data (data center) lepas pantai (offshore), risiko mana yang PALING krusial untuk dievaluasi oleh IS Auditor dari perspektif kepatuhan (compliance)?
+{
+~Perbedaan zona waktu antara klien dan vendor.
+#Salah. Ini adalah risiko operasional/komunikasi, bukan risiko kepatuhan utama.
+~Hambatan bahasa yang mungkin terjadi antara teknisi.
+#Salah. Ini juga risiko operasional.
+=Potensi pelanggaran undang-undang privasi data (data privacy laws) dan aliran data lintas batas (cross-border data transfer).
+#Benar! Outsourcing lepas pantai mengharuskan data mengalir ke yurisdiksi lain. Organisasi harus memastikan kepatuhan terhadap regulasi privasi data lokal (seperti GDPR/UU PDP) yang melarang atau membatasi transfer data sensitif ke negara dengan standar perlindungan yang lebih rendah.
+~Meningkatnya biaya pelatihan teknis bagi staf internal.
+#Salah. Outsourcing justru sering kali mengurangi kebutuhan pelatihan teknis internal.
+}
+
+::Domain 2 - 31::
+Indikator Risiko Utama (Key Risk Indicators / KRIs) berbeda dari Key Performance Indicators (KPIs) karena KRIs secara khusus digunakan untuk:
+{
+~Mengukur seberapa cepat tim helpdesk menutup tiket insiden.
+#Salah. Ini adalah metrik kinerja operasional (KPI).
+=Memberikan sinyal peringatan dini (early warning signal) kepada manajemen bahwa eksposur risiko di area tertentu telah melampaui batas yang dapat diterima.
+#Benar! KRI berfungsi sebagai metrik prediktif yang memantau perubahan tingkat risiko, memberi tahu manajemen sebelum risiko tersebut berdampak negatif terhadap organisasi.
+~Menentukan persentase bonus yang akan diterima oleh jajaran direksi.
+#Salah. Bonus umumnya diukur berdasarkan KPI keuangan dan bisnis.
+~Mengevaluasi keuntungan finansial murni dari penggunaan teknologi baru.
+#Salah. Evaluasi finansial (ROI) digunakan dalam penyusunan business case dan KPIs, bukan KRIs.
+}
+
+::Domain 2 - 32::
+Dalam sebuah organisasi kecil, pengembang aplikasi memiliki hak akses administratif ke server basis data produksi. Sebagai IS Auditor yang meninjau kontrol kompensasi untuk kelemahan Pemisahan Tugas (Segregation of Duties) ini, manakah yang merupakan kontrol kompensasi TERBAIK?
+{
+~Mengurangi anggaran departemen pengembangan aplikasi.
+#Salah. Memotong anggaran tidak mengendalikan akses yang berisiko.
+~Meminta staf TI tersebut menandatangani pakta integritas setiap bulan.
+#Salah. Pakta integritas hanyalah kontrol administratif yang lemah tanpa pemantauan teknis.
+=Menerapkan sistem yang secara otomatis mengirimkan log aktivitas administratif tersebut untuk ditinjau secara berkala oleh manajer TI independen.
+#Benar! Jika SoD tidak memungkinkan secara sistem, kontrol kompensasi terkuat adalah pencatatan (logging) otomatis dan peninjauan log secara independen atas semua aktivitas yang dilakukan oleh pengguna berhak istimewa (privileged user) tersebut.
+~Memasang perangkat lunak antivirus tambahan di server basis data.
+#Salah. Antivirus tidak mencegah modifikasi data yang dilakukan secara sah (meski tidak terotorisasi) oleh administrator berhak tinggi.
+}
+
+::Domain 2 - 33::
+Klausul "Right to Audit" (Hak untuk Mengaudit) di dalam Service Level Agreement (SLA) dengan vendor Cloud Service Provider bertujuan untuk:
+{
+~Memastikan vendor membayar pajak dengan benar di negara asalnya.
+#Salah. Audit pajak bukanlah tujuan dari kontrak SLA TI.
+=Memungkinkan klien atau auditor pihak ketiganya untuk melakukan peninjauan independen terhadap kontrol keamanan dan operasional yang diterapkan oleh vendor.
+#Benar! Klausul ini secara hukum memberikan hak kepada organisasi klien untuk memverifikasi apakah vendor benar-benar mematuhi standar keamanan dan layanan yang dijanjikan, melalui audit langsung atau tinjauan independen.
+~Memberikan hak kepada vendor untuk mengaudit laporan keuangan klien.
+#Salah. Klausul ini untuk melindungi klien, bukan memberikan hak audit kepada vendor atas klien.
+~Mengurangi biaya langganan bulanan secara signifikan.
+#Salah. Right to audit adalah klausul kepatuhan/asuransi, tidak terkait langsung dengan diskon komersial.
+}
+
+::Domain 2 - 34::
+Penerapan kebijakan "Mandatory Vacations" (Cuti Wajib) di dalam departemen TI merupakan praktik tata kelola dan kontrol internal yang dirancang utamanya untuk:
+{
+~Mengurangi stres dan kelelahan (burnout) karyawan agar lebih produktif.
+#Salah. Meskipun ini adalah manfaat SDM, tujuan utama dari kacamata audit dan kontrol internal berbeda.
+=Mendeteksi adanya penipuan (fraud) atau penyembunyian kesalahan dengan memaksa karyawan lain mengambil alih tugas staf yang sedang cuti.
+#Benar! Cuti wajib (biasanya 1-2 minggu berturut-turut) memastikan ada orang lain yang menjalankan fungsi tersebut. Jika ada tindakan penipuan atau penyalahgunaan yang selama ini ditutupi oleh pelaku, hal itu kemungkinan besar akan terbongkar oleh penggantinya.
+~Mengurangi kewajiban finansial perusahaan terkait pembayaran sisa cuti tahunan.
+#Salah. Ini adalah dampak keuangan sekunder, bukan alasan utama kontrol internal.
+~Memastikan semua komputer diperbarui saat karyawan tidak berada di meja.
+#Salah. Pembaruan sistem tidak membutuhkan cuti panjang karyawan, cukup dikerjakan di luar jam kerja.
+}
+
+::Domain 2 - 35::
+Dalam tata kelola TI, sistem "Chargeback" digunakan oleh departemen TI untuk:
+{
+~Meminta pengembalian dana dari vendor perangkat keras jika barang yang dikirim rusak.
+#Salah. Ini adalah proses klaim garansi vendor.
+=Mendistribusikan biaya operasional dan pengembangan TI secara proporsional kepada unit bisnis berdasarkan tingkat penggunaan layanan mereka.
+#Benar! Chargeback system adalah metode akuntansi di mana biaya TI dibebankan kembali (charged back) ke departemen internal/unit bisnis sesuai pemakaian mereka, guna meningkatkan kesadaran efisiensi dan transparansi biaya (cost transparency).
+~Membatalkan transaksi kartu kredit pelanggan yang dicurigai sebagai penipuan.
+#Salah. Ini adalah istilah operasional perbankan ritel, bukan konteks manajemen keuangan TI.
+~Mengembalikan sistem ke versi sebelumnya setelah kegagalan pembaruan.
+#Salah. Itu disebut rollback system, bukan chargeback.
+}
+
+::Domain 2 - 36::
+Sebuah bank menggunakan metrik Mean Time Between Failures (MTBF) dan Mean Time To Repair (MTTR) dalam laporan manajemen kinerja mereka. Metrik-metrik ini merupakan indikator dari tujuan TI yang berfokus pada:
+{
+~Integritas Data (Data Integrity)
+#Salah. MTBF dan MTTR mengukur durasi waktu antar kerusakan dan kecepatan pemulihan, bukan keakuratan data.
+=Ketersediaan Sistem (System Availability)
+#Benar! MTBF mengukur seberapa andal sistem (jarang rusak), dan MTTR mengukur seberapa cepat sistem pulih. Keduanya adalah metrik fundamental untuk mengelola dan memantau ketersediaan (Availability) layanan TI.
+~Kerahasiaan Informasi (Information Confidentiality)
+#Salah. Kerahasiaan diukur melalui metrik akses tidak sah atau enkripsi, bukan durasi kegagalan.
+~Kepatuhan Regulasi (Regulatory Compliance)
+#Salah. Ini bukan metrik kepatuhan hukum secara langsung.
+}
+
+::Domain 2 - 37::
+IS Auditor meninjau proses manajemen kualitas pengembangan perangkat lunak dan menemukan bahwa tim menggunakan kerangka kerja Six Sigma. Fokus utama dari penggunaan Six Sigma di area TI adalah:
+{
+~Memetakan hubungan struktural antara perangkat keras dan aplikasi.
+#Salah. Pemetaan adalah bagian dari Enterprise Architecture (EA).
+=Mengurangi variasi proses dan secara sistematis menghilangkan cacat (defects) untuk meningkatkan konsistensi kualitas.
+#Benar! Six Sigma adalah metodologi berbasis data yang berfokus pada perbaikan proses, pengurangan variasi, dan minimalisasi tingkat cacat (defects) menuju tingkat kualitas yang sangat tinggi.
+~Memastikan bahwa penyedia layanan cloud mematuhi undang-undang privasi internasional.
+#Salah. Six Sigma adalah metodologi kualitas proses, bukan alat verifikasi privasi cloud.
+~Menyediakan metodologi audit yang komprehensif untuk departemen Audit Internal.
+#Salah. Auditor menggunakan standar audit seperti ISACA ITAF, bukan Six Sigma sebagai alat audit mereka.
+}
+
+::Domain 2 - 38::
+"Shadow IT" (TI Bayangan) terjadi ketika unit bisnis membeli dan menggunakan teknologi tanpa sepengetahuan atau persetujuan dari departemen TI pusat. Apa risiko strategis TERBESAR dari Shadow IT bagi tata kelola organisasi?
+{
+~Staf TI pusat menjadi kelebihan beban kerja (overworked).
+#Salah. Shadow IT justru mengurangi beban teknis langsung departemen TI, meskipun berdampak buruk di area lain.
+=Hilangnya kendali atas keamanan data, arsitektur enterprise, dan peningkatan risiko ketidakpatuhan (compliance risk) karena teknologi tersebut tidak terpantau.
+#Benar! Karena aplikasi/sistem ini beroperasi di luar radar tata kelola TI, mereka sering tidak memenuhi standar keamanan, mencairkan arsitektur perusahaan, dan menciptakan celah risiko regulasi (misal: pelanggaran privasi data).
+~Pengurangan tagihan internet karena data disimpan di cloud eksternal.
+#Salah. Penggunaan layanan cloud bayangan tetap dapat membebani bandwidth jaringan perusahaan.
+~Biaya layanan vendor Shadow IT biasanya lebih murah daripada solusi TI internal.
+#Salah. Meski terlihat murah di awal, biaya tersembunyi (hidden costs) untuk integrasi dan mitigasi risiko justru akan merugikan organisasi secara finansial.
+}
+
+::Domain 2 - 39::
+Ketika suatu organisasi melakukan outsourcing aktivitas pemrosesan datanya ke negara lain, prinsip tata kelola utama terkait "Kerahasiaan" (Confidentiality) mengharuskan bahwa:
+{
+~Organisasi hanya dapat mempekerjakan warga negara asalnya di lokasi vendor tersebut.
+#Salah. Tidak ada regulasi praktis yang mewajibkan staf vendor memiliki kewarganegaraan tertentu.
+~Pemerintah lokal di negara vendor harus diberikan akses audit terhadap data tersebut.
+#Salah. Memberikan akses sembarangan ke pemerintah lokal justru bisa melanggar privasi data klien.
+=Kontrol perlindungan data dan tingkat keamanan yang diterapkan oleh vendor harus setara dengan atau melebihi standar yang diwajibkan oleh negara asal organisasi tersebut.
+#Benar! Dalam tata kelola outsourcing lintas batas (cross-border), prinsip intinya adalah menjaga tingkat perlindungan data klien agar tetap sesuai dengan mandat regulasi asal klien, tidak peduli di mana data itu diproses secara fisik.
+~Proses enkripsi harus dilakukan secara eksklusif menggunakan perangkat keras (hardware tokens).
+#Salah. Enkripsi sangat dianjurkan, namun cara spesifiknya (hardware vs software) ditentukan oleh risk assessment, bukan prinsip mutlak tata kelola lintas batas.
+}
+
+::Domain 2 - 40::
+Dalam proses manajemen kebijakan (Policy Management), apa tujuan dari memiliki "Exception Management Process" (Proses Manajemen Pengecualian) yang terdokumentasi dengan baik?
+{
+~Untuk memberikan alasan hukum kepada staf yang tidak sengaja melanggar kebijakan.
+#Salah. Pengecualian tidak dimaksudkan sebagai tameng bagi pelanggaran yang tidak disengaja.
+~Untuk memungkinkan semua direktur eksekutif menghindari aturan keamanan tanpa perlu meminta izin.
+#Salah. Tidak ada individu, termasuk direksi, yang kebal dari tata kelola keamanan informasi secara otomatis.
+=Untuk mengevaluasi, menyetujui, dan mendokumentasikan penyimpangan yang wajar dari kebijakan dasar yang didasari oleh kebutuhan bisnis dengan batas waktu dan kontrol kompensasi yang jelas.
+#Benar! Proses manajemen pengecualian memastikan bahwa jika ada alasan bisnis yang mendesak untuk tidak mengikuti kebijakan tertentu, risiko dari deviasi tersebut dianalisis, disetujui secara formal, dicatat, dan diberi batas waktu penyelesaian.
+~Untuk menghapus kebijakan keamanan yang terlalu sulit untuk diimplementasikan.
+#Salah. Jika kebijakan terlalu sulit secara umum, kebijakan tersebut harus direvisi, bukan menggunakan jalur pengecualian untuk menghapusnya.
+}
+
+::Domain 2 - 41::
+Seorang auditor menemukan bahwa persentase proyek TI yang selesai tepat waktu dan sesuai anggaran terus menurun selama 3 tahun terakhir. Dalam model kematangan kapabilitas (Capability Maturity Model / CMM), kondisi ini kemungkinan besar mengindikasikan bahwa departemen TI berada pada:
+{
+~Level 5 - Optimizing
+#Salah. Level 5 adalah tingkat tertinggi di mana proses berjalan efisien, terukur, dan terus diperbaiki.
+=Level 1 - Initial
+#Benar! Penurunan atau hasil yang tidak konsisten, bergantung pada "usaha pahlawan" individu (heroics), dan proses manajemen proyek yang kacau balau adalah ciri khas dari Level 1 (Initial / Ad-Hoc).
+~Level 4 - Managed and Measurable
+#Salah. Pada level 4, organisasi memiliki metrik kuantitatif yang mengendalikan kualitas, seharusnya hasilnya sangat stabil.
+~Level 3 - Defined
+#Salah. Level 3 memiliki standar proyek yang konsisten di seluruh organisasi.
+}
+
+::Domain 2 - 42::
+Dalam proses evaluasi Vendor (Vendor Evaluation), metode yang paling komprehensif dan terstruktur untuk membandingkan berbagai proposal dari beberapa vendor layanan TI adalah dengan menggunakan:
+{
+~Matrix Keterampilan Karyawan Vendor (Skills Matrix)
+#Salah. Skills matrix hanya melihat keterampilan staf vendor, tidak meninjau harga, kesesuaian solusi, atau SLA.
+~Wawancara langsung (Inquiry) dengan tenaga penjual vendor.
+#Salah. Wawancara dengan staf penjualan sangat bias dan tidak objektif.
+=Sistem penilaian berbobot (Weighted Scoring Matrix) terhadap kriteria Request for Proposal (RFP).
+#Benar! Weighted Scoring Matrix mengevaluasi setiap vendor secara objektif berdasarkan kriteria bisnis dan teknis yang telah ditentukan sebelumnya dalam dokumen RFP, yang kemudian diberi bobot sesuai kepentingannya.
+~Surat Perikatan Audit (Audit Engagement Letter).
+#Salah. Ini adalah dokumen pelaksanaan audit, bukan alat evaluasi vendor.
+}
+
+::Domain 2 - 43::
+Manakah dari berikut ini yang merupakan contoh terbaik dari "Acceptable Use Policy" (Kebijakan Penggunaan yang Dapat Diterima)?
+{
+~Dokumen yang merinci cara mengkonfigurasi rute pada saklar jaringan (network switch).
+#Salah. Itu adalah standar/prosedur teknis jaringan.
+~SOP mengenai bagaimana cara mengembalikan server yang rusak (disaster recovery).
+#Salah. Itu adalah bagian dari DRP atau IT Continuity plan.
+=Dokumen yang ditandatangani oleh karyawan yang melarang mereka mengunduh materi berhak cipta ilegal menggunakan jaringan internet kantor.
+#Benar! AUP (Acceptable Use Policy) mengatur batasan perilaku dan etika pengguna terkait pemanfaatan fasilitas sistem informasi perusahaan, seperti apa yang boleh dan tidak boleh diakses/digunakan.
+~Surat perjanjian antara organisasi dan penyedia layanan komputasi awan.
+#Salah. Itu adalah kontrak SLA (Service Level Agreement).
+}
+
+::Domain 2 - 44::
+Praktik "Capacity Management" (Manajemen Kapasitas) di lingkungan TI sangat krusial bagi organisasi karena:
+{
+=Memastikan ketersediaan sumber daya komputasi, jaringan, dan penyimpanan selalu memadai untuk mendukung tingkat kinerja bisnis saat ini maupun proyeksi masa depan.
+#Benar! Tujuan utama manajemen kapasitas adalah merencanakan dan menjamin bahwa sistem TI tidak mengalami kemacetan (bottleneck) serta siap mengakomodasi pertumbuhan kebutuhan bisnis tanpa pemborosan investasi yang berlebihan.
+~Menghapus data karyawan yang sudah tidak bekerja secara otomatis (offboarding).
+#Salah. Ini adalah tugas dari manajemen akses logis (Identity and Access Management).
+~Memastikan bahwa kode aplikasi bebas dari celah injeksi SQL (SQL Injection).
+#Salah. Ini adalah fokus dari pengujian keamanan aplikasi (Secure SDLC).
+~Menyusun metrik Return on Investment (ROI) pasca implementasi.
+#Salah. Ini merupakan bagian dari proses benefits realization.
+}
+
+::Domain 2 - 45::
+Untuk memastikan keselarasan strategis yang sukses (strategic alignment), proses perencanaan strategis TI (IT Strategic Planning) harus selaras dan diturunkan langsung dari:
+{
+~Framework COBIT terbaru.
+#Salah. Kerangka kerja adalah alat bantu, bukan sumber penentuan tujuan strategis bisnis.
+~Anggaran tahunan departemen TI (IT Budget).
+#Salah. Anggaran seharusnya mengikuti rencana strategis, bukan sebaliknya.
+=Rencana Strategis Perusahaan / Bisnis (Corporate Strategic Plan).
+#Benar! Prinsip fundamental dari tata kelola TI adalah bahwa strategi TI harus selalu diturunkan dari, dan secara langsung mendukung pencapaian, strategi bisnis perusahaan (Corporate Strategy).
+~Rekomendasi dari penyedia perangkat lunak utama organisasi.
+#Salah. Vendor akan mendorong produk mereka, bukan berfokus pada kesejahteraan strategis klien secara objektif.
+}
+
+::Domain 2 - 46::
+Seorang auditor menemukan bahwa proses Business Impact Analysis (BIA) dilakukan hanya oleh anggota departemen TI tanpa melibatkan pimpinan departemen bisnis lainnya. Apa risiko TERBESAR dari metode pelaksanaan BIA ini?
+{
+~Dokumen BIA akan terlalu panjang dan teknis untuk dibaca.
+#Salah. Gaya penulisan bukanlah risiko terbesar dari ketiadaan perwakilan bisnis.
+~TI mungkin meminta anggaran perlindungan yang terlalu rendah.
+#Salah. Terkadang TI justru bisa meminta anggaran yang terlalu tinggi untuk sistem yang menurut mereka penting, namun sebenarnya tidak kritis bagi bisnis.
+=Nilai kekritisan (criticality) sistem dan target waktu pemulihan (RTO/RPO) mungkin tidak mencerminkan kebutuhan bisnis yang sebenarnya secara akurat.
+#Benar! BIA bertujuan untuk mengidentifikasi dampak bisnis jika sistem mati. Tanpa input langsung dari pemilik proses bisnis, TI sering kali salah dalam menilai mana sistem yang paling kritis secara finansial/operasional, sehingga memprioritaskan pemulihan yang salah.
+~Auditor internal akan kesulitan memverifikasi metrik BIA tersebut.
+#Salah. Kesulitan audit adalah masalah sekunder; risiko utama adalah BCP/DRP organisasi dirancang secara tidak tepat.
+}
+
+::Domain 2 - 47::
+Penggunaan metodologi siklus "PDCA" (Plan-Do-Check-Act) sangat erat kaitannya dengan inisiatif tata kelola TI untuk mempromosikan:
+{
+~Sistem Pemisahan Tugas (Segregation of Duties).
+#Salah. PDCA tidak berkaitan langsung dengan otorisasi akses atau pemisahan peran individu.
+=Peningkatan Kualitas yang Berkelanjutan (Continuous Quality Improvement).
+#Benar! Siklus Deming atau PDCA (Plan-Do-Check-Act) adalah model dasar yang digunakan dalam berbagai standar (seperti ISO dan ITIL) untuk mendorong proses evaluasi dan peningkatan yang berkesinambungan (continuous improvement) atas layanan TI.
+~Pemberhentian layanan (Sunsetting) pada sistem lama.
+#Salah. Sunsetting adalah fase akhir dari SDLC manajemen aset, bukan siklus PDCA.
+~Penurunan total biaya kepemilikan (TCO) pada perangkat keras.
+#Salah. Meskipun efisiensi bisa menjadi salah satu hasil, PDCA adalah tentang jaminan kualitas proses secara keseluruhan.
+}
+
+::Domain 2 - 48::
+Pada tahap "Perencanaan" (Planning) dalam audit pengadaan sistem TI baru, mengapa IS Auditor harus meninjau hasil dari proses RFP (Request for Proposal) dan dokumentasi penawaran?
+{
+~Untuk memastikan auditor dapat mengklaim hak paten atas sistem tersebut.
+#Salah. Organisasi maupun auditor tidak dapat mengklaim hak paten vendor.
+=Untuk memverifikasi bahwa pemilihan vendor didasarkan pada proses yang objektif, transparan, dan kriteria bisnis yang telah disetujui, bukan karena konflik kepentingan.
+#Benar! Meninjau dokumen tender/RFP memastikan kontrol pengadaan telah dipatuhi, keputusan diambil secara rasional (menggunakan matriks pembobotan), dan meminimalisir risiko suap atau favoritisme dalam penunjukan vendor layanan TI.
+~Untuk mengkaji kode sumber perangkat lunak (source code) secara baris per baris.
+#Salah. RFP berisi tawaran bisnis teknis, bukan dokumentasi kode sumber lengkap.
+~Untuk mengubah harga kontrak vendor agar lebih menguntungkan perusahaan.
+#Salah. Mengubah harga adalah fungsi negosiasi dari bagian pengadaan (Procurement), bukan fungsi audit independen.
+}
+
+::Domain 2 - 49::
+Dalam sebuah model tingkat kematangan tata kelola (Maturity Model), tahap apa yang dicapai organisasi ketika proses telah dikelola berdasarkan data kuantitatif yang terukur secara statistik (statistical metrics)?
+{
+~Level 2 - Repeatable
+#Salah. Level 2 hanya berarti prosedur dasar ditetapkan sehingga proses dapat diulang.
+~Level 3 - Defined
+#Salah. Level 3 memiliki prosedur yang didokumentasikan di tingkat organisasi, namun belum menggunakan manajemen metrik statistik yang canggih.
+=Level 4 - Managed / Quantitatively Managed
+#Benar! Pada Level 4, organisasi secara aktif mengukur kinerja proses menggunakan alat metrik kuantitatif dan statistik yang terperinci untuk mengendalikan variabilitas kualitas operasi.
+~Level 5 - Optimizing
+#Salah. Level 5 menggunakan data tersebut (dari level 4) untuk mendorong inovasi dan perbaikan mandiri (continuous improvement).
+}
+
+::Domain 2 - 50::
+Manakah dari kontrol berikut yang Paling Tepat mendefinisikan "Need-to-Know Principle" dalam tata kelola keamanan TI?
+{
+=Memberikan hak akses informasi kepada karyawan hanya sejauh informasi tersebut mutlak dibutuhkan untuk melaksanakan fungsi pekerjaan mereka.
+#Benar! Prinsip Need-to-Know (Kebutuhan untuk Tahu) memastikan karyawan tidak dapat melihat atau membaca data yang melampaui kebutuhan dasar peran pekerjaan sah mereka, yang membatasi eksploitasi rahasia.
+~Mengharuskan karyawan baru untuk mengikuti orientasi keamanan informasi dalam 30 hari pertama.
+#Salah. Itu adalah program kesadaran keamanan (security awareness), bukan prinsip klasifikasi/akses data spesifik.
+~Menggabungkan tugas pengembangan sistem dan administrasi produksi dalam satu kelompok.
+#Salah. Ini secara langsung melanggar prinsip Pemisahan Tugas (SoD).
+~Memberitahukan semua karyawan tentang jumlah gaji seluruh manajemen perusahaan di portal internal.
+#Salah. Hal ini justru melanggar prinsip need-to-know dan merusak kerahasiaan informasi sensitif.
+}
+
+::Domain 2 - 51::
+Dalam struktur tata kelola proyek TI, fungsi utama dari Project Management Office (PMO) adalah untuk:
+{
+~Mengembangkan kode aplikasi dan melakukan pengujian teknis pada semua proyek TI.
+#Salah. PMO tidak melakukan tugas teknis operasional seperti pengkodean atau pengujian.
+~Menyetujui anggaran akhir dari setiap proyek TI yang diajukan oleh unit bisnis.
+#Salah. Persetujuan anggaran dan prioritas proyek adalah tugas dari IT Steering Committee atau dewan eksekutif.
+=Menyediakan standar, metodologi, alat, dan pemantauan kinerja untuk memastikan konsistensi pengelolaan proyek di seluruh organisasi.
+#Benar! PMO bertindak sebagai pusat keunggulan (center of excellence) yang menetapkan standar manajemen proyek, memfasilitasi pelaporan, dan memastikan kepatuhan terhadap metodologi proyek perusahaan.
+~Melakukan audit independen terhadap proyek untuk dilaporkan kepada Komite Audit.
+#Salah. PMO adalah bagian dari fungsi manajemen (1st/2nd line of defense), sedangkan audit independen dilakukan oleh Internal Audit (3rd line).
+}
+
+::Domain 2 - 52::
+Seorang auditor TI meninjau peran Komite Pengarah Proyek (Project Steering Committee). Tanggung jawab mana yang PALING TEPAT dijalankan oleh komite ini?
+{
+~Menyusun jadwal harian untuk staf pengembang perangkat lunak.
+#Salah. Ini adalah tugas operasional dari Project Manager.
+=Menyelesaikan konflik prioritas antar departemen, meninjau kemajuan proyek secara keseluruhan, dan menyetujui perubahan ruang lingkup (scope) yang material.
+#Benar! Steering Committee terdiri dari eksekutif senior dan perwakilan bisnis yang bertugas memberikan arahan strategis, menyelesaikan hambatan tingkat tinggi, dan menyetujui perubahan besar pada proyek.
+~Mengonfigurasi pengaturan keamanan pada server proyek baru.
+#Salah. Ini adalah tugas teknis dari administrator sistem.
+~Melakukan wawancara teknis untuk merekrut analis basis data.
+#Salah. Perekrutan teknis adalah tugas manajer operasional TI atau HR.
+}
+
+::Domain 2 - 53::
+Dalam manajemen proyek menggunakan metodologi Critical Path Method (CPM), "Jalur Kritis" (Critical Path) didefinisikan sebagai:
+{
+~Urutan tugas yang memiliki total durasi waktu paling singkat dalam sebuah proyek.
+#Salah. Jalur kritis justru memakan waktu paling lama, yang menentukan durasi minimum penyelesaian proyek.
+~Tugas-tugas yang membutuhkan anggaran finansial paling besar.
+#Salah. Jalur kritis ditentukan oleh waktu (durasi dan ketergantungan), bukan anggaran finansial.
+=Serangkaian aktivitas berurutan yang memiliki waktu kelonggaran (slack/float) sama dengan nol, yang menentukan durasi penyelesaian tersingkat proyek tersebut.
+#Benar! Dalam CPM, critical path adalah jalur terpanjang melalui jaringan proyek yang tidak memiliki slack time. Keterlambatan pada tugas di jalur ini akan langsung menunda seluruh proyek.
+~Jalur alternatif yang digunakan hanya jika terjadi bencana atau kegagalan sistem.
+#Salah. Itu adalah bagian dari rencana kontinjensi (contingency plan), bukan CPM.
+}
+
+::Domain 2 - 54::
+Perbedaan utama antara bagan Gantt (Gantt Chart) dan bagan PERT (Program Evaluation Review Technique) dalam manajemen proyek adalah:
+{
+~Gantt chart digunakan untuk proyek skala besar, sedangkan PERT untuk proyek skala kecil.
+#Salah. Keduanya dapat digunakan terlepas dari ukuran proyek.
+=PERT chart lebih efektif dalam menunjukkan ketergantungan antar tugas (task dependencies), sedangkan Gantt chart lebih efektif menunjukkan kemajuan tugas terhadap jadwal waktu (timeline).
+#Benar! Bagan PERT secara visual memetakan hubungan dan ketergantungan (dependencies) prasyarat antar aktivitas, sedangkan Gantt chart adalah grafik batang yang sangat baik untuk melacak jadwal durasi dan kemajuan waktu dari masing-masing tugas.
+~Gantt chart menunjukkan biaya proyek, sedangkan PERT chart menunjukkan kualitas proyek.
+#Salah. Keduanya utamanya adalah alat manajemen waktu/jadwal.
+~PERT chart hanya dapat digunakan pada proyek dengan metodologi Agile.
+#Salah. PERT lebih sering dikaitkan dengan proyek Waterfall atau tradisional.
+}
+
+::Domain 2 - 55::
+Metode objektif yang digunakan dalam manajemen proyek untuk mengukur kinerja dan kemajuan proyek dengan membandingkan nilai pekerjaan yang telah diselesaikan terhadap biaya dan jadwal yang direncanakan disebut:
+{
+~Function Point Analysis (FPA)
+#Salah. FPA digunakan untuk mengestimasi ukuran atau kompleksitas perangkat lunak.
+=Earned Value Analysis (EVA)
+#Benar! Analisis Nilai Hasil (Earned Value Analysis) adalah metrik manajemen proyek kuantitatif yang mengintegrasikan ruang lingkup, biaya, dan jadwal untuk menilai kinerja proyek secara objektif (misal: menghitung Cost Variance dan Schedule Variance).
+~Rapid Application Development (RAD)
+#Salah. RAD adalah metodologi pengembangan perangkat lunak yang berfokus pada kecepatan dan iterasi.
+~Return on Investment (ROI)
+#Salah. ROI mengukur keuntungan finansial setelah implementasi, bukan kemajuan jadwal dan biaya di tengah proyek.
+}
+
+::Domain 2 - 56::
+Dalam mengestimasi ukuran dan kompleksitas perangkat lunak yang akan dikembangkan, metodologi mana yang berfokus pada jumlah input, output, antarmuka pengguna, dan interaksi yang terlihat oleh pengguna akhir?
+{
+=Function Point Analysis (FPA)
+#Benar! FPA mengestimasi usaha/ukuran pengembangan perangkat lunak berdasarkan jumlah dan kompleksitas fitur atau fungsi bisnis yang relevan bagi pengguna akhir (seperti input, output, inquiries).
+~Source Lines of Code (SLOC)
+#Salah. SLOC menghitung ukuran berdasarkan baris kode aktual, yang tidak terlihat atau relevan bagi pengguna akhir bisnis dan sangat bergantung pada bahasa pemrograman.
+~White-box testing
+#Salah. Ini adalah metode pengujian perangkat lunak, bukan estimasi ukuran.
+~Timeboxing
+#Salah. Timeboxing adalah teknik manajemen waktu dengan menetapkan batas waktu tetap untuk suatu aktivitas.
+}
+
+::Domain 2 - 57::
+Saat meninjau proyek yang menggunakan metodologi Agile, seorang IS Auditor menemukan bahwa dokumentasi teknis sistem sangat minim dibandingkan dengan metodologi Waterfall tradisional. Apa pendekatan audit yang PALING EFEKTIF untuk situasi ini?
+{
+~Meminta seluruh tim untuk berhenti mengode dan melengkapi dokumen Waterfall.
+#Salah. Auditor tidak boleh memaksa tim Agile kembali ke metodologi Waterfall karena bertentangan dengan filosofi Agile.
+=Menilai apakah komunikasi harian (daily stand-ups), backlog produk, dan pengujian otomatis (automated testing) dapat berfungsi sebagai kontrol kompensasi untuk memitigasi risiko dokumentasi yang minim.
+#Benar! Dalam Agile, dokumentasi komprehensif sering diganti dengan artefak dinamis (seperti user stories backlog) dan kolaborasi intens. Auditor harus mengevaluasi apakah kontrol khas Agile ini efektif mengelola risiko spesifikasi dan keberlanjutan.
+~Menerbitkan temuan "Risiko Kritis" (Critical Risk) karena dokumentasi tidak memenuhi standar ISO 9001.
+#Salah. Standar dapat disesuaikan (tailored) dengan metodologi; Agile memiliki caranya sendiri untuk memenuhi kontrol.
+~Mengabaikan masalah dokumentasi karena metodologi Agile tidak membutuhkan kontrol sama sekali.
+#Salah. Agile tetap membutuhkan tata kelola dan kontrol, hanya saja bentuknya berbeda.
+}
+
+::Domain 2 - 58::
+Kapan waktu yang PALING TEPAT untuk melakukan Post-Implementation Review (PIR) pada sebuah proyek TI?
+{
+~Segera setelah kode selesai ditulis, namun sebelum pengujian pengguna akhir (UAT).
+#Salah. PIR dilakukan setelah sistem diimplementasikan di lingkungan produksi.
+~Tepat pada hari pertama sistem diluncurkan secara live (go-live date).
+#Salah. Pada saat go-live, sistem belum beroperasi cukup lama untuk dievaluasi manfaat jangka panjangnya, dan tim masih sibuk menangani masalah awal (teething issues).
+=Beberapa bulan (misal: 3-6 bulan) setelah sistem beroperasi di lingkungan produksi dan stabil.
+#Benar! PIR harus dilakukan setelah sistem cukup stabil di lingkungan produksi. Waktu jeda ini memungkinkan organisasi untuk menilai apakah manfaat bisnis (ROI) yang diproyeksikan dalam Business Case benar-benar tercapai dan mengidentifikasi lesson learned.
+~Setiap lima tahun sekali bersamaan dengan siklus audit infrastruktur.
+#Salah. PIR adalah penutupan fase proyek, tidak harus menunggu lima tahun.
+}
+
+::Domain 2 - 59::
+Apa perbedaan mendasar antara Quality Assurance (QA) dan Quality Control (QC) dalam pengelolaan fungsi TI?
+{
+=QA berfokus pada proses pencegahan cacat selama tahap pembuatan (preventive), sedangkan QC berfokus pada produk akhir untuk mendeteksi cacat sebelum dirilis (detective).
+#Benar! QA (Jaminan Kualitas) berkaitan dengan memastikan proses yang digunakan untuk mengembangkan sistem sudah benar (fokus pencegahan), sementara QC (Pengendalian Kualitas) adalah pengujian aktual pada produk akhir untuk menemukan bug/kesalahan (fokus deteksi).
+~QA dilakukan oleh auditor eksternal, sedangkan QC dilakukan oleh dewan direksi.
+#Salah. Keduanya umumnya dilakukan oleh fungsi internal organisasi.
+~QA hanya berlaku untuk perangkat keras, sedangkan QC hanya berlaku untuk perangkat lunak.
+#Salah. QA dan QC berlaku untuk keduanya serta untuk proses tata kelola.
+~QA mengukur biaya proyek, sedangkan QC mengukur waktu penyelesaian proyek.
+#Salah. Keduanya mengukur kualitas, bukan biaya atau waktu secara langsung.
+}
+
+::Domain 2 - 60::
+Kebijakan "Job Rotation" (Rotasi Pekerjaan) dalam departemen operasi TI dirancang untuk memitigasi risiko dengan cara:
+{
+~Mengurangi biaya pembayaran lembur staf TI.
+#Salah. Rotasi pekerjaan tidak memiliki korelasi langsung dengan pengurangan lembur; justru bisa meningkatkan biaya pelatihan di awal.
+=Mencegah satu individu memiliki kontrol tak terbatas atas sebuah sistem terlalu lama (single point of failure) dan mendeteksi potensi kecurangan (fraud).
+#Benar! Dengan merotasi staf di berbagai fungsi, tidak ada satu orang pun yang menjadi terlalu dominan atau tak tergantikan. Hal ini membatasi single point of failure dan memudahkan deteksi jika pemegang peran sebelumnya melakukan penipuan.
+~Memastikan semua staf TI dapat melakukan pemrograman tingkat lanjut.
+#Salah. Rotasi tidak menjamin staf menjadi ahli pemrograman tingkat lanjut; itu tergantung fungsi yang dirotasi.
+~Mengotomatiskan penyelesaian masalah jaringan sehari-hari.
+#Salah. Rotasi pekerjaan adalah kontrol administratif sumber daya manusia, bukan kontrol teknis otomasi.
+}
+
+::Domain 2 - 61::
+Seorang administrator jaringan senior yang tidak puas tiba-tiba diberhentikan (terminated) dengan tidak hormat. Langkah mitigasi risiko PERTAMA dan PALING KRITIS yang harus dipastikan oleh auditor telah dilakukan oleh organisasi adalah:
+{
+~Mengambil kembali laptop perusahaan, kunci fisik, dan kartu identitas pegawai dari administrator tersebut.
+#Salah. Pengembalian aset fisik penting, tetapi mencabut akses jarak jauh/logis harus dilakukan lebih dahulu karena bahaya bisa langsung dieksekusi dari mana saja.
+=Segera mencabut (revoking) semua hak akses logis (logical access), akun, dan hak istimewa (privileges) administrator tersebut di semua sistem dan jaringan.
+#Benar! Dalam terminasi yang tidak bersahabat (hostile termination), ancaman terbesar adalah sabotase. Mencabut seluruh hak akses logis secara seketika adalah prioritas absolut pertama.
+~Melakukan wawancara keluar (exit interview) untuk memahami keluhannya.
+#Salah. Pada terminasi mendadak/tidak hormat, exit interview bukan prioritas mitigasi keamanan langsung.
+~Mengubah nama administrator tersebut di struktur organisasi intranet perusahaan.
+#Salah. Ini adalah tugas administratif SDM tingkat rendah yang tidak mendesak untuk keamanan jaringan.
+}
+
+::Domain 2 - 62::
+Dalam manajemen TI, "Software License Compliance" (Kepatuhan Lisensi Perangkat Lunak) merupakan risiko yang signifikan. Kontrol PALING EFEKTIF untuk memitigasi risiko pelanggaran lisensi akibat pengunduhan perangkat lunak yang tidak sah oleh karyawan adalah:
+{
+~Mengharuskan karyawan menandatangani surat pernyataan bahwa mereka tidak akan membajak perangkat lunak.
+#Salah. Surat pernyataan hanyalah kontrol administratif dan tidak efektif mencegah instalasi fisik.
+~Melakukan audit lisensi secara manual setahun sekali.
+#Salah. Audit manual memakan waktu dan kemungkinan besar perangkat lunak bajakan sudah terinstal dan menimbulkan risiko di antara siklus audit.
+=Menerapkan perangkat lunak manajemen aset terpusat (centralized asset management software) yang memblokir instalasi aplikasi tanpa izin administrator (whitelisting).
+#Benar! Menggunakan kontrol pencegahan teknis (preventive technical control) seperti system whitelisting atau membatasi hak istimewa admin lokal (removing local admin rights) adalah cara paling efektif untuk menghentikan staf menginstal perangkat lunak tidak berlisensi.
+~Menyimpan semua sertifikat lisensi fisik di dalam brankas tahan api.
+#Salah. Menyimpan sertifikat melindungi bukti pembelian, tetapi tidak mencegah karyawan menginstal perangkat lunak tambahan secara ilegal di komputer mereka.
+}
+
+::Domain 2 - 63::
+Pada tahap apa dari Sistem Development Life Cycle (SDLC) keterlibatan IS Auditor memberikan nilai tambah (value) yang PALING TINGGI bagi organisasi?
+{
+=Pada tahap Perencanaan (Planning) dan Desain (Design).
+#Benar! Terlibat di awal (perencanaan dan desain) memungkinkan auditor untuk merekomendasikan dan memastikan bahwa kontrol keamanan dan audit trail dirancang ke dalam sistem sejak awal (built-in), yang jauh lebih murah dan efektif daripada memperbaikinya setelah sistem selesai.
+~Pada tahap Pengkodean (Coding).
+#Salah. Di tahap ini, auditor jarang terlibat secara langsung karena ini murni tugas teknis developer.
+~Pada tahap Pengujian Pengguna Akhir (User Acceptance Testing / UAT).
+#Salah. Terlibat di UAT sangat penting, tetapi menemukannya cacat desain kontrol pada tahap ini sangat mahal untuk diperbaiki.
+~Pada tahap Peninjauan Pasca-Implementasi (Post-Implementation Review).
+#Salah. Menemukan tidak adanya kontrol setelah sistem beroperasi di produksi adalah skenario terburuk dan paling mahal untuk diperbaiki.
+}
+
+::Domain 2 - 64::
+Dalam konteks manajemen kelangsungan bisnis (Business Continuity Management), perbedaan utama antara RTO (Recovery Time Objective) dan RPO (Recovery Point Objective) adalah:
+{
+~RTO mengukur jumlah data yang hilang, sedangkan RPO mengukur waktu yang dibutuhkan untuk membeli perangkat keras baru.
+#Salah. Terbalik pengertiannya dan kurang akurat.
+=RTO menentukan berapa lama batas waktu maksimal sebuah sistem boleh mati sebelum berdampak parah pada bisnis, sedangkan RPO menentukan berapa banyak kehilangan data (berdasarkan waktu) yang dapat ditoleransi.
+#Benar! RTO (Time) berkaitan dengan durasi penghentian layanan atau "seberapa cepat sistem harus online kembali". RPO (Point) berkaitan dengan batas toleransi kehilangan data historis atau "seberapa baru data cadangan (backup) yang harus tersedia saat dipulihkan".
+~RTO ditetapkan oleh tim teknis TI, sedangkan RPO ditetapkan oleh penyedia perangkat keras.
+#Salah. Kedua metrik ini harus ditetapkan oleh manajemen bisnis berdasarkan analisis Business Impact Analysis (BIA).
+~RTO digunakan untuk bencana alam, sedangkan RPO digunakan untuk serangan siber.
+#Salah. Kedua metrik ini berlaku untuk semua jenis gangguan bencana.
+}
+
+::Domain 2 - 65::
+Organisasi telah menyusun rencana pemulihan bencana (DRP). Untuk memastikan kesiapan tertinggi tanpa membahayakan operasional bisnis harian, jenis pengujian (testing) manakah yang paling direkomendasikan untuk dijalankan secara berkala sebelum melakukan uji penuh?
+{
+~Full Interruption Test
+#Salah. Ini adalah uji yang paling berbahaya karena menghentikan operasional produksi secara nyata. Tidak direkomendasikan dilakukan secara rutin tanpa persiapan matang.
+~Checklist Review
+#Salah. Ini hanyalah membaca dokumen, tidak benar-benar menguji kesiapan operasional tim.
+=Simulation Test / Tabletop Exercise
+#Benar! Uji simulasi (tabletop exercise) mengharuskan tim DRP berkumpul untuk merespons skenario bencana fiktif (role-playing) secara komprehensif tanpa menyentuh atau mengganggu peralatan produksi, menjadikannya sangat aman dan efektif untuk pelatihan dasar.
+~Parallel Testing
+#Salah. Parallel test adalah mengaktifkan situs cadangan bersamaan dengan situs utama, ini baik tetapi memakan biaya dan upaya tinggi, biasanya dilakukan setelah simulasi berhasil.
+}
+
+::Domain 2 - 66::
+Metode mana yang paling tepat bagi manajemen TI untuk memastikan bahwa alokasi sumber daya komputasi di pusat data dapat memenuhi beban kerja (workload) pada saat puncak transaksi di akhir bulan?
+{
+~Business Impact Analysis (BIA)
+#Salah. BIA digunakan untuk kelangsungan bisnis dan menentukan prioritas pemulihan.
+~Vulnerability Assessment
+#Salah. Ini adalah pemindaian keamanan untuk mencari celah kerentanan.
+=Capacity Management and Planning
+#Benar! Manajemen Kapasitas memantau penggunaan saat ini dan merencanakan kebutuhan infrastruktur masa depan (seperti CPU, RAM, bandwidth) untuk memastikan sistem tidak kelebihan beban (overload) saat transaksi mencapai puncak.
+~Change Management
+#Salah. Change management mengatur prosedur perubahan sistem agar aman, bukan memantau kapasitas beban server.
+}
+
+::Domain 2 - 67::
+Manakah dari aktivitas berikut yang dilakukan selama fase "Business Impact Analysis" (BIA) dalam tata kelola kelangsungan bisnis?
+{
+~Melakukan instalasi generator cadangan (UPS) di pusat data.
+#Salah. Itu adalah implementasi mitigasi dari BCP, bukan fase analisis (BIA).
+=Mengidentifikasi dan memprioritaskan proses bisnis kritis serta menentukan nilai RTO dan RPO untuk masing-masing sistem yang mendukung proses tersebut.
+#Benar! BIA adalah fase analitis di mana organisasi mengevaluasi fungsi bisnis apa yang paling kritikal, apa dampak finansial/operasional jika terhenti, dan menetapkan parameter pemulihan dasar (RTO dan RPO).
+~Melakukan negosiasi kontrak asuransi jiwa untuk karyawan TI.
+#Salah. Bukan fokus utama BIA teknologi/bisnis.
+~Menyusun daftar kata sandi (passwords) untuk sistem cadangan.
+#Salah. Pengaturan teknis seperti ini dilakukan pada saat operasional/pemeliharaan situs DR.
+}
+
+::Domain 2 - 68::
+Dari perspektif IS Audit, kelemahan utama dari pengembangan aplikasi (Application Development) yang dilakukan langsung oleh End-User (End-User Computing / EUC) seperti penggunaan makro Excel kompleks di departemen keuangan, adalah:
+{
+~Sistem tersebut selalu membutuhkan memori RAM yang sangat besar.
+#Salah. Aplikasi EUC tidak selalu rakus sumber daya komputer.
+~End-user biasanya dapat mengembangkan aplikasi lebih cepat daripada departemen TI pusat.
+#Salah. Ini adalah keuntungan fleksibilitas, bukan kelemahan.
+=Aplikasi EUC sering kali kurang memiliki dokumentasi, pengujian yang memadai, audit trail, serta mengabaikan prinsip pemisahan tugas dan kontrol keamanan konvensional.
+#Benar! Karena dikembangkan secara independen oleh pengguna akhir (bukan profesional TI), aplikasi EUC seperti spreadsheet berisiko tinggi ini rentan terhadap kesalahan logika, tidak memiliki cadangan data yang jelas, tidak terdokumentasi, dan tidak melalui kontrol kualitas (QA) yang formal.
+~Aplikasi EUC biasanya diblokir secara otomatis oleh sistem operasi perusahaan.
+#Salah. Microsoft Excel atau Access seringkali tersedia secara sah di desktop pengguna.
+}
+
+::Domain 2 - 69::
+Organisasi menggunakan penyedia layanan cloud (SaaS) untuk aplikasi akuntansi. Dalam model tata kelola ini, siapa yang bertanggung jawab untuk memastikan integritas dan kontrol akses berbasis peran (Role-Based Access Control) terhadap data yang dimasukkan ke dalam aplikasi akuntansi tersebut?
+{
+~Penyedia Layanan Cloud (Cloud Vendor) sepenuhnya.
+#Salah. Vendor SaaS bertanggung jawab atas keamanan infrastruktur dan aplikasi secara umum, bukan mengatur siapa staf internal yang boleh mengakses data.
+~Administrator Jaringan Organisasi.
+#Salah. Network administrator mengelola jalur komunikasi, bukan hak akses fungsional aplikasi bisnis.
+=Pemilik Proses Bisnis Akuntansi (Business Process Owner) dari organisasi klien.
+#Benar! Dalam model layanan SaaS, klien (terutama pemilik proses bisnis) tetap mempertahankan tanggung jawab dan akuntabilitas penuh atas manajemen data mereka sendiri, termasuk mendefinisikan dan mengelola siapa saja (user access) yang berhak melihat data tersebut.
+~Badan regulator keuangan eksternal.
+#Salah. Regulator menetapkan undang-undang, bukan mengatur izin akses aplikasi spesifik.
+}
+
+::Domain 2 - 70::
+Dalam konteks pengembangan aplikasi, praktik "Timeboxing" sering digunakan pada metodologi yang mana, dan apa tujuan utamanya?
+{
+~Metodologi Waterfall; untuk memastikan tidak ada fase yang dikerjakan bersamaan.
+#Salah. Timeboxing bukan karakteristik dominan dari Waterfall.
+~Metodologi Prototyping; untuk memperpanjang waktu pengembangan hingga klien puas.
+#Salah. Timeboxing justru membatasi waktu, bukan memperpanjangnya tanpa batas.
+=Metodologi Agile/RAD; untuk memastikan pengembangan diselesaikan dalam iterasi waktu yang ketat (misal: sprint 2 minggu) sehingga mencegah perluasan fitur (scope creep).
+#Benar! Timeboxing adalah teknik membatasi durasi maksimum suatu tugas atau fase pengembangan (seperti Sprint dalam Scrum). Ini memaksa tim untuk fokus merilis fitur prioritas tertinggi dan mencegah penambahan fitur yang tidak terkendali (scope creep).
+~Metodologi Critical Path; untuk mengurangi gaji kontraktor harian.
+#Salah. Critical path fokus pada urutan waktu optimal proyek, bukan sekadar teknik timebox.
+}
+
+::Domain 2 - 71::
+Seorang administrator jaringan senior yang tidak puas tiba-tiba diberhentikan (terminated) dengan tidak hormat. Langkah mitigasi risiko PERTAMA dan PALING KRITIS yang harus dipastikan oleh auditor telah dilakukan oleh organisasi adalah:
+{
+~Mengambil kembali laptop perusahaan, kunci fisik, dan kartu identitas pegawai dari administrator tersebut.
+#Salah. Pengembalian aset fisik penting, tetapi mencabut akses jarak jauh/logis harus dilakukan lebih dahulu karena bahaya bisa langsung dieksekusi dari mana saja.
+=Segera mencabut (revoking) semua hak akses logis (logical access), akun, dan hak istimewa (privileges) administrator tersebut di semua sistem dan jaringan.
+#Benar! Dalam terminasi yang tidak bersahabat (hostile termination), ancaman terbesar adalah sabotase. Mencabut seluruh hak akses logis secara seketika adalah prioritas absolut pertama.
+~Melakukan wawancara keluar (exit interview) untuk memahami keluhannya.
+#Salah. Pada terminasi mendadak/tidak hormat, exit interview bukan prioritas mitigasi keamanan langsung.
+~Mengubah nama administrator tersebut di struktur organisasi intranet perusahaan.
+#Salah. Ini adalah tugas administratif SDM tingkat rendah yang tidak mendesak untuk keamanan jaringan.
+}
+
+::Domain 2 - 72::
+Manakah dari kerangka kerja (frameworks) berikut yang SECARA KHUSUS diakui dan digunakan untuk mengelola tata kelola layanan TI (IT Service Management), termasuk meja bantuan (helpdesk) dan proses manajemen insiden?
+{
+~TOGAF (The Open Group Architecture Framework)
+#Salah. TOGAF adalah framework untuk Enterprise Architecture, bukan spesifik untuk manajemen layanan (ITSM).
+~PMBOK (Project Management Body of Knowledge)
+#Salah. PMBOK digunakan untuk mengelola proyek berbatas waktu, bukan layanan TI operasional sehari-hari.
+=ITIL (Information Technology Infrastructure Library)
+#Benar! ITIL adalah kerangka kerja praktik terbaik de facto yang paling luas digunakan di dunia untuk IT Service Management (ITSM), mencakup manajemen insiden, manajemen masalah, dan pemenuhan permintaan layanan TI.
+~SABSA (Sherwood Applied Business Security Architecture)
+#Salah. SABSA adalah kerangka kerja arsitektur keamanan perusahaan.
+}
+
+::Domain 2 - 73::
+Proses mengidentifikasi seluruh perangkat keras, perangkat lunak, dan infrastruktur komunikasi yang ada dalam sebuah organisasi TI disebut sebagai:
+{
+~Patch Management
+#Salah. Patch management adalah pengelolaan pembaruan sistem.
+~Change Management
+#Salah. Change management memastikan perubahan pada sistem disetujui dan aman.
+=IT Asset Management / Inventory Management
+#Benar! Manajemen Aset TI adalah proses identifikasi, pencatatan, dan pelacakan seluruh aset fisik dan logikal (hardware, software licenses) di organisasi. Ini merupakan dasar kritikal bagi tata kelola dan keamanan.
+~Release Management
+#Salah. Release management terkait penggelaran (deployment) paket perangkat lunak ke produksi.
+}
+
+::Domain 2 - 74::
+Sebuah unit bisnis dalam perusahaan mengeluh bahwa proyek TI yang diserahkan tidak sesuai dengan spesifikasi awal dan pengguna kesulitan menggunakannya. Dokumen atau proses proyek mana yang kemungkinan besar diabaikan atau dilakukan secara buruk?
+{
+~Quality Assurance (QA) terhadap perangkat keras server.
+#Salah. Spesifikasi dan antarmuka adalah isu perangkat lunak/fungsional, bukan hardware.
+~Penyusunan diagram PERT.
+#Salah. PERT mengatur jadwal, bukan akurasi persyaratan fungsional.
+=Pengumpulan Persyaratan (Requirements Gathering) dan User Acceptance Testing (UAT).
+#Benar! Jika produk akhir tidak memenuhi ekspektasi pengguna dan sulit digunakan, kegagalan biasanya terletak pada awal proyek (fase definisi persyaratan kebutuhan pengguna) dan di akhir (tidak melibatkan pengguna secara memadai dalam pengujian penerimaan/UAT).
+~Sistem Pemulihan Bencana (Disaster Recovery).
+#Salah. Tidak ada hubungannya dengan fungsionalitas dan kemudahan penggunaan aplikasi.
+}
+
+::Domain 2 - 75::
+"Escalation Procedures" (Prosedur Eskalasi) yang didefinisikan dalam meja bantuan TI (helpdesk) sangat penting karena memastikan bahwa:
+{
+=Insiden keamanan atau teknis yang kompleks diteruskan ke tingkat keahlian atau manajemen yang lebih tinggi secara tepat waktu agar batas waktu SLA (Service Level Agreement) tidak dilanggar.
+#Benar! Prosedur eskalasi menjamin bahwa jika staf garis depan (Tier 1) tidak dapat memecahkan masalah dalam batas waktu tertentu, masalah tersebut otomatis dinaikkan ke ahli senior atau manajemen (Tier 2/3) untuk menghindari pemadaman berkepanjangan dan pelanggaran SLA.
+~Karyawan yang melanggar aturan keamanan langsung dipecat.
+#Salah. Itu adalah fungsi kebijakan HR disipliner, bukan prosedur eskalasi helpdesk teknis.
+~Prioritas tiket insiden diturunkan jika sudah mendekati jam pulang kantor.
+#Salah. Prioritas tiket tidak boleh diubah hanya karena alasan waktu jam kerja staf.
+~Semua panggilan pengguna harus selalu ditangani langsung oleh Chief Information Officer (CIO).
+#Salah. CIO tidak melayani panggilan operasional helpdesk; eskalasi dilakukan secara bertingkat.
+}
+
+::Domain 2 - 76::
+Dalam proses Manajemen Kelangsungan Bisnis (Business Continuity Management), perbedaan utama antara Rencana Kelangsungan Bisnis (BCP) dan Rencana Pemulihan Bencana (DRP) adalah:
+{
+~BCP berfokus pada mitigasi risiko teknis, sedangkan DRP berfokus pada mitigasi risiko finansial.
+#Salah. Keduanya mencakup aspek teknis dan finansial, tetapi fokus utamanya berbeda.
+=BCP berfokus pada kelangsungan proses bisnis secara keseluruhan, sedangkan DRP secara spesifik berfokus pada pemulihan infrastruktur dan sistem TI setelah terjadinya gangguan.
+#Benar! BCP mencakup proses bisnis, personel, dan operasional (business-centric), sementara DRP adalah sub-komponen dari BCP yang sangat berfokus pada pemulihan teknologi informasi dan infrastruktur sistem (IT-centric).
+~BCP dirancang oleh vendor eksternal, sedangkan DRP dirancang oleh staf TI internal.
+#Salah. Keduanya harus dirancang dan disetujui oleh manajemen internal organisasi.
+~BCP hanya diaktifkan jika terjadi bencana alam, sedangkan DRP diaktifkan untuk serangan siber.
+#Salah. Keduanya dapat diaktifkan untuk berbagai jenis ancaman atau gangguan, tergantung pada eskalasinya.
+}
+
+::Domain 2 - 77::
+Organisasi Anda memiliki aplikasi kritis dengan Recovery Time Objective (RTO) selama 4 jam dan Recovery Point Objective (RPO) selama 1 jam. Apa arti dari parameter ini bagi tim operasional TI?
+{
+~Sistem harus online kembali dalam 1 jam, dan data hanya boleh hilang maksimal data 4 jam terakhir.
+#Salah. Terbalik. RTO berkaitan dengan waktu pemulihan, RPO berkaitan dengan kehilangan data.
+=Sistem harus dapat beroperasi kembali dalam waktu maksimal 4 jam setelah gangguan, dan cadangan data harus dibuat setidaknya setiap 1 jam untuk meminimalkan kehilangan data.
+#Benar! RTO 4 jam berarti waktu maksimal yang diizinkan sistem mati adalah 4 jam. RPO 1 jam berarti data historis yang boleh hilang maksimal adalah data 1 jam terakhir, sehingga proses pencadangan (backup) harus dilakukan minimal setiap jam.
+~Waktu maksimum untuk memulihkan satu server adalah 4 jam, namun seluruh jaringan membutuhkan waktu 1 jam.
+#Salah. Ini bukan interpretasi yang tepat untuk RTO dan RPO.
+~Tim pemulihan bencana memiliki waktu 1 jam untuk tiba di lokasi, dan 4 jam untuk menguji sistem.
+#Salah. RTO dan RPO adalah metrik target untuk ketersediaan bisnis dan data, bukan metrik respons staf.
+}
+
+::Domain 2 - 78::
+Saat mengevaluasi strategi situs pemulihan alternatif (alternate processing sites), manajemen memilih "Warm Site" dibandingkan "Hot Site". Alasan bisnis yang PALING logis untuk keputusan ini adalah:
+{
+~Warm site memberikan pemulihan seketika (instant recovery) tanpa jeda waktu.
+#Salah. Hot site yang memberikan pemulihan tercepat (hampir seketika), bukan warm site.
+=RTO (Recovery Time Objective) dari sistem organisasi tidak mengharuskan pemulihan seketika, sehingga organisasi memilih Warm Site untuk menghemat biaya pemeliharaan infrastruktur berkelanjutan.
+#Benar! Hot site sangat mahal karena perangkat keras dan data disinkronkan secara real-time. Jika bisnis dapat menoleransi RTO selama beberapa hari, Warm Site (menyediakan fasilitas dasar dan koneksi, tetapi perangkat keras atau data mungkin harus disiapkan dulu) adalah pilihan yang jauh lebih hemat biaya (cost-effective).
+~Warm site tidak memerlukan pengujian DRP sama sekali.
+#Salah. Semua jenis situs alternatif memerlukan pengujian berkala.
+~Data di Warm site selalu disinkronkan secara sinkron (synchronous replication) dengan situs utama.
+#Salah. Replikasi sinkron secara real-time adalah karakteristik dari Hot Site atau Mirrored Site.
+}
+
+::Domain 2 - 79::
+Perbedaan mendasar antara proses "Incident Management" (Manajemen Insiden) dan "Problem Management" (Manajemen Masalah) dalam kerangka kerja layanan TI adalah:
+{
+~Manajemen insiden menangani masalah perangkat keras, sedangkan manajemen masalah menangani masalah perangkat lunak.
+#Salah. Keduanya dapat menangani isu perangkat keras maupun perangkat lunak.
+=Manajemen insiden bertujuan memulihkan layanan secepat mungkin, sedangkan manajemen masalah bertujuan mengidentifikasi akar penyebab (root cause) untuk mencegah insiden tersebut terulang kembali.
+#Benar! Insiden adalah tentang memulihkan operasional secara cepat (workaround), sementara Masalah (Problem) berfokus pada investigasi analisis akar masalah (Root Cause Analysis/RCA) agar insiden yang sama tidak terjadi lagi di masa depan.
+~Manajemen insiden dilakukan oleh manajemen senior, sedangkan manajemen masalah dilakukan oleh teknisi helpdesk.
+#Salah. Helpdesk (Tier 1) umumnya menangani manajemen insiden, sementara analis senior/spesialis menangani manajemen masalah.
+~Manajemen masalah hanya dilakukan jika terjadi bencana besar (disaster).
+#Salah. Manajemen masalah dilakukan secara berkelanjutan untuk isu-isu harian yang berulang, bukan hanya saat bencana.
+}
+
+::Domain 2 - 80::
+Tim operasi TI melakukan Full Backup setiap hari Minggu malam, dan Incremental Backup setiap malam dari hari Senin hingga Sabtu. Jika server mengalami kerusakan fatal pada hari Kamis siang, pita (tape) atau media cadangan mana saja yang harus direstorasi?
+{
+~Hanya Full Backup hari Minggu dan Incremental Backup hari Rabu malam.
+#Salah. Dalam skema incremental, semua cadangan harian berurutan dibutuhkan.
+~Hanya Full Backup hari Minggu malam.
+#Salah. Ini akan menyebabkan kehilangan data (RPO) dari hari Senin hingga Rabu.
+=Full Backup hari Minggu, ditambah semua Incremental Backup dari hari Senin, Selasa, dan Rabu secara berurutan.
+#Benar! Incremental backup hanya mencadangkan data yang berubah sejak proses pencadangan terakhir (apapun jenisnya). Oleh karena itu, untuk memulihkan data sepenuhnya, tim harus mengembalikan Full Backup terakhir, lalu mengaplikasikan setiap Incremental Backup satu per satu hingga hari kejadian.
+~Full Backup hari Minggu dan Differential Backup hari Rabu malam.
+#Salah. Skenario menyebutkan penggunaan Incremental backup, bukan Differential.
+}
+
+::Domain 2 - 81::
+Sebuah perusahaan menggunakan strategi "Differential Backup" harian setelah Full Backup mingguan. Keuntungan UTAMA dari Differential Backup dibandingkan Incremental Backup adalah:
+{
+~Waktu untuk melakukan proses pencadangan (backup time) lebih cepat.
+#Salah. Incremental biasanya memakan waktu pencadangan lebih cepat karena datanya lebih kecil.
+~Ruang penyimpanan (storage) yang dibutuhkan lebih sedikit.
+#Salah. Incremental mengonsumsi ruang paling sedikit; Differential ukurannya terus membesar setiap hari sejak Full Backup terakhir.
+=Waktu yang dibutuhkan untuk proses pemulihan data (recovery time / RTO) lebih cepat.
+#Benar! Saat restorasi menggunakan Differential, administrator hanya perlu memulihkan 2 media: Full Backup terakhir dan Differential Backup terakhir (karena Differential menyimpan semua perubahan *sejak* Full Backup terakhir). Ini jauh lebih cepat dibanding Incremental yang mengharuskan restorasi berantai berurutan.
+~Tidak memerlukan Full Backup sama sekali.
+#Salah. Semua skema cadangan modern selalu membutuhkan Full Backup sebagai garis dasar (baseline).
+}
+
+::Domain 2 - 82::
+Dalam proses manajemen perubahan darurat (Emergency Change Management), sebuah tambalan keamanan (security patch) kritis harus diterapkan untuk mencegah eksploitasi yang sedang berlangsung. Manakah dari langkah berikut yang TIDAK BOLEH dilewati meskipun dalam kondisi darurat?
+{
+~Penjadwalan penerapan patch hanya pada akhir pekan depan.
+#Salah. Dalam kondisi darurat, patch harus diterapkan segera, tidak boleh menunggu akhir pekan.
+~Pengumpulan persetujuan tanda tangan dari seluruh pengguna bisnis (end-users).
+#Salah. Proses persetujuan disederhanakan melalui Emergency Change Advisory Board (ECAB); pengguna akhir tidak perlu ditanya satu per satu.
+=Mendokumentasikan perubahan, mencatat alasan keadaan darurat, serta memastikan adanya persetujuan dari otoritas ECAB (Emergency CAB) sebelum atau sesaat setelah eksekusi.
+#Benar! Meskipun proses pengujian normal (UAT) bisa dipersingkat atau dilewati, dokumentasi dan otorisasi (melalui jalur ECAB) adalah kontrol tata kelola yang tidak boleh dihilangkan untuk menjaga audit trail dan akuntabilitas sistem.
+~Melakukan pengujian regresi penuh (full regression testing) yang memakan waktu dua minggu.
+#Salah. Pengujian berlarut-larut akan menggagalkan tujuan "darurat" untuk menghentikan serangan.
+}
+
+::Domain 2 - 83::
+Kapan otorisasi secara resmi untuk mendeklarasikan sebuah "Bencana" (Disaster Declaration) dan mengaktifkan DRP seharusnya dilakukan?
+{
+~Secara otomatis oleh sistem pemantauan ketika server utama mati selama 10 menit.
+#Salah. Pengaktifan DRP melibatkan biaya logistik dan operasional besar, tidak boleh dilakukan sepenuhnya otomatis tanpa pertimbangan bisnis.
+~Oleh teknisi Helpdesk pertama yang menerima telepon mengenai sistem yang down.
+#Salah. Staf helpdesk tidak memiliki visibilitas atas dampak finansial atau kewenangan eksekutif.
+=Hanya oleh personel tingkat manajemen senior atau komite yang secara eksplisit telah ditunjuk dan diberi wewenang dalam dokumen BCP/DRP.
+#Benar! Mendeklarasikan bencana memiliki konsekuensi biaya dan operasional yang sangat besar (misal memindahkan operasi ke situs cadangan). Otoritas ini harus berada di tangan eksekutif spesifik (seperti Crisis Management Team Leader) yang berwenang mengevaluasi MTD (Maximum Tolerable Downtime) sebelum membuat keputusan strategis tersebut.
+~Oleh auditor TI ketika menemukan kegagalan sistem saat proses audit.
+#Salah. Auditor memantau tata kelola, bukan mengeksekusi operasional BCP.
+}
+
+::Domain 2 - 84::
+Kontrak "Reciprocal Agreement" (Perjanjian Timbal Balik) antara dua organisasi yang setuju untuk saling berbagi fasilitas pemrosesan data apabila salah satu mengalami bencana memiliki risiko bawaan (inherent risk) TERBESAR berupa:
+{
+~Biaya operasional harian yang sangat tinggi.
+#Salah. Justru reciprocal agreement sangat murah karena tidak menyewa vendor pihak ketiga.
+~Ketidakcocokan perangkat lunak antivirus.
+#Salah. Masalah perangkat lunak adalah hal teknis yang bisa diselesaikan, bukan risiko terbesar.
+=Kapasitas fasilitas mungkin tidak mencukupi jika kedua organisasi terdampak oleh bencana wilayah (regional disaster) yang sama secara bersamaan, atau jika kapasitas sisa tidak mampu menampung beban dua perusahaan.
+#Benar! Risiko utama dari reciprocal agreement adalah masalah kapasitas dan skalabilitas (apakah ada cukup ruang/daya saat darurat) serta risiko lokasi (jika letaknya berdekatan, bencana seperti gempa bumi dapat melumpuhkan kedua fasilitas secara bersamaan).
+~Tidak adanya dokumen kontrak tertulis.
+#Salah. Perjanjian biasanya didokumentasikan dengan baik, namun implementasi praktisnya yang berisiko.
+}
+
+::Domain 2 - 85::
+IS Auditor menemukan bahwa banyak aplikasi "warisan" (legacy applications) berjalan pada sistem operasi yang sudah tidak didukung oleh vendor (end-of-support). Apa rekomendasi Jangka Pendek (short-term) TERBAIK yang harus diajukan auditor jika migrasi tidak dapat dilakukan tahun ini?
+{
+~Menghapus aplikasi tersebut dari jaringan seketika meskipun mengganggu operasional bisnis.
+#Salah. Menghentikan operasional bisnis tanpa sistem pengganti bertentangan dengan tujuan dukungan TI terhadap kelangsungan bisnis.
+~Membeli kode sumber (source code) sistem operasi dari vendor aslinya.
+#Salah. Membeli kode sumber OS komersial biasanya mustahil dan tidak praktis secara finansial.
+=Menerapkan kontrol keamanan tambahan di sekitar aplikasi tersebut, seperti segmentasi jaringan yang ketat (network isolation) dan pemantauan sistem deteksi intrusi (IDS) yang lebih agresif.
+#Benar! Jika sistem tidak dapat ditambal (unpatchable) karena sudah end-of-support, organisasi harus menerapkan mekanisme "Defense in Depth" secara teknis dengan mengisolasi sistem tersebut di segmen jaringan khusus (sandboxing) dan memonitor lalu lintasnya secara ketat hingga migrasi terlaksana.
+~Menyimpan data aplikasi dalam bentuk kertas (hardcopy) saja.
+#Salah. Menghilangkan digitalisasi sistem adalah langkah mundur yang merugikan produktivitas dan tidak realistis.
+}
+
+::Domain 2 - 86::
+Seorang auditor TI menilai tata kelola Helpdesk dan menemukan tingkat "First Call Resolution" (FCR) - yaitu penyelesaian masalah pada kontak pertama pengguna - sangat rendah. Hal ini sangat mungkin mengindikasikan bahwa:
+{
+~Sistem terlalu aman sehingga staf helpdesk tidak bisa mengakses apapun.
+#Salah. Keamanan yang kuat tidak selalu menjadi alasan utama rendahnya penyelesaian masalah operasional dasar.
+~Karyawan bisnis memiliki keterampilan teknologi yang sangat tinggi.
+#Salah. Jika pengguna ahli, FCR harusnya tinggi karena masalah yang dilaporkan sangat spesifik, atau pengguna tidak menelepon sama sekali.
+=Staf Helpdesk garis depan (Tier 1) kurang mendapatkan pelatihan teknis yang memadai, atau dokumentasi basis pengetahuan (Knowledge Base) tidak diperbarui.
+#Benar! Tingkat FCR (First Call Resolution) yang rendah biasanya berarti staf tidak memiliki pengetahuan, wewenang, atau dokumentasi (script/knowledge base) yang cukup untuk menyelesaikan masalah rutin, sehingga mereka harus terus-menerus mengeskalasi tiket ke Tier 2.
+~Vendor penyedia layanan internet sering mengalami gangguan koneksi.
+#Salah. Jika internet mati, helpdesk mungkin tidak bisa dihubungi, namun ini tidak memengaruhi metrik penyelesaian teknis tiket yang sudah masuk.
+}
+
+::Domain 2 - 87::
+Dalam manajemen pusat data, sistem Uninterruptible Power Supply (UPS) dirancang utamanya untuk:
+{
+~Memberikan daya listrik cadangan tanpa batas selama bencana besar terjadi berhari-hari.
+#Salah. Daya cadangan jangka panjang disediakan oleh Generator listrik berbahan bakar (Genset), bukan UPS.
+~Mengurangi tagihan listrik perusahaan dengan menurunkan voltase.
+#Salah. UPS tidak digunakan untuk efisiensi tagihan listrik.
+=Memberikan pasokan daya listrik sementara (jangka pendek) yang bersih untuk mencegah sistem mati mendadak dan memberikan waktu agar generator cadangan (Genset) menyala.
+#Benar! UPS berfungsi memberikan transisi daya yang mulus dan bersih selama beberapa menit, mencegah kerusakan perangkat keras akibat lonjakan daya, serta memberikan cukup waktu untuk mematikan sistem secara normal (graceful shutdown) atau menunggu generator dihidupkan.
+~Mendinginkan server (cooling system) apabila AC utama rusak.
+#Salah. Sistem pendingin dan catu daya adalah fasilitas lingkungan data center yang berbeda.
+}
+
+::Domain 2 - 88::
+Pada tahap audit manajemen layanan TI, konsep "SLA Monitoring" mengharuskan vendor untuk menyerahkan laporan pencapaian layanan. Tindakan verifikasi TERBAIK bagi IS Auditor terkait laporan SLA vendor ini adalah:
+{
+~Memeriksa apakah laporan tersebut dicetak pada kop surat resmi vendor.
+#Salah. Kop surat tidak menjamin keakuratan data performa.
+~Menerima laporan tersebut dan langsung menyetujui pembayaran faktur vendor bulanan.
+#Salah. Ini menunjukkan kepercayaan penuh tanpa verifikasi yang independen.
+=Menganalisis metodologi vendor dalam mengumpulkan metrik, dan jika memungkinkan, membandingkannya dengan data pemantauan operasional internal milik organisasi (independent log review).
+#Benar! Auditor tidak boleh sekadar percaya pada data "Uptime 99.9%" yang dilaporkan vendor. Auditor harus memvalidasi dari mana data itu ditarik, apakah alat pemantauan independen organisasi mengonfirmasi angka tersebut, dan apakah ada insiden downtime (log) yang tidak dilaporkan.
+~Menyebarkan kuesioner ke seluruh staf untuk menanyakan kepuasan mereka terhadap vendor.
+#Salah. Kuesioner mengukur kepuasan kualitatif, bukan akurasi metrik teknis SLA.
+}
+
+::Domain 2 - 89::
+Organisasi berencana membuang lusinan hard disk server lama yang sebelumnya menyimpan data kartu kredit pelanggan. Praktik "Media Sanitization" TERBAIK yang sesuai dengan tata kelola keamanan sebelum hard disk tersebut diserahkan ke pihak ketiga untuk didaur ulang adalah:
+{
+~Melakukan pemformatan cepat (quick format) menggunakan sistem operasi bawaan.
+#Salah. Format cepat hanya menghapus tabel indeks; data aslinya masih bisa dipulihkan dengan mudah menggunakan alat forensik.
+~Menghapus file secara manual dan mengosongkan folder "Recycle Bin".
+#Salah. Sama seperti format cepat, data fisik masih ada di sektor disk.
+=Melakukan penghancuran fisik disk (physical destruction) atau penghapusan kriptografis yang aman (cryptographic erase) jika disk dienkripsi secara penuh.
+#Benar! Untuk data yang sangat sensitif (seperti kartu kredit/PCI DSS), praktik terbaik adalah penghancuran fisik secara nyata (shredding/degaussing) atau menggunakan metode pembersihan tingkat pertahanan militer (secure wipe/cryptographic erase) agar data benar-benar tidak dapat direkonstruksi oleh pihak manapun.
+~Mengganti label peringatan pada hard disk menjadi "Rahasia" agar vendor berhati-hati.
+#Salah. Label peringatan tidak akan melindungi data dari ekstraksi berbahaya; malah bisa mengundang pencurian.
+}
+
+::Domain 2 - 90::
+Tujuan utama dari pembuatan "Call Tree" (Pohon Panggilan) yang sering ditemukan dalam lampiran dokumen Business Continuity Plan (BCP) adalah:
+{
+~Menjelaskan struktur direktori logis (folder) tempat file cadangan disimpan.
+#Salah. Ini tidak ada hubungannya dengan direktori file sistem TI.
+=Mendefinisikan hierarki komunikasi dan daftar kontak darurat untuk memastikan bahwa staf kunci dapat dihubungi dan dimobilisasi secara terorganisir pada saat bencana terjadi.
+#Benar! Call Tree adalah alat komunikasi darurat berjenjang (misal: manajer menelepon 3 supervisor, tiap supervisor menelepon 5 staf) untuk memastikan diseminasi informasi dan mobilisasi tim tanggap darurat dapat dilakukan dengan cepat jika sistem komunikasi normal lumpuh.
+~Melacak log panggilan masuk ke sistem PBX (telepon kantor) untuk mendeteksi peretas.
+#Salah. Ini adalah audit trail komunikasi, bukan fungsi BCP Call tree.
+~Merencanakan pengeluaran anggaran biaya komunikasi satelit selama bencana.
+#Salah. Anggaran dibahas di tahap perencanaan manajemen kelangsungan, bukan melalui dokumen call tree.
+}
+
+::Domain 2 - 91::
+Metode mana yang paling memadai bagi auditor untuk memastikan kelengkapan dan keakuratan (completeness and accuracy) rencana kelangsungan bisnis (BCP)?
+{
+~Membaca seluruh dokumen dan memeriksa tata bahasanya.
+#Salah. Tata bahasa tidak membuktikan bahwa prosedur BCP akan berhasil di dunia nyata.
+~Menanyakan kepada penulis dokumen apakah BCP sudah lengkap.
+#Salah. Metode wawancara (Inquiry) terlalu subjektif dan tidak memberikan bukti kuat kelengkapan dokumen.
+=Meninjau hasil dan metrik dari pengujian (BCP testing) yang baru-baru ini dilakukan oleh organisasi, serta daftar pelajaran yang dipetik (lessons learned).
+#Benar! BCP hanyalah sebuah teori sampai ia diuji. Cara paling andal untuk memvalidasi efektivitas, keakuratan, dan kelengkapannya adalah dengan menganalisis dokumentasi dari latihan uji coba terakhir (test results), termasuk apakah kelemahan operasional selama tes (lessons learned) telah diperbaiki dalam dokumen.
+~Memastikan dokumen BCP disimpan di lemari terkunci.
+#Salah. Penyimpanan fisik memastikan keamanan dokumen, bukan keakuratan isi rencana tersebut.
+}
+
+::Domain 2 - 92::
+Peralatan penyimpanan berteknologi RAID (Redundant Array of Independent Disks) level 1 dan RAID 5 terutama digunakan di dalam server lokal untuk memitigasi risiko:
+{
+~Penghapusan data secara tidak sengaja oleh pengguna.
+#Salah. Jika pengguna menghapus file, RAID akan mereplikasi penghapusan tersebut secara instan. Ini bukan pengganti fungsi Backup.
+=Kegagalan perangkat keras (hardware failure) tunggal pada disk fisik penggerak data.
+#Benar! RAID diimplementasikan untuk memberikan toleransi kesalahan teknis (fault tolerance/high availability). Jika satu disk fisik mati secara mendadak, data masih dapat diakses dan sistem terus berjalan menggunakan disk atau perhitungan paritas yang tersisa.
+~Serangan Ransomware yang mengenkripsi file jaringan.
+#Salah. RAID tidak melindungi sistem dari eksekusi perangkat lunak berbahaya, hanya keandalan mekanis komponen keras.
+~Bencana alam yang menghancurkan seluruh fasilitas pusat data.
+#Salah. Jika fasilitas hancur, seluruh rangkaian RAID lokal juga hancur. DRP (situs offsite) digunakan untuk risiko ini.
+}
+
+::Domain 2 - 93::
+Manakah dari skenario manajemen operasi TI berikut ini yang menunjukkan kelemahan dalam prosedur "Patch Management" (Manajemen Pembaruan)?
+{
+~Server basis data tidak menerima patch yang dirilis khusus untuk aplikasi desain grafis klien.
+#Salah. Server tidak perlu diinstal aplikasi/patch yang tidak relevan dengan fungsinya.
+~Tim TI menggunakan server tiruan (staging server) untuk menguji patch keamanan sebelum diterapkan pada server operasi bisnis.
+#Salah. Menguji patch di lingkungan staging sebelum di produksi adalah praktik terbaik (best practice).
+=Patch keamanan kritis diterapkan ke seluruh armada server produksi segera setelah dirilis oleh vendor, tanpa dilakukan pengujian internal.
+#Benar! Meskipun kecepatan penerapan (deployment) itu penting, memasang patch langsung ke lingkungan produksi (production environment) tanpa pengujian internal membawa risiko tinggi; patch tersebut bisa bentrok dengan aplikasi warisan atau sistem kustom dan menyebabkan gangguan operasional/downtime yang masif.
+~Patch diterapkan menggunakan alat manajemen terpusat otomatis.
+#Salah. Otomatisasi deployment adalah hal yang baik selama sudah melalui persetujuan pengujian.
+}
+
+::Domain 2 - 94::
+Sistem manajemen kapasitas dan kinerja (Performance Management) mendeteksi bahwa CPU server utama selalu mencapai utilisasi 100% pada jam sibuk, tetapi kapasitas memori (RAM) hanya terpakai 20%. Solusi optimal dan paling hemat biaya untuk tata kelola infrastruktur adalah:
+{
+~Membeli server baru dengan kapasitas hard disk tiga kali lipat.
+#Salah. Bottleneck terjadi di pemrosesan komputasi (CPU), bukan pada penyimpanan (storage).
+~Mengganti memori RAM dengan merek yang memiliki frekuensi lebih tinggi.
+#Salah. Masalahnya bukan pada kapasitas memori, RAM saat ini bahkan tidak terpakai habis.
+=Menyelidiki dan mengoptimalkan kode aplikasi perangkat lunak (software optimization), atau menambah jumlah inti/kapasitas prosesor CPU server.
+#Benar! Karena leher botol (bottleneck) terjadi di level utilisasi CPU, solusinya harus berfokus pada efisiensi pemrosesan komputasi; bisa melalui perbaikan proses (optimisasi query/kode yang menyebabkan prosesor lambat) atau meningkatkan kapasitas perangkat keras komputasi (CPU/vCPU) itu sendiri.
+~Menerapkan kebijakan firewall yang lebih ketat.
+#Salah. Firewall bukan solusi untuk utilisasi prosesor aplikasi (kecuali 100% CPU diakibatkan serangan DDoS).
+}
+
+::Domain 2 - 95::
+Dalam tata kelola Cloud Computing, tipe layanan apa yang mengharuskan organisasi klien mengelola dan mengamankan tingkat Sistem Operasi (OS) hingga ke tingkat data aplikasi secara mandiri?
+{
+~Software as a Service (SaaS)
+#Salah. Dalam SaaS, klien hanya menggunakan aplikasi; infrastruktur, OS, dan aplikasi dikelola penuh oleh penyedia (misal: Google Workspace).
+~Platform as a Service (PaaS)
+#Salah. Dalam PaaS, penyedia mengelola OS dan lingkungan runtime, sedangkan klien hanya mengelola aplikasi dan datanya.
+=Infrastructure as a Service (IaaS)
+#Benar! Pada IaaS, penyedia awan (misal AWS EC2, Google Compute Engine) hanya menyediakan dasar komputasi fisik dan virtualisasi. Klien bertanggung jawab penuh untuk menginstal, memperbarui, dan mengamankan sistem operasi (OS) serta semua aplikasi di atasnya.
+~Database as a Service (DBaaS)
+#Salah. Model managed database (PaaS/DBaaS) OS-nya ditangani oleh vendor cloud.
+}
+
+::Domain 2 - 96::
+Seorang auditor sedang mengevaluasi kepatuhan tata kelola TI terhadap undang-undang penyimpanan arsip data (Data Retention Policy). Risiko terbesar jika kebijakan ini TIDAK diimplementasikan dengan benar adalah:
+{
+~Pekerjaan pengembang aplikasi perangkat lunak tertunda.
+#Salah. Retensi data memengaruhi penyimpanan operasional, bukan kecepatan pengembangan perangkat lunak secara langsung.
+~Daya komputasi server selalu berjalan pada batas minimum.
+#Salah. Kebijakan retensi berkaitan dengan kapasitas disk, bukan pemrosesan CPU murni.
+=Organisasi mungkin gagal menunjukkan bukti dalam persidangan hukum (e-Discovery) atau melanggar sanksi denda privasi karena menyimpan data pribadi terlalu lama.
+#Benar! Kebijakan retensi data menetapkan berapa lama data harus disimpan (untuk audit/hukum) dan kapan harus dihancurkan. Gagal menyediakannya saat diminta aparat hukum bisa berujung pidana, sementara menyimpan data pelanggan lebih lama dari kebutuhan sah melanggar hukum privasi (seperti GDPR).
+~Ruang rapat IT (IT meeting rooms) tidak digunakan secara optimal.
+#Salah. Tidak ada relevansinya sama sekali.
+}
+
+::Domain 2 - 97::
+Mekanisme tata kelola terbaik untuk mengurangi risiko gangguan dari mantan pegawai terhadap sistem TI perusahaan (Post-Termination Risks) melibatkan kerja sama yang erat antara dua departemen yaitu:
+{
+~Audit Internal dan Keuangan (Finance)
+#Salah. Departemen keuangan menangani pesangon, bukan pencabutan akses teknis.
+~Penjualan (Sales) dan Pemasaran (Marketing)
+#Salah. Tidak ada hubungannya dengan kontrol keamanan internal pegawai.
+=Sumber Daya Manusia (HR) dan Teknologi Informasi (IT)
+#Benar! Proses pemutusan hubungan kerja (Terminations/Off-boarding) yang aman membutuhkan integrasi langsung antara HR (yang mengetahui status legal dan jadwal pemberhentian karyawan) dan IT/Keamanan (yang mengeksekusi penghapusan akses sistem, kartu ID fisik, dan akun tepat pada waktunya).
+~Hubungan Masyarakat (PR) dan Pengadaan Barang (Procurement)
+#Salah. Tidak relevan untuk pencabutan hak istimewa pengguna.
+}
+
+::Domain 2 - 98::
+Organisasi Anda sangat bergantung pada jaringan untuk penjualan e-commerce. Komponen jaringan yang dikonfigurasi secara redundan (High Availability) telah disiapkan agar jika satu komponen gagal, yang lain langsung mengambil alih operasional. Kemampuan infrastruktur TI ini dikenal dengan istilah:
+{
+~Data classification
+#Salah. Klasifikasi data adalah pelabelan tingkat sensitivitas data.
+~Capacity planning
+#Salah. Perencanaan kapasitas memperhitungkan pertumbuhan masa depan.
+=Fault tolerance
+#Benar! Toleransi kesalahan (Fault tolerance) adalah kemampuan infrastruktur TI untuk tetap melanjutkan operasi tanpa interupsi meskipun satu atau lebih perangkat keras/komponennya (seperti router, disk, power supply) mengalami kegagalan. Ini didapat dari desain redundansi (redundancy).
+~Incremental patching
+#Salah. Ini adalah model penerapan pembaruan perangkat lunak bertahap.
+}
+
+::Domain 2 - 99::
+Sebuah proses Manajemen Masalah (Problem Management) yang sukses akan ditandai dengan:
+{
+~Peningkatan drastis jumlah staf helpdesk harian di meja depan.
+#Salah. Justru, manajemen masalah yang baik mengurangi kebutuhan akan staf dukungan dasar karena masalah rutin telah dihilangkan.
+~Penurunan RPO menjadi mendekati nol.
+#Salah. RPO adalah parameter dari strategi kelangsungan dan pencadangan data, bukan hasil langsung dari root cause analysis insiden.
+=Berkurangnya volume tiket insiden berulang (recurring incidents) yang dilaporkan oleh pengguna akhir ke helpdesk.
+#Benar! Tujuan utama dari manajemen masalah adalah mengidentifikasi dan memusnahkan akar penyebab. Jika akar masalah sistem atau jaringan telah diselesaikan, keluhan insiden harian terkait masalah itu akan berhenti muncul.
+~Pengguna tidak lagi melaporkan masalah apapun secara permanen.
+#Salah. Meskipun insiden berulang berkurang, masalah teknologi baru akan selalu muncul; mustahil tidak ada laporan masuk sama sekali.
+}
+
+::Domain 2 - 100::
+"Post-Incident Review" (Peninjauan Pasca-Insiden) merupakan tahapan kritis di akhir siklus hidup penanganan insiden TI. Alasan utama auditor mengharuskan tahapan ini didokumentasikan adalah untuk:
+{
+~Mencari "kambing hitam" (scapegoating) untuk dijatuhi sanksi hukuman disipliner finansial.
+#Salah. Audit dan manajemen risiko modern menghindari budaya mencari kesalahan (blame culture), karena dapat membuat staf menutupi insiden berikutnya.
+~Menyediakan materi publikasi (press release) bagi media massa eksternal.
+#Salah. Peninjauan insiden biasanya bersifat rahasia dan internal untuk perbaikan berkelanjutan, bukan untuk konsumsi humas.
+=Mengidentifikasi kelemahan dalam prosedur respons insiden saat ini, mengevaluasi kecepatan pemulihan, dan merumuskan langkah-langkah peningkatan kualitas (lessons learned) di masa depan.
+#Benar! Fase Post-Incident Review mendokumentasikan "Lessons Learned" (pelajaran yang dipetik). Tujuannya secara objektif mengevaluasi apa yang berjalan baik, apa yang gagal, dan memberikan rekomendasi peningkatan pada kontrol atau prosedur respons agar tidak mengulangi kesalahan penanganan yang sama.
+~Menyimpan rincian logistik anggaran biaya perbaikan teknisi.
+#Salah. Biaya perbaikan dicatat, tetapi tujuan utama review adalah untuk tata kelola proses keamanan dan efisiensi, bukan sekadar pelacakan akuntansi.
+}

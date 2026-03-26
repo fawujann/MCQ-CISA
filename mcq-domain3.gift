@@ -1,0 +1,1303 @@
+// Domain 3: Information Systems Acquisition, Development, and Implementation
+// Tipe Soal: Pilihan Ganda (MCQ) dengan Taksonomi Bloom (Mengingat hingga Menganalisis)
+// Topik: Business Case, SDLC, Project Management, Testing, and Implementation
+
+::Domain 3 - 1::
+Dokumen manakah yang UTAMANYA digunakan oleh manajemen senior untuk mengevaluasi dan menyetujui pendanaan untuk proyek sistem informasi yang baru?
+{
+~System Requirements Specification (SRS)
+#Salah. SRS merinci kebutuhan teknis, bukan justifikasi finansial atau strategis.
+~Project Charter
+#Salah. Project charter meresmikan keberadaan proyek dan wewenang manajer proyek, namun biasanya dibuat setelah pendanaan disetujui.
+=Business Case
+#Benar! Business Case (Kasus Bisnis) memberikan justifikasi finansial (ROI, analisis biaya-manfaat) dan keselarasan strategis yang diperlukan oleh manajemen untuk menyetujui investasi.
+~Feasibility Study
+#Salah. Feasibility study adalah bagian dari analisis awal, yang hasilnya kemudian dimasukkan ke dalam Business Case untuk justifikasi akhir.
+}
+
+::Domain 3 - 2::
+Dalam tahap awal pengembangan sistem, sebuah studi dilakukan untuk menilai apakah teknologi yang dibutuhkan untuk mengimplementasikan sistem tersebut sudah tersedia dan dapat diintegrasikan dengan infrastruktur saat ini. Ini adalah contoh dari evaluasi:
+{
+~Economic feasibility
+#Salah. Ini mengevaluasi biaya vs manfaat.
+~Operational feasibility
+#Salah. Ini mengevaluasi apakah sistem akan benar-benar digunakan dan diterima oleh pengguna.
+=Technical feasibility
+#Benar! Technical feasibility (Kelayakan Teknis) secara spesifik menilai apakah teknologi untuk mendukung sistem yang diusulkan tersedia, matang, dan kompatibel dengan lingkungan TI organisasi.
+~Schedule feasibility
+#Salah. Ini mengevaluasi apakah proyek dapat diselesaikan dalam jangka waktu yang ditetapkan.
+}
+
+::Domain 3 - 3::
+Selama fase pengumpulan persyaratan (Requirements Gathering) dalam SDLC, siapakah yang harus mengambil peran paling aktif untuk memastikan bahwa sistem yang dibangun nantinya akan menyelesaikan masalah bisnis?
+{
+~Systems Analyst
+#Salah. Analis sistem bertugas memfasilitasi dan menerjemahkan, namun bukan pemilik masalah bisnis utama.
+~Project Manager
+#Salah. Manajer proyek mengatur jadwal dan sumber daya, bukan mendikte fungsi bisnis.
+=Business Process Owners (Pemilik Proses Bisnis)
+#Benar! Pemilik proses bisnis dan pengguna akhir adalah pihak yang paling memahami kebutuhan operasional. Keterlibatan aktif mereka sangat krusial agar sistem yang dirancang benar-benar relevan dan berguna.
+~Database Administrator
+#Salah. DBA berfokus pada desain dan performa basis data teknis di fase selanjutnya.
+}
+
+::Domain 3 - 4::
+Sebuah persyaratan sistem menyatakan: "Aplikasi harus mampu menangani 5.000 transaksi bersamaan dengan waktu respons kurang dari 2 detik." Persyaratan ini diklasifikasikan sebagai:
+{
+~Functional Requirement
+#Salah. Kebutuhan fungsional mendeskripsikan *apa* yang harus dilakukan sistem (misal: "Sistem harus bisa mencetak struk").
+=Non-Functional Requirement
+#Benar! Kebutuhan non-fungsional (Non-Functional Requirement) mendeskripsikan *bagaimana* sistem berperilaku, mencakup atribut kualitas seperti kinerja (performance), keamanan, keandalan, dan skalabilitas.
+~Business Requirement
+#Salah. Ini adalah kebutuhan tingkat tinggi dari perspektif bisnis keseluruhan.
+~User Interface Requirement
+#Salah. Ini berkaitan dengan desain layar dan pengalaman pengguna.
+}
+
+::Domain 3 - 5::
+Segitiga Manajemen Proyek (Project Management Triangle), atau yang sering disebut sebagai "Triple Constraint", menyatakan bahwa keberhasilan proyek dibatasi oleh tiga faktor utama yang saling tarik-menarik, yaitu:
+{
+~Kualitas, Waktu, dan Risiko
+#Salah. Risiko memengaruhi proyek, tetapi bukan bagian dari triple constraint klasik.
+~Biaya, Kualitas, dan Sumber Daya Manusia
+#Salah. SDM adalah bagian dari biaya/sumber daya, tetapi kehilangan elemen waktu dan ruang lingkup.
+=Waktu, Biaya, dan Ruang Lingkup (Scope)
+#Benar! Triple Constraint terdiri dari Waktu (Jadwal), Biaya (Anggaran), dan Ruang Lingkup (Scope). Perubahan pada salah satu faktor ini hampir selalu memengaruhi satu atau kedua faktor lainnya (yang pada akhirnya menentukan Kualitas).
+~Ruang Lingkup, Risiko, dan Kepatuhan
+#Salah. Risiko dan kepatuhan adalah elemen tata kelola, bukan kendala segitiga manajemen proyek.
+}
+
+::Domain 3 - 6::
+Manakah dari karakteristik berikut yang PALING membedakan metodologi Agile dari metodologi Waterfall tradisional?
+{
+~Agile membutuhkan dokumentasi spesifikasi teknis yang jauh lebih tebal di awal proyek.
+#Salah. Waterfall sangat bergantung pada dokumentasi awal yang komprehensif, sedangkan Agile meminimalkan dokumentasi awal yang kaku.
+~Agile tidak melakukan pengujian (testing) sampai seluruh kode selesai ditulis.
+#Salah. Agile melakukan pengujian secara berkelanjutan di setiap iterasi (sprint).
+=Agile menerima perubahan kebutuhan pengguna (requirements) di tahap akhir pengembangan, sedangkan Waterfall mengunci persyaratan sejak fase awal.
+#Benar! Karakteristik utama Agile adalah fleksibilitas dan kemampuannya untuk beradaptasi dengan perubahan kebutuhan bisnis bahkan di tengah siklus pengembangan, melalui pendekatan iteratif dan inkremental.
+~Agile sepenuhnya menghilangkan peran Manajer Proyek.
+#Salah. Meskipun perannya mungkin bergeser (misal menjadi Scrum Master), fungsi manajemen proyek tetap ada.
+}
+
+::Domain 3 - 7::
+Seorang auditor menemukan bahwa organisasi menggunakan metodologi "Prototyping" untuk pengembangan sistem baru. Apa risiko kontrol TERBESAR yang umumnya dikaitkan dengan metode ini?
+{
+~Pengguna bisnis mungkin tidak dilibatkan dalam proses desain.
+#Salah. Prototyping justru menuntut keterlibatan pengguna yang sangat tinggi.
+~Biaya pengembangan perangkat lunak selalu lebih murah.
+#Salah. Ini bukan risiko kontrol, melainkan potensi keuntungan finansial (yang juga belum tentu benar).
+=Prototipe yang seharusnya hanya menjadi model evaluasi (throwaway) dapat langsung dipaksa menjadi sistem produksi akhir tanpa melalui pengujian dan kontrol keamanan yang memadai.
+#Benar! Risiko terbesar dari prototyping adalah manajemen atau pengguna bisnis yang melihat prototipe visual bekerja dengan baik, lalu memaksa tim TI untuk langsung merilisnya ke tahap produksi (operationalizing the prototype) tanpa dokumentasi, optimisasi kode, atau pengujian keamanan yang layak.
+~Sistem tidak akan pernah bisa diubah setelah prototipe pertama disetujui.
+#Salah. Prototipe dirancang khusus untuk diubah secara iteratif.
+}
+
+::Domain 3 - 8::
+Dalam praktik DevOps, konsep "Continuous Integration" (CI) berfokus pada:
+{
+~Menerapkan kode secara otomatis ke lingkungan produksi setiap hari.
+#Salah. Menerapkan kode ke produksi secara otomatis disebut Continuous Deployment (CD).
+=Menggabungkan kode dari beberapa pengembang ke dalam repositori utama secara sering, disertai dengan pengujian otomatis (automated testing) untuk mendeteksi konflik secara dini.
+#Benar! Continuous Integration (CI) adalah praktik di mana pengembang secara teratur menggabungkan perubahan kode mereka ke repositori pusat (sering kali beberapa kali sehari), yang kemudian memicu build dan pengujian otomatis untuk menemukan bug secepat mungkin.
+~Menghubungkan aplikasi lama dengan aplikasi cloud baru.
+#Salah. Itu adalah integrasi sistem (System Integration), bukan praktik CI di DevOps.
+~Mengaudit kode sumber oleh pihak ketiga secara terus-menerus.
+#Salah. Audit pihak ketiga bukan bagian inheren dari pipeline CI harian.
+}
+
+::Domain 3 - 9::
+Dalam fase akuisisi perangkat lunak komersial (COTS - Commercial Off-The-Shelf), dokumen manakah yang secara resmi diterbitkan oleh organisasi kepada vendor eksternal untuk meminta proposal solusi teknis dan penawaran harga secara detail?
+{
+~Request for Information (RFI)
+#Salah. RFI digunakan untuk mengumpulkan informasi umum mengenai kapabilitas pasar, biasanya sebelum spesifikasi detail diketahui.
+~Request for Quotation (RFQ)
+#Salah. RFQ biasanya digunakan untuk barang komoditas standar di mana harga adalah satu-satunya penentu.
+=Request for Proposal (RFP)
+#Benar! RFP adalah dokumen formal yang mendefinisikan kebutuhan teknis, fungsional, dan operasional proyek secara detail, serta mengundang vendor untuk mengajukan proposal komprehensif (solusi dan biaya).
+~Service Level Agreement (SLA)
+#Salah. SLA adalah kontrak operasional yang disepakati setelah vendor dipilih.
+}
+
+::Domain 3 - 10::
+Alat manajemen proyek apa yang paling tepat digunakan untuk memastikan bahwa seluruh persyaratan bisnis yang didefinisikan pada fase awal telah dipenuhi, diuji, dan diimplementasikan pada fase akhir SDLC?
+{
+~Work Breakdown Structure (WBS)
+#Salah. WBS memecah proyek menjadi tugas-tugas yang lebih kecil, tetapi tidak melacak pemenuhan persyaratan secara spesifik hingga tahap pengujian.
+~Gantt Chart
+#Salah. Gantt chart digunakan untuk melacak jadwal waktu.
+=Requirements Traceability Matrix (RTM)
+#Benar! RTM (Matriks Ketertelusuran Persyaratan) adalah tabel yang memetakan setiap persyaratan bisnis awal ke komponen desain, modul kode, dan akhirnya ke kasus uji (test cases). Ini memastikan tidak ada persyaratan yang terlewat (omission) atau fitur tidak sah yang ditambahkan (scope creep).
+~Entity-Relationship Diagram (ERD)
+#Salah. ERD digunakan untuk memodelkan struktur data logis.
+}
+
+::Domain 3 - 11::
+IS Auditor meninjau kontrak untuk pengadaan paket perangkat lunak (SaaS) yang kritis bagi operasi bisnis. Untuk mengurangi risiko vendor (vendor lock-in/failure), klausul mana yang PALING PENTING untuk dimasukkan ke dalam kontrak tersebut?
+{
+~Penyediaan perangkat keras gratis setiap tiga tahun.
+#Salah. Vendor SaaS mengelola infrastrukturnya sendiri, tidak memberikan perangkat keras ke klien.
+~Sertifikasi ulang ISACA bagi seluruh staf vendor.
+#Salah. Meskipun sertifikasi kompetensi itu baik, ini bukan perlindungan risiko pengadaan yang krusial.
+=Hak klien untuk mengekstrak dan memigrasikan kembali data mereka dalam format standar industri (data portability) tanpa biaya penalti yang tidak wajar.
+#Benar! Risiko terbesar dari solusi SaaS adalah "sandera data" (data lock-in). Organisasi harus memiliki jaminan kontrak bahwa mereka dapat mengambil kembali data mereka dengan mudah dan dalam format yang dapat digunakan jika kontrak berakhir atau vendor bangkrut.
+~Hak organisasi untuk memecat karyawan vendor yang berkinerja buruk.
+#Salah. Organisasi tidak memiliki wewenang SDM atas staf vendor eksternal.
+}
+
+::Domain 3 - 12::
+Sebuah tim proyek menggunakan teknik Work Breakdown Structure (WBS). Manfaat utama dari pendekatan WBS dalam tahap perencanaan proyek adalah:
+{
+~Memperkirakan keuntungan investasi (ROI) secara akurat.
+#Salah. WBS berkaitan dengan dekomposisi ruang lingkup kerja, bukan perhitungan finansial ROI.
+=Membagi ruang lingkup proyek yang kompleks menjadi aktivitas atau paket kerja (work packages) yang lebih kecil, terkelola, dan dapat diestimasi biayanya secara lebih akurat.
+#Benar! WBS menguraikan proyek besar menjadi hierarki tugas yang lebih kecil (paket kerja). Hal ini sangat memudahkan manajer proyek untuk mengalokasikan sumber daya, menjadwalkan waktu, dan memantau kemajuan dengan presisi tinggi.
+~Mengidentifikasi siapa yang bertanggung jawab atas kegagalan sistem masa lalu.
+#Salah. WBS tidak digunakan untuk analisis kesalahan masa lalu.
+~Menggantikan peran pengujian kualitas (QA) di akhir proyek.
+#Salah. WBS adalah alat perencanaan, bukan metode pengujian kualitas.
+}
+
+::Domain 3 - 13::
+Pada tahap desain sistem (System Design) dari pengembangan aplikasi perbankan, tim merancang kontrol yang memastikan bahwa total nilai debit harus selalu sama dengan total nilai kredit pada setiap transaksi jurnal. Ini adalah contoh dari penerapan kontrol:
+{
+~Detective Control
+#Salah. Karena dirancang di dalam sistem untuk mencegah perbedaan saldo sebelum transaksi disimpan, ini bukan sekadar detektif.
+~Administrative Control
+#Salah. Ini adalah kontrol logis yang terprogram, bukan kebijakan administratif manual.
+=Application Control (Input/Processing Control)
+#Benar! Memvalidasi bahwa jumlah entri penyeimbang (debit = kredit) dalam suatu transaksi adalah bentuk pengujian kelayakan dan akurasi (Application Control) yang dibangun secara khusus di dalam logika pemrosesan perangkat lunak.
+~Physical Control
+#Salah. Ini tidak ada hubungannya dengan keamanan fisik perangkat keras.
+}
+
+::Domain 3 - 14::
+Dalam pengembangan sistem, metode "Reverse Engineering" (Rekayasa Balik) umumnya dilakukan ketika:
+{
+~Organisasi ingin membangun aplikasi baru dengan teknologi terbaru secara cepat dari awal.
+#Salah. Membangun dari awal tidak memerlukan rekayasa balik.
+~Auditor ingin melakukan pengujian intrusi (penetration testing) pada jaringan.
+#Salah. Pengujian intrusi adalah aktivitas keamanan, sementara rekayasa balik dalam SDLC berfokus pada arsitektur perangkat lunak.
+=Organisasi memiliki sistem warisan (legacy system) yang kode sumber atau dokumentasinya hilang, dan mereka perlu memahami fungsionalitas aslinya untuk memigrasikannya.
+#Benar! Rekayasa balik (Reverse Engineering) adalah proses menganalisis sistem yang sudah ada (biasanya sistem legacy) untuk mengidentifikasi komponennya dan hubungannya, sering kali digunakan untuk membuat ulang spesifikasi atau dokumentasi yang hilang sebelum migrasi.
+~Tim pengembang ingin mencegah peretas mencuri data pelanggan.
+#Salah. Rekayasa balik tidak secara langsung mencegah pencurian data; justru peretas sering menggunakan reverse engineering untuk mencari celah keamanan.
+}
+
+::Domain 3 - 15::
+Seorang auditor TI meninjau prosedur "Software Sizing" dan menemukan bahwa tim pengembang mengandalkan Source Lines of Code (SLOC). Apa kelemahan UTAMA menggunakan SLOC sebagai metrik untuk mengestimasi upaya dan biaya pengembangan sistem?
+{
+~SLOC mengharuskan keterlibatan pengguna bisnis secara intensif untuk menghitungnya.
+#Salah. Pengguna bisnis tidak mengerti baris kode. SLOC dihitung oleh programmer.
+~SLOC hanya dapat digunakan pada bahasa pemrograman berorientasi objek.
+#Salah. SLOC dapat digunakan di hampir semua bahasa pemrograman.
+=Jumlah baris kode sangat bergantung pada bahasa pemrograman yang digunakan, keterampilan pengembang, dan tidak dapat dikorelasikan secara langsung dengan nilai atau fungsi bisnis.
+#Benar! SLOC memiliki kelemahan fundamental karena satu baris kode di bahasa C mungkin setara dengan 10 baris di bahasa Assembly. Selain itu, programmer yang buruk mungkin menulis lebih banyak baris kode daripada programmer yang efisien, membuat estimasi biaya berbasis SLOC menjadi menyesatkan.
+~SLOC sangat akurat namun perangkat lunaknya mahal untuk dibeli.
+#Salah. Alat penghitung SLOC biasanya gratis atau murah, masalahnya ada pada akurasinya.
+}
+
+::Domain 3 - 16::
+Ketika sebuah organisasi memutuskan untuk mengakuisisi (membeli) perangkat lunak COTS dibandingkan dengan mengembangkannya secara internal (in-house development), risiko yang SECARA LANGSUNG meningkat adalah:
+{
+~Tingginya biaya untuk membayar programmer internal.
+#Salah. Menggunakan COTS justru mengurangi kebutuhan akan programmer internal.
+~Waktu peluncuran (time-to-market) akan menjadi jauh lebih lama.
+#Salah. Perangkat lunak COTS umumnya siap pakai, sehingga time-to-market justru lebih cepat dibanding membangun dari awal.
+=Organisasi mungkin harus mengubah proses bisnis (business processes) mereka agar sesuai dengan fungsionalitas aplikasi COTS tersebut.
+#Benar! Perangkat lunak komersial dirancang untuk industri secara umum. Seringkali, fitur yang disediakan tidak 100% cocok dengan operasi organisasi, sehingga organisasi dipaksa merekayasa ulang (BPR) proses kerjanya agar selaras dengan perangkat lunak tersebut, yang merupakan risiko adaptasi yang signifikan.
+~Tanggung jawab untuk melakukan pencadangan data operasional beralih ke vendor perangkat keras.
+#Salah. Akuisisi perangkat lunak tidak serta-merta menggeser kewajiban back-up data; organisasi tetap bertanggung jawab atas datanya.
+}
+
+::Domain 3 - 17::
+Dalam proses evaluasi proposal (RFP) dari beberapa vendor untuk sistem ERP baru, komite pemilihan menggunakan "Scoring Matrix". Apa alasan utama dari praktik tata kelola ini?
+{
+~Untuk memastikan bahwa vendor dengan harga termurah selalu memenangkan tender.
+#Salah. Harga hanyalah salah satu kriteria; penawar termurah belum tentu memberikan nilai fungsional terbaik.
+=Untuk memberikan penilaian yang objektif, berbobot, dan kuantitatif terhadap setiap vendor berdasarkan kriteria bisnis dan teknis yang telah disetujui sebelumnya.
+#Benar! Scoring Matrix (Matriks Penilaian Berbobot) mencegah favoritisme atau bias subjektif. Kriteria seperti stabilitas vendor, fungsionalitas, dukungan, dan biaya diberi bobot, sehingga pemilihan vendor dilakukan secara transparan dan rasional.
+~Untuk mencegah vendor pihak ketiga mengetahui persyaratan proyek secara rinci.
+#Salah. Justru vendor harus tahu persyaratan secara rinci agar bisa memberikan penawaran.
+~Untuk menghitung durasi waktu pengiriman barang perangkat keras.
+#Salah. Itu mungkin bagian kecil dari kriteria, tetapi bukan tujuan utama matriks secara keseluruhan.
+}
+
+::Domain 3 - 18::
+Saat meninjau tahap Desain (Design Phase) dari proyek pengembangan basis data baru, IS Auditor harus memverifikasi bahwa struktur data yang rumit telah disederhanakan dan redundansi data telah diminimalkan. Proses pengoptimalan basis data logis ini disebut:
+{
+~Data Encapsulation
+#Salah. Enkapsulasi adalah konsep dari pemrograman berorientasi objek (OOP) yang menyembunyikan status internal objek.
+=Normalization (Normalisasi)
+#Benar! Normalisasi adalah proses pengorganisasian data (memecah tabel yang rumit menjadi tabel-tabel yang lebih sederhana) dalam basis data relasional untuk mengurangi redundansi (pengulangan) data dan menjaga integritas/konsistensi data.
+~Data Warehousing
+#Salah. Data warehousing adalah pengumpulan data dari berbagai sumber untuk tujuan analitik, bukan proses mendesain struktur tabel agar efisien.
+~Polymorphism
+#Salah. Ini juga konsep OOP, bukan desain basis data relasional.
+}
+
+::Domain 3 - 19::
+Dalam proyek metodologi Agile, unit pengukuran utama yang digunakan tim untuk merencanakan pekerjaan, memprioritaskan tugas, dan melacak kemajuan di setiap "Sprint" disebut sebagai:
+{
+~Gantt Chart Milestones
+#Salah. Ini khas pada metodologi tradisional (Waterfall).
+~Lines of Code (LOC)
+#Salah. LOC adalah metrik ukuran teknis, bukan unit pelacakan fungsionalitas yang disukai dalam Agile.
+=User Stories (Cerita Pengguna)
+#Benar! Dalam Agile, kebutuhan didefinisikan dalam bentuk "User Stories" (kebutuhan sederhana dari sudut pandang pengguna bisnis), yang kemudian dikumpulkan ke dalam Product Backlog dan diprioritaskan untuk dikerjakan dalam setiap iterasi Sprint.
+~Critical Paths
+#Salah. Critical path digunakan dalam manajemen proyek tradisional berorientasi jadwal.
+}
+
+::Domain 3 - 20::
+Untuk sistem berisiko tinggi (misalnya perbankan), praktik keamanan apa yang harus dipastikan oleh IS Auditor telah dilakukan pada kode sumber (source code) selama tahap pengkodean (development phase)?
+{
+~Melakukan instalasi anti-virus pada lingkungan produksi.
+#Salah. Itu adalah kontrol operasional, bukan praktik keamanan pada saat proses penulisan kode sumber.
+~Mempublikasikan kode sumber di repositori publik (open source) agar diperiksa banyak orang.
+#Salah. Untuk sistem perbankan komersial, ini merupakan pelanggaran kerahasiaan kekayaan intelektual (IP).
+=Melakukan "Static Application Security Testing" (SAST) atau "Code Review" independen untuk menemukan kerentanan seperti buffer overflow atau SQL injection sebelum kode dijalankan.
+#Benar! Praktik pengamanan perangkat lunak yang aman (Secure SDLC) mengharuskan tinjauan kode keamanan statis (SAST/Code Review) selama tahap penulisan, yang bertujuan mengidentifikasi kelemahan logika dan kerentanan keamanan sebelum kode dikompilasi atau diuji.
+~Melakukan pencadangan (backup) server database sebanyak tiga kali sehari.
+#Salah. Ini adalah kontrol operasional keberlangsungan data, bukan kontrol pada pengembangan kode sumber.
+}
+
+::Domain 3 - 21::
+Apa kelemahan utama dari pengembangan aplikasi secara end-user (End-User Computing / EUC) dibandingkan dengan pengembangan yang dilakukan oleh departemen TI?
+{
+~Biaya awal pembuatannya selalu lebih tinggi dari proyek TI formal.
+#Salah. EUC (seperti membuat makro di Excel) biasanya lebih murah secara biaya awal.
+~Aplikasi EUC membutuhkan waktu rilis (time-to-market) yang sangat lama.
+#Salah. Justru EUC memungkinkan pengguna bisnis membuat alat dengan sangat cepat.
+=Kurangnya pengujian formal (formal testing), minimnya dokumentasi, dan rendahnya kontrol akses sering kali menghasilkan tingkat risiko operasional yang tinggi dan kualitas yang tidak dapat diandalkan.
+#Benar! Kelemahan terbesar EUC adalah ketiadaan tata kelola formal (SDLC yang kuat). Hal ini sering menyebabkan aplikasi yang rentan terhadap kesalahan perhitungan, tidak memiliki prosedur pemulihan bencana (DRP), dan mengabaikan keamanan akses.
+~Departemen TI harus melatih pengguna secara ekstensif dalam bahasa perakitan (Assembly).
+#Salah. EUC biasanya menggunakan alat tingkat tinggi (seperti Excel, Access, low-code), bukan Assembly.
+}
+
+::Domain 3 - 22::
+Dalam pengelolaan biaya proyek (Project Cost Management), apabila metrik "Cost Performance Index" (CPI) bernilai kurang dari 1.0 (misalnya 0.85), hal ini mengindikasikan bahwa:
+{
+~Proyek berjalan lebih cepat dari jadwal.
+#Salah. Indikator kecepatan terhadap jadwal adalah Schedule Performance Index (SPI), bukan CPI.
+~Proyek memiliki nilai ROI (Return on Investment) yang negatif.
+#Salah. CPI mengukur kinerja anggaran di tengah proyek, bukan perhitungan ROI pasca proyek.
+=Proyek tersebut menghabiskan anggaran lebih besar daripada nilai pekerjaan yang berhasil diselesaikan (Over Budget).
+#Benar! Dalam Earned Value Analysis, CPI < 1.0 berarti biaya aktual (Actual Cost) melebihi nilai hasil (Earned Value). Dengan kata lain, proyek tersebut over-budget (boros) untuk setiap unit pekerjaan yang diselesaikannya.
+~Proyek akan selesai tepat waktu namun membutuhkan penambahan ruang lingkup.
+#Salah. CPI tidak memberikan kepastian bahwa proyek akan selesai tepat waktu; itu dikombinasikan dengan metrik jadwal (SPI).
+}
+
+::Domain 3 - 23::
+Sebuah modul aplikasi penggajian perlu berkomunikasi dan bertukar data dengan modul akuntansi utama perusahaan. Pengujian mana yang secara khusus menargetkan validasi kelancaran pertukaran data antar kedua modul tersebut?
+{
+~Unit Testing
+#Salah. Unit testing hanya menguji modul tunggal secara terisolasi (contoh: hanya menguji modul penggajian).
+~Stress Testing
+#Salah. Stress testing menguji sistem di bawah beban berat, bukan pertukaran antarmuka data.
+=Integration Testing
+#Benar! Pengujian Integrasi (Integration Testing) dilakukan setelah unit testing untuk mengevaluasi interaksi, aliran data logis, dan koneksi antar modul atau komponen sistem yang berbeda, memastikan mereka berfungsi dengan baik saat digabungkan.
+~White-Box Testing
+#Salah. White-box testing adalah metode yang mengetahui struktur kode internal, bisa dipakai di level unit atau integrasi, tetapi istilah "integration testing" adalah fase yang paling spesifik merujuk pada integrasi antar-modul.
+}
+
+::Domain 3 - 24::
+Dalam pengembangan berbasis objek (Object-Oriented System Development / OOSD), prinsip yang memungkinkan sebuah sistem menyembunyikan detail pemrosesan internal dari suatu objek dan hanya mengekspos metode yang diperlukan kepada objek lain, disebut sebagai:
+{
+~Polymorphism (Polimorfisme)
+#Salah. Polimorfisme adalah kemampuan untuk merespons fungsi yang sama dengan cara yang berbeda tergantung pada tipe objeknya.
+~Inheritance (Pewarisan)
+#Salah. Inheritansi adalah ketika objek baru menurunkan properti dan metode dari objek kelas induknya.
+=Encapsulation (Enkapsulasi)
+#Benar! Enkapsulasi (pengkapsulan) adalah teknik menyembunyikan detail implementasi data dan prosedur di dalam suatu objek (information hiding), sehingga mencegah komponen sistem lain mengubah data internal tersebut secara tidak sah.
+~Normalization (Normalisasi)
+#Salah. Normalisasi adalah konsep dalam desain basis data relasional.
+}
+
+::Domain 3 - 25::
+Saat mengidentifikasi risiko dalam sebuah proyek infrastruktur TI raksasa berskala nasional, Manajer Proyek memutuskan untuk menggunakan teknik Delphi (Delphi Technique). Karakteristik utama dari metode estimasi/identifikasi risiko ini adalah:
+{
+~Melibatkan perhitungan matematis algoritmik dari data historis proyek 10 tahun terakhir.
+#Salah. Teknik Delphi berbasis pada opini ahli (expert judgment), bukan sekadar ekstrapolasi matematis.
+=Mendapatkan konsensus dari panel ahli secara anonim melalui serangkaian kuesioner iteratif guna mengurangi bias dan dominasi individu tertentu.
+#Benar! Teknik Delphi mengumpulkan penilaian dari ahli secara anonim. Anonimitas mencegah bias pengaruh (misalnya, staf setuju hanya karena ada manajer senior yang bicara) dan mendorong konsensus yang lebih akurat dalam mengestimasi risiko atau jadwal proyek.
+~Membawa semua pemangku kepentingan ke dalam satu ruangan besar untuk berdebat secara tatap muka hingga sepakat.
+#Salah. Tatap muka justru dapat memicu efek "bandwagon" atau "halo effect". Teknik Delphi selalu dilakukan secara anonim dan asinkronus (biasanya via dokumen/kuesioner).
+~Menjalankan skrip otomatis untuk mencari kerentanan perangkat keras yang ada.
+#Salah. Ini adalah automated vulnerability scanning, bukan teknik estimasi proyek.
+}
+
+::Domain 3 - 26::
+Manajemen Konfigurasi (Configuration Management) dalam siklus pengembangan perangkat lunak bertujuan utama untuk:
+{
+~Memastikan bahwa semua perangkat keras jaringan berfungsi dengan baik.
+#Salah. Ini adalah tugas dari Network Management.
+=Memastikan bahwa seluruh versi perangkat lunak, parameter, dan dokumentasinya tercatat, terkendali, serta perubahannya dapat dilacak (version control).
+#Benar! Manajemen konfigurasi berfokus pada pelacakan dan pengendalian perubahan pada kode, dokumentasi, dan pengaturan sistem untuk memastikan integritas (baseline) dari waktu ke waktu.
+~Menghitung total anggaran yang telah dikeluarkan untuk proyek.
+#Salah. Ini adalah fungsi dari Project Cost Management.
+~Melakukan pengujian penetrasi (penetration testing) pada aplikasi web.
+#Salah. Ini adalah aktivitas keamanan, bukan manajemen konfigurasi logis.
+}
+
+::Domain 3 - 27::
+Pengujian perangkat lunak yang berfokus pada fungsionalitas aplikasi tanpa perlu mengetahui struktur kode internal atau logika pemrograman yang mendasarinya disebut:
+{
+~White-box testing
+#Salah. White-box testing mengharuskan penguji mengetahui dan melihat struktur kode internal.
+~Unit testing
+#Salah. Unit testing biasanya berupa white-box testing yang dilakukan oleh pengembang pada level modul terkecil.
+=Black-box testing
+#Benar! Dalam black-box testing, penguji (sering kali analis QA atau pengguna) tidak melihat kode internal, melainkan memberikan input dan memverifikasi apakah output sistem sesuai dengan spesifikasi fungsional yang diharapkan.
+~Regression testing
+#Salah. Regression testing menguji apakah perubahan baru merusak fitur lama, bisa berupa white-box maupun black-box.
+}
+
+::Domain 3 - 28::
+Sebuah bank memutuskan untuk meluncurkan sistem perbankan inti (core banking) yang baru secara serentak di seluruh kantor cabang pada akhir pekan untuk menggantikan sistem lama sepenuhnya. Strategi implementasi ini dikenal dengan istilah:
+{
+~Phased Implementation (Implementasi Bertahap)
+#Salah. Phased implementation merilis modul atau lokasi satu per satu.
+~Parallel Implementation (Implementasi Paralel)
+#Salah. Parallel implementation menjalankan sistem lama dan baru secara bersamaan selama periode tertentu.
+=Big Bang / Direct Cutover Implementation (Implementasi Langsung)
+#Benar! Strategi direct cutover atau "Big Bang" menghentikan sistem lama dan langsung menghidupkan sistem baru secara serentak. Ini paling berisiko karena tidak ada sistem cadangan (fallback) yang aktif jika sistem baru gagal.
+~Pilot Implementation (Implementasi Percontohan)
+#Salah. Pilot implementation mencoba sistem baru di satu cabang/lokasi terlebih dahulu sebelum diterapkan ke seluruh organisasi.
+}
+
+::Domain 3 - 29::
+Strategi "Parallel Implementation" (Implementasi Paralel) menawarkan tingkat risiko terendah terhadap kelangsungan operasi bisnis. Namun, apa kerugian (disadvantage) utama dari pendekatan ini?
+{
+~Membutuhkan waktu yang sangat cepat untuk diselesaikan.
+#Salah. Implementasi paralel justru memakan waktu lebih lama.
+=Membutuhkan biaya operasi ganda yang sangat tinggi dan usaha manual dari staf untuk memasukkan data ke dalam dua sistem sekaligus.
+#Benar! Menjalankan dua sistem (lama dan baru) secara bersamaan berarti organisasi harus membayar lisensi, infrastruktur, dan jam kerja staf ganda (karena pengguna sering harus menginput transaksi dua kali untuk memastikan hasil yang sama).
+~Data dari sistem lama secara otomatis akan terhapus.
+#Salah. Data lama tetap utuh dalam sistem paralel.
+~Sangat rentan terhadap serangan peretas dari luar.
+#Salah. Strategi peluncuran internal tidak secara langsung mendikte tingkat kerentanan keamanan siber.
+}
+
+::Domain 3 - 30::
+Setelah sebuah aplikasi perangkat lunak diimplementasikan, organisasi sering kali perlu memperbarui aplikasi tersebut agar dapat berjalan di versi sistem operasi yang baru dirilis oleh vendor. Ini adalah contoh dari kategori pemeliharaan sistem:
+{
+~Corrective Maintenance
+#Salah. Corrective maintenance adalah memperbaiki bug atau kesalahan (error) yang terdeteksi.
+~Perfective Maintenance
+#Salah. Perfective maintenance adalah meningkatkan kinerja sistem atau menambahkan fungsionalitas baru berdasarkan permintaan pengguna.
+=Adaptive Maintenance
+#Benar! Pemeliharaan Adaptif (Adaptive Maintenance) dilakukan untuk memodifikasi sistem agar tetap dapat beroperasi dalam lingkungan bisnis atau teknologi yang berubah (seperti pembaruan OS atau perubahan aturan pajak eksternal).
+~Preventive Maintenance
+#Salah. Preventive maintenance bertujuan mencegah potensi kesalahan di masa depan (misal: restrukturisasi kode/refactoring) sebelum masalah itu muncul.
+}
+
+::Domain 3 - 31::
+Dalam kerangka kerja Scrum (bagian dari Agile), siapakah yang memiliki tanggung jawab utama untuk memprioritaskan fitur-fitur yang ada di dalam "Product Backlog" agar memberikan nilai bisnis maksimal?
+{
+~Scrum Master
+#Salah. Scrum Master bertugas menghilangkan hambatan dan memastikan tim mengikuti proses Scrum, bukan memprioritaskan fitur bisnis.
+~Development Team
+#Salah. Tim pengembang bertugas membangun perangkat lunak, bukan menentukan nilai strategis/bisnis fitur.
+=Product Owner
+#Benar! Product Owner adalah representasi dari suara pelanggan/bisnis. Ia memegang otoritas tunggal untuk mengelola, memelihara, dan memprioritaskan urutan kerja di dalam Product Backlog berdasarkan nilai bisnis (business value).
+~IS Auditor
+#Salah. Auditor memantau tata kelola dan kontrol, tidak terlibat langsung dalam manajemen backlog.
+}
+
+::Domain 3 - 32::
+Dalam analisis Earned Value (EVA), metrik "Schedule Variance" (SV) yang bernilai negatif menunjukkan bahwa proyek:
+{
+~Menghabiskan biaya lebih sedikit dari yang dianggarkan.
+#Salah. Varian biaya (Cost Variance / CV) yang positif menunjukkan proyek di bawah anggaran.
+~Menghabiskan biaya lebih besar dari yang dianggarkan.
+#Salah. Varian biaya negatif menunjukkan proyek melebihi anggaran.
+=Sedang mengalami keterlambatan (behind schedule) dibandingkan jadwal perencanaan awal.
+#Benar! Schedule Variance (SV) yang bernilai negatif (SV = Earned Value - Planned Value) berarti nilai pekerjaan yang diselesaikan lebih kecil dari yang direncanakan hingga tanggal tersebut, mengindikasikan proyek terlambat (behind schedule).
+~Berjalan lebih cepat dari jadwal perencanaan awal.
+#Salah. Jika lebih cepat dari jadwal, nilai SV akan positif.
+}
+
+::Domain 3 - 33::
+Proses memindahkan data dari sistem lama (legacy) ke sistem baru yang baru dikembangkan disebut konversi data (data conversion). Risiko terbesar jika kontrol dalam tahap ini tidak memadai adalah:
+{
+~Sistem baru akan berjalan lebih cepat dari yang diharapkan.
+#Salah. Ini bukan risiko, dan konversi yang buruk sering memperlambat sistem.
+~Staf TI akan dituntut untuk melakukan pemrograman ulang dengan bahasa baru.
+#Salah. Konversi data berurusan dengan integritas record/data, bukan logika program sistem baru.
+=Data yang korup, tidak akurat, atau tidak lengkap masuk ke sistem baru, yang akan secara permanen merusak integritas pelaporan operasional dan keuangan.
+#Benar! "Garbage in, garbage out". Jika proses konversi/migrasi data tidak divalidasi dengan ketat (seperti melalui rekonsiliasi total file/record), data yang salah akan masuk ke basis data baru, menghancurkan integritas informasi bisnis sejak hari pertama.
+~Sistem operasi akan langsung mengalami kegagalan perangkat keras (hardware crash).
+#Salah. Kesalahan data logis jarang menyebabkan kerusakan perangkat keras fisik.
+}
+
+::Domain 3 - 34::
+Tim pengembang menambahkan fitur baru berupa sistem pelaporan otomatis ke dalam aplikasi akuntansi. Untuk memastikan fitur baru ini tidak menyebabkan kerusakan pada fitur penggajian yang sebelumnya sudah berjalan normal, tim harus melakukan:
+{
+~User Acceptance Testing (UAT)
+#Salah. UAT dilakukan oleh pengguna bisnis di tahap akhir untuk menerima sistem.
+~Stress Testing
+#Salah. Stress testing menguji sistem di luar kapasitas normalnya.
+=Regression Testing
+#Benar! Pengujian Regresi (Regression Testing) adalah proses mengeksekusi kembali tes-tes sebelumnya pada modul yang sudah ada untuk memastikan bahwa penambahan fitur baru atau perbaikan bug (patch) tidak menimbulkan masalah baru pada komponen yang tadinya berfungsi baik.
+~Integration Testing
+#Salah. Integration testing menguji interaksi dua modul, sementara regression menguji keseluruhan stabilitas setelah adanya perubahan.
+}
+
+::Domain 3 - 35::
+Sebuah kontrol di dalam aplikasi entri data secara otomatis menjumlahkan digit nomor rekening bank dan menambahkan karakter ekstra di akhir. Ketika staf mengetik ulang nomor tersebut, sistem melakukan perhitungan ulang untuk mendeteksi kesalahan pengetikan (typo). Kontrol ini dikenal dengan istilah:
+{
+~Limit Check
+#Salah. Limit check memastikan angka berada dalam rentang maksimum/minimum.
+~Completeness Check
+#Salah. Completeness check memastikan semua field wajib telah diisi.
+=Check Digit Verification
+#Benar! Check Digit adalah algoritma matematika (seperti Modulo 10 atau 11) yang ditambahkan ke nomor identifikasi dasar untuk mendeteksi kesalahan transposisi (tertukar posisi) atau kesalahan ketik (typo) secara otomatis pada saat data diinput.
+~Reasonableness Check
+#Salah. Pengecekan kelayakan memastikan data masuk akal secara logis (misal: lembur 50 jam sehari tidak masuk akal).
+}
+
+::Domain 3 - 36::
+Sebuah field pada aplikasi rekam medis mengharuskan input golongan darah (A, B, AB, atau O). Jika pengguna mencoba memasukkan angka "1", sistem akan langsung menolak input tersebut. Ini merupakan contoh dari:
+{
+~Existence Check
+#Salah. Pengecekan eksistensi mencari kecocokan dengan master file (misal ID pelanggan).
+~Range Check
+#Salah. Pengecekan rentang bekerja pada batas nilai numerik (misal 1 hingga 100).
+=Validity Check / Data Type Check
+#Benar! Validity check (atau pemeriksaan format/tipe data) memastikan bahwa nilai yang dimasukkan sesuai dengan kriteria logis atau daftar format yang valid untuk field tersebut (misalnya, hanya huruf alfabet tertentu yang diperbolehkan).
+~Sequence Check
+#Salah. Pengecekan urutan memastikan nomor dokumen dimasukkan secara berurutan.
+}
+
+::Domain 3 - 37::
+Selama proses batch pembaruan data nasabah yang besar, sistem menghitung total nominal transaksi sebelum diproses, kemudian menghitungnya kembali setelah proses selesai dan membandingkan kedua nilai tersebut. Teknik pengendalian pemrosesan (processing control) ini disebut:
+{
+~Check Digit
+#Salah. Ini adalah kontrol input untuk satu ID tunggal.
+~Paging
+#Salah. Ini adalah konsep manajemen memori dalam sistem operasi.
+=Run-to-Run Totals
+#Benar! Run-to-Run totals (atau batch totals) adalah kontrol pemrosesan di mana sistem membandingkan total kendali (seperti total nilai finansial atau hash total) dari satu tahapan (run) pemrosesan ke tahapan berikutnya untuk memastikan tidak ada data yang hilang atau dimanipulasi di tengah jalan.
+~Echo Check
+#Salah. Echo check adalah kontrol perangkat keras dalam transmisi komunikasi data jaringan.
+}
+
+::Domain 3 - 38::
+Pada tahap merancang "Output Controls" (Pengendalian Output) untuk dokumen gaji rahasia yang dicetak ke printer jaringan bersama, risiko terbesar yang harus dimitigasi adalah:
+{
+~Printer kehabisan tinta dan kertas di tengah pencetakan dokumen gaji.
+#Salah. Ini adalah masalah ketersediaan operasional, bukan kerahasiaan.
+~Virus komputer yang masuk melalui kabel printer.
+#Salah. Infeksi melalui kabel printer bukan vektor utama dan jarang terjadi pada jaringan tersegmentasi modern.
+=Dokumen yang telah tercetak tergeletak di baki printer (printer tray) sehingga dapat dibaca atau dicuri oleh staf yang tidak berwenang.
+#Benar! Dalam pengendalian output fisik, ancaman terbesar untuk data sensitif yang di-spooling ke printer bersama (network printer) adalah akses tidak sah jika dokumen dibiarkan di baki. Solusinya adalah pencetakan aman (secure printing) menggunakan PIN di mesin printer.
+~Karyawan bagian penggajian tidak bisa membuka file log printer.
+#Salah. Staf penggajian tidak perlu membaca log printer administrator.
+}
+
+::Domain 3 - 39::
+Sebagai prinsip dasar dari Pemisahan Tugas (Segregation of Duties) dalam Siklus Hidup Pengembangan Sistem, pihak yang menulis kode program (Developer) secara fundamental TIDAK BOLEH:
+{
+~Melakukan unit testing terhadap kode yang ia tulis sendiri.
+#Salah. Developer justru diwajibkan melakukan unit testing pada kode mereka sendiri.
+~Membaca dokumentasi kebutuhan fungsional (Functional Requirements).
+#Salah. Mereka harus membacanya agar tahu apa yang harus diprogram.
+=Memiliki akses untuk memigrasikan atau memindahkan kode yang mereka buat secara langsung ke dalam server lingkungan Produksi (Production Environment).
+#Benar! Ini adalah aturan SoD yang paling krusial di TI. Jika developer dapat memindahkan kode mereka sendiri ke lingkungan produksi, mereka dapat menyusupkan pintu belakang (backdoor) atau mengubah transaksi finansial tanpa proses peninjauan independen dari bagian Release/Change Management.
+~Berkomunikasi langsung dengan staf database administrator.
+#Salah. Komunikasi justru diperlukan untuk merancang skema basis data.
+}
+
+::Domain 3 - 40::
+IS Auditor meninjau dokumentasi proyek dan menemukan istilah "Baseline". Dalam konteks pengembangan perangkat lunak, baseline merujuk pada:
+{
+~Garis waktu paling lambat di mana proyek masih dapat diselesaikan tanpa denda.
+#Salah. Itu merujuk pada critical path atau target date schedule.
+~Versi perangkat lunak gratis yang diberikan sebelum pelanggan harus membeli lisensinya.
+#Salah. Itu adalah versi trial atau shareware.
+=Spesifikasi sistem, dokumen kebutuhan, atau versi kode yang telah disetujui secara resmi pada satu titik waktu tertentu, dan hanya dapat diubah melalui prosedur kontrol perubahan (change control) formal.
+#Benar! Baseline adalah titik acuan/referensi yang stabil (misalnya Requirements Baseline atau Code Baseline). Setelah disetujui (baselined), setiap modifikasi wajib melewati proses Change Advisory Board (CAB) untuk mencegah scope creep.
+~Server cadangan yang digunakan jika server utama rusak.
+#Salah. Itu adalah hot site atau standby server.
+}
+
+::Domain 3 - 41::
+Perbedaan utama antara "Load Testing" dan "Stress Testing" pada aplikasi e-commerce adalah:
+{
+~Load testing menguji aspek keamanan, sedangkan stress testing menguji aspek antarmuka (UI).
+#Salah. Keduanya menguji kinerja/kapasitas, bukan keamanan atau UI secara spesifik.
+~Keduanya adalah istilah yang sama dan digunakan bergantian dalam industri TI.
+#Salah. Ada perbedaan teknis yang jelas antara keduanya.
+=Load testing menguji respons sistem pada kondisi volume pengguna puncak yang diharapkan secara normal, sedangkan stress testing menguji batas maksimum sistem hingga akhirnya mengalami kegagalan (crash).
+#Benar! Load Testing mensimulasikan beban kerja normal atau puncak (expected peak), sementara Stress Testing sengaja menembak sistem dengan beban jauh di atas batas maksimumnya untuk melihat kapan dan bagaimana sistem tersebut akan gagal (breaking point/graceful degradation).
+~Load testing dilakukan oleh auditor, sedangkan stress testing dilakukan oleh peretas (hackers).
+#Salah. Keduanya dilakukan oleh tim QA (Quality Assurance) internal atau engineer kinerja.
+}
+
+::Domain 3 - 42::
+Pada akhir proyek pengembangan, tanda tangan persetujuan (sign-off) dari User Acceptance Testing (UAT) dianggap sebagai langkah tata kelola paling krusial karena:
+{
+~Menandakan bahwa tim pengembang telah dibayar lunas.
+#Salah. UAT tidak terkait langsung dengan pembayaran faktur, itu urusan pengadaan/keuangan.
+~Membuktikan bahwa sistem tersebut mustahil untuk diretas oleh pihak luar.
+#Salah. UAT berfokus pada fungsionalitas bisnis, bukan pengujian keamanan/penetrasi yang mendalam.
+=Merupakan pernyataan resmi dari pengguna bisnis bahwa sistem yang dibangun telah memenuhi kebutuhan fungsional mereka dan siap untuk dioperasikan (go-live) untuk mendukung bisnis.
+#Benar! UAT sign-off mentransfer "kepemilikan" dari pengembang ke pemilik proses bisnis (business sponsor). Ini adalah deklarasi bahwa perangkat lunak berfungsi seperti yang dibutuhkan oleh operasi bisnis sehari-hari dan risiko untuk merilisnya ke produksi diterima.
+~Mengizinkan auditor TI untuk mempublikasikan laporan kepada pemegang saham publik.
+#Salah. Sign-off UAT ditujukan untuk manajemen internal, bukan laporan pemegang saham publik.
+}
+
+::Domain 3 - 43::
+Sebuah perubahan (change/release) baru pada perangkat lunak produksi mengalami kegagalan fatal saat baru saja diimplementasikan di akhir pekan. Apa komponen paling penting dalam "Change Implementation Plan" yang harus digunakan tim untuk memulihkan layanan dengan cepat?
+{
+~Dokumen Spesifikasi Kebutuhan Pengguna (User Requirements Specification).
+#Salah. URS tidak berguna untuk pemulihan teknis saat sistem sedang hancur.
+~Bagan Gantt dari proyek asli.
+#Salah. Bagan historis tidak membantu merestorasi sistem secara real-time.
+=Rencana Pembatalan (Rollback / Fallback Plan).
+#Benar! Setiap rencana perubahan (change record) wajib memiliki rollback plan atau rencana cadangan yang teruji. Ini adalah instruksi teknis spesifik untuk mengembalikan sistem ke keadaan stabil terakhir sebelum implementasi jika perubahan tersebut gagal (misalnya dengan memulihkan snapshot VM atau database).
+~Daftar nomor telepon polisi dan pemadam kebakaran (Emergency Contacts).
+#Salah. Kegagalan perangkat lunak tidak ditangani oleh polisi; kontak yang dibutuhkan adalah manajemen insiden/TI.
+}
+
+::Domain 3 - 44::
+Salah satu objektif utama dilakukannya Post-Implementation Review (PIR) adalah:
+{
+~Untuk menghukum anggota tim pengembangan atas bug yang muncul selama fase desain.
+#Salah. PIR difokuskan pada pembelajaran yang konstruktif (lesson learned), bukan budaya menyalahkan (blame game).
+~Untuk menghentikan semua pembayaran biaya lisensi kepada vendor perangkat lunak.
+#Salah. Pembayaran lisensi diatur oleh kontrak, bukan hasil dari ulasan PIR.
+=Untuk mengevaluasi sejauh mana manfaat (ROI) yang diproyeksikan dalam Business Case telah tercapai dan mengidentifikasi area yang memerlukan perbaikan (lessons learned) untuk proyek di masa depan.
+#Benar! PIR dirancang untuk menilai apakah proyek mengantarkan nilai bisnis (benefits realization) yang dijanjikan di awal, menilai efektivitas kontrol SDLC, dan mengumpulkan lessons learned agar proyek berikutnya bisa lebih baik.
+~Untuk memulai kembali fase desain karena pengguna bisnis merasa tidak puas dengan tampilan awal aplikasi.
+#Salah. Jika proyek gagal total, itu bisa terjadi, tetapi PIR utamanya bukan untuk memulai dari awal, melainkan mengevaluasi fase yang telah berlalu.
+}
+
+::Domain 3 - 45::
+Dalam metodologi DevOps yang mengutamakan kecepatan rilis (Continuous Delivery / CD), bagaimana IS Auditor dapat memperoleh keyakinan (assurance) bahwa prinsip Pemisahan Tugas (Segregation of Duties) tidak dilanggar?
+{
+~Dengan mewajibkan seluruh penerapan (deployment) dilakukan secara manual oleh manajer operasional setelah jam kerja selesai.
+#Salah. Memaksa penerapan manual bertentangan dengan filosofi otomatisasi DevOps.
+~Dengan menghapus persyaratan Segregation of Duties karena dianggap tidak relevan dalam lingkungan DevOps modern.
+#Salah. Risiko konflik kepentingan dan kode berbahaya tetap ada; prinsip SoD tidak boleh dihapus.
+=Dengan memverifikasi bahwa pengujian, peninjauan kode, dan penerapan ke lingkungan produksi dikoordinasikan melalui jalur otomatisasi (pipeline) yang dikonfigurasi sedemikian rupa sehingga pengembang tidak dapat menyetujui atau menerapkan kode mereka sendiri (misal: sistem mewajibkan peer-review sebelum merge).
+#Benar! Dalam DevOps, kontrol SoD digeser dari proses manual menjadi pembatasan otomatis di dalam CI/CD pipeline. Auditor harus mengecek pengaturan sistem repositori (misal Git) untuk memastikan bahwa branch protection diaktifkan, mencegah developer mem-bypass pengujian otomatis atau menggabungkan kode mereka tanpa persetujuan pihak kedua (peer review).
+~Dengan memeriksa log fisik dari kunci ruangan pusat data (data center).
+#Salah. Akses fisik data center tidak membuktikan bahwa kontrol penerapan logis kode (code deployment) telah sesuai dengan prosedur.
+}
+
+::Domain 3 - 46::
+"Waktu kelonggaran" (Slack Time atau Float) di dalam jalur manajemen proyek berbasis jaringan (seperti PERT atau CPM) mengacu pada:
+{
+~Jumlah total waktu libur yang diberikan kepada staf pengembang perangkat lunak selama proyek.
+#Salah. Ini bukan konsep waktu libur karyawan.
+~Jumlah waktu di mana manajer proyek dapat menganggur tanpa ada aktivitas proyek.
+#Salah. Manajer proyek selalu memiliki tugas pengawasan.
+=Jumlah waktu maksimum di mana sebuah tugas non-kritis dapat tertunda tanpa menunda jadwal penyelesaian akhir proyek.
+#Benar! Tugas-tugas yang tidak berada di Jalur Kritis (Critical Path) memiliki Slack Time. Ini adalah fleksibilitas durasi di mana jika aktivitas tersebut molor sedikit (selama masih di dalam batas slack time-nya), tanggal selesai proyek secara keseluruhan tidak akan terpengaruh.
+~Waktu tunggu antara instalasi perangkat lunak dan pembayaran tagihan dari klien.
+#Salah. Slack time tidak berhubungan dengan siklus pembayaran penagihan (invoicing).
+}
+
+::Domain 3 - 47::
+Mekanisme "Input Validation" (Validasi Input) di sisi server (Server-side validation) sangat vital dalam pengembangan aplikasi web modern. Jika validasi ini tidak ada atau sangat lemah, aplikasi tersebut sangat rentan terhadap jenis serangan siber apa?
+{
+~Serangan Denial of Service (DoS) pada infrastruktur router fisik.
+#Salah. DoS layer fisik/jaringan tidak mengeksploitasi formulir input web.
+~Pencurian perangkat keras fisik (seperti laptop) milik staf administrator.
+#Salah. Ini adalah kelemahan keamanan fisik lingkungan, bukan kerentanan kode perangkat lunak.
+=Serangan Injeksi (seperti SQL Injection) dan Cross-Site Scripting (XSS).
+#Benar! Validasi input yang lemah memungkinkan peretas memasukkan kode jahat (seperti perintah SQL atau skrip JavaScript berbahaya) melalui formulir web, yang kemudian dieksekusi oleh server backend (SQLi) atau browser pengguna lain (XSS).
+~Intersepsi data rahasia melalui serangan Man-in-the-Middle (MitM) di jaringan nirkabel publik.
+#Salah. MitM diatasi dengan enkripsi transmisi (HTTPS/TLS), bukan dengan validasi input aplikasi.
+}
+
+::Domain 3 - 48::
+Apa peran yang paling tepat untuk seorang IS Auditor dalam fase User Acceptance Testing (UAT) dari sistem baru?
+{
+~Menulis kode skrip pengujian otomatis (automated test scripts) bagi pengguna akhir agar pekerjaan mereka lebih cepat.
+#Salah. Menulis skrip adalah tugas dari staf Quality Assurance (QA) atau developer, auditor tidak melakukan pekerjaan teknis operasional.
+~Secara langsung menyetujui (sign-off) UAT atas nama dewan direksi agar sistem bisa segera dirilis (go-live).
+#Salah. Auditor harus independen; menyetujui rilis sistem membuat mereka bertanggung jawab atas operasional dan merusak objektivitas audit kelak.
+=Memantau dan memvalidasi bahwa metodologi UAT telah diikuti, skenario pengujian mencakup fungsi bisnis secara komprehensif, dan cacat (defects) yang teridentifikasi telah didokumentasikan dan diselesaikan oleh tim proyek.
+#Benar! Peran auditor dalam UAT adalah penasihat dan pemantau independen. Auditor mengevaluasi apakah proses pengujian yang dilakukan oleh bisnis sudah cukup kuat untuk memberikan keyakinan bahwa sistem beroperasi dengan benar dan kontrol bekerja sebelum diterapkan.
+~Memutus koneksi jaringan jika ditemukan sebuah bug tingkat rendah (minor bug) saat pengujian.
+#Salah. Auditor tidak berwenang menghentikan pengujian; keputusan ada pada manajemen proyek.
+}
+
+::Domain 3 - 49::
+Dalam strategi migrasi data sistem perbankan besar, tim TI berencana menggunakan metode "Phased Implementation" (Implementasi Bertahap). Apa keunggulan utama dari pendekatan ini dibandingkan Big Bang?
+{
+~Sistem ini menjamin bahwa seluruh pengguna akan beralih ke versi baru di hari yang sama persis tanpa gangguan.
+#Salah. Itu adalah deskripsi target (yang sangat optimis) dari strategi Big Bang.
+~Biaya operasional untuk menjaga dua infrastruktur (lama dan baru) berjalan sangatlah murah.
+#Salah. Mempertahankan dua sistem pada tahap transisi biasanya menambah kompleksitas dan biaya.
+=Risiko kegagalan terisolasi (terbatas); jika modul atau wilayah baru yang diterapkan mengalami masalah, hal tersebut tidak melumpuhkan operasional sistem secara keseluruhan.
+#Benar! Dengan mengimplementasikan sistem dalam fase (misalnya: merilis modul pinjaman dulu, baru bulan depan modul tabungan, atau merilis cabang demi cabang), perusahaan meminimalkan risiko; kegagalan dapat diatasi pada area kecil sebelum menyebar ke seluruh perusahaan.
+~Metode bertahap meniadakan kebutuhan untuk melakukan pengujian UAT.
+#Salah. UAT harus tetap dilakukan secara komprehensif sebelum setiap fase diluncurkan ke produksi.
+}
+
+::Domain 3 - 50::
+Ketika terjadi insiden sistem (System Incident) berskala besar di malam hari, perbaikan mendadak harus diterapkan langsung ke dalam sistem produksi tanpa melalui proses pengujian dan persetujuan normal (Normal CAB). Berdasarkan tata kelola yang baik, kontrol kompensasi yang HARUS dilakukan setelah keadaan darurat teratasi adalah:
+{
+~Menghapus semua log transaksi malam itu untuk menyembunyikan terjadinya kegagalan dari auditor eksternal.
+#Salah. Ini adalah pelanggaran integritas data dan penipuan (fraud/cover-up).
+~Melarang staf tersebut masuk bekerja di shift malam selanjutnya.
+#Salah. Sanksi tidak mengatasi masalah tata kelola perubahan.
+=Memasukkan detail perubahan darurat tersebut ke dalam sistem manajemen insiden/perubahan, melakukan peninjauan pasca-perubahan (post-change review) secara retroaktif, dan mendokumentasikan pembaruannya.
+#Benar! Perubahan darurat (Emergency Changes) diizinkan (biasanya lewat Emergency CAB), tetapi praktik terbaik mewajibkan proses "catch-up" atau dokumentasi retroaktif setelah darurat selesai. Tim harus meninjau perbaikan tersebut untuk memastikan tidak ada dampak buruk lanjutan dan memperbarui konfigurasi baseline secara resmi.
+~Menaikkan gaji teknisi malam yang berhasil menyelamatkan sistem secara sepihak.
+#Salah. Apresiasi HR penting, tetapi bukan merupakan kontrol kompensasi TI untuk manajemen perubahan.
+}
+
+::Domain 3 - 51::
+Dalam pengendalian input aplikasi (application input controls), sebuah nilai total yang dihitung secara matematis dari field numerik yang sebenarnya tidak memiliki arti (misalnya total dari semua nomor rekening pelanggan dalam satu batch) disebut sebagai:
+{
+~Record count
+#Salah. Record count menghitung jumlah baris/rekaman, bukan total dari nilai dalam field.
+~Financial total
+#Salah. Financial total menghitung nilai moneter yang memiliki arti finansial (misal total gaji).
+=Hash total
+#Benar! Hash total adalah total matematis dari field non-finansial (seperti nomor rekening atau nomor pegawai) yang digunakan semata-mata untuk memverifikasi bahwa tidak ada data yang hilang atau berubah selama pemrosesan batch.
+~Check digit
+#Salah. Check digit digunakan untuk memvalidasi akurasi satu nomor identifikasi secara individu.
+}
+
+::Domain 3 - 52::
+Sebuah sistem aplikasi penggajian menolak input jam kerja karyawan sebanyak 120 jam dalam satu minggu karena melebihi batas yang wajar. Jenis pengendalian input apakah ini?
+{
+~Limit check
+#Salah. Limit check biasanya untuk batas nilai absolut tetap, meskipun mirip, namun dalam konteks ini lebih spesifik ke kelayakan logis.
+=Reasonableness check
+#Benar! Pengecekan kelayakan (reasonableness check) mengevaluasi apakah suatu nilai input masuk akal secara logis jika dibandingkan dengan parameter atau kriteria operasional lainnya (misal: bekerja 120 jam seminggu tidak masuk akal secara manusiawi).
+~Validity check
+#Salah. Validity check memverifikasi apakah format data sesuai (misal: huruf vs angka) atau ada di master file.
+~Existence check
+#Salah. Existence check memeriksa apakah data (seperti ID karyawan) benar-benar ada di dalam basis data.
+}
+
+::Domain 3 - 53::
+Manakah dari pengendalian pemrosesan (processing controls) berikut yang paling efektif untuk mendeteksi apabila ada transaksi yang hilang atau terlewat saat dikirim dari satu modul ke modul lain?
+{
+~Data type check
+#Salah. Pengecekan tipe data hanya memvalidasi format input.
+=Sequence check
+#Benar! Pengecekan urutan (sequence check) memverifikasi bahwa nomor kontrol transaksi atau dokumen diproses secara berurutan. Jika ada nomor yang melompat (gap), sistem akan mendeteksinya sebagai transaksi yang hilang.
+~Concurrent update control
+#Salah. Kontrol ini mencegah dua pengguna memperbarui data yang sama secara bersamaan.
+~Exception reporting
+#Salah. Laporan pengecualian adalah hasil dari deteksi, bukan mekanisme pencegahan/pendeteksian hilangnya urutan itu sendiri.
+}
+
+::Domain 3 - 54::
+Fungsi utama dari sebuah "Audit Trail" (Jejak Audit) di dalam sistem aplikasi TI adalah untuk:
+{
+~Meningkatan kecepatan pemrosesan transaksi di dalam basis data.
+#Salah. Jejak audit justru sering kali menambah beban pemrosesan (overhead).
+~Mencegah pengguna yang tidak berwenang untuk masuk ke dalam sistem.
+#Salah. Jejak audit bersifat detektif, bukan preventif (seperti password atau kontrol akses).
+=Menyediakan rekam jejak kronologis yang memungkinkan rekonstruksi, penelusuran, dan akuntabilitas dari setiap transaksi sejak diinput hingga menjadi laporan akhir.
+#Benar! Audit trail merekam "siapa melakukan apa dan kapan", sehingga memungkinkan auditor atau manajemen untuk melacak kembali transaksi dari output akhir ke input awalnya (atau sebaliknya) untuk memverifikasi keabsahan dan mendeteksi anomali.
+~Memperbaiki data yang rusak secara otomatis setelah kegagalan sistem.
+#Salah. Audit trail mencatat log, tetapi pemulihan otomatis membutuhkan sistem backup/recovery khusus.
+}
+
+::Domain 3 - 55::
+Saat mengevaluasi proses migrasi data (data migration) dari sistem warisan (legacy) ke sistem ERP baru, seorang IS Auditor harus PALING memperhatikan:
+{
+~Kecepatan jaringan (bandwidth) yang digunakan untuk mentransfer data.
+#Salah. Bandwidth adalah isu teknis sementara yang tidak berdampak permanen pada kualitas sistem ERP.
+=Kelengkapan, keakuratan, dan validitas data (data integrity) yang diekstrak dan dimuat (ETL) ke dalam sistem baru.
+#Benar! Risiko terbesar dalam migrasi adalah integritas data. Jika data yang tidak valid, duplikat, atau tidak lengkap masuk ke sistem baru tanpa divalidasi dan dibersihkan (cleansed), sistem ERP baru akan menghasilkan output yang salah secara permanen.
+~Warna dan tata letak antarmuka pengguna pada sistem yang baru.
+#Salah. UI/UX penting, tetapi bukan area risiko kritis audit yang melampaui integritas data.
+~Sertifikasi vendor yang mengembangkan sistem ERP tersebut.
+#Salah. Sertifikasi vendor dievaluasi saat fase akuisisi, bukan saat mengevaluasi proses eksekusi migrasi data.
+}
+
+::Domain 3 - 56::
+Langkah apa yang PALING PENTING dilakukan oleh manajemen sebelum memberikan persetujuan akhir untuk melakukan "Cutover" (peralihan operasi) ke sistem yang baru?
+{
+~Memecat seluruh staf TI yang mengelola sistem lama.
+#Salah. Staf sistem lama mungkin masih dibutuhkan untuk fallback atau dukungan pemeliharaan awal.
+=Memastikan bahwa ada rencana cadangan (fallback/rollback plan) yang teruji jika sistem baru mengalami kegagalan fatal saat diluncurkan.
+#Benar! Tata kelola rilis TI mensyaratkan bahwa sebelum peralihan sistem dilakukan, harus ada rencana untuk mengembalikan operasi ke sistem lama (rollback plan) guna mencegah berhentinya bisnis jika sistem baru gagal.
+~Menghancurkan seluruh server dan basis data dari sistem lama.
+#Salah. Sistem lama tidak boleh dihancurkan sampai sistem baru terbukti stabil sepenuhnya di produksi.
+~Mengubah semua kata sandi pengguna secara paksa.
+#Salah. Mengubah sandi secara massal saat cutover akan menambah kebingungan dan masalah bagi helpdesk.
+}
+
+::Domain 3 - 57::
+Dalam pelaksanaan Tinjauan Pasca-Implementasi (Post-Implementation Review / PIR), indikator utama yang dievaluasi untuk menentukan kesuksesan finansial dari proyek TI adalah:
+{
+~Jumlah baris kode (Lines of Code) yang berhasil ditulis.
+#Salah. Ini adalah metrik output teknis yang tidak merepresentasikan nilai bisnis.
+~Tingkat pemanfaatan CPU (CPU utilization) dari server baru.
+#Salah. Utilisasi CPU adalah metrik kinerja infrastruktur teknis.
+=Tercapainya Return on Investment (ROI) dan realisasi manfaat bisnis (benefits realization) sebagaimana yang diproyeksikan dalam Business Case awal.
+#Benar! PIR dilakukan untuk membandingkan hasil aktual dari sistem yang beroperasi dengan apa yang dijanjikan dalam Business Case, khususnya mengevaluasi apakah ROI tercapai dan manfaat bisnis benar-benar direalisasikan.
+~Banyaknya tiket insiden yang diselesaikan dalam minggu pertama.
+#Salah. Ini adalah metrik operasional helpdesk, bukan penentu kesuksesan finansial strategis proyek.
+}
+
+::Domain 3 - 58::
+Kapan waktu yang paling tepat bagi organisasi untuk melakukan Post-Implementation Review (PIR) pada sebuah sistem aplikasi baru?
+{
+~Satu hari setelah sistem diluncurkan (go-live).
+#Salah. Satu hari terlalu cepat; sistem masih dalam masa penstabilan dan pengguna belum terbiasa.
+~Saat fase User Acceptance Testing (UAT) sedang berlangsung.
+#Salah. PIR dilakukan *setelah* implementasi penuh, sementara UAT dilakukan sebelum implementasi.
+=Beberapa bulan setelah sistem berjalan di lingkungan produksi dan operasional telah menjadi stabil (business as usual).
+#Benar! PIR harus dilakukan setelah periode penstabilan (misalnya 3 hingga 6 bulan) agar manajemen dapat mengukur dampaknya secara akurat terhadap operasi bisnis sehari-hari dan menghitung ROI yang nyata.
+~Hanya ketika sistem tersebut akan dipensiunkan (sunset) di masa depan.
+#Salah. Menunggu hingga sistem pensiun berarti kehilangan kesempatan untuk mengevaluasi dan memperbaiki investasi proyek tersebut.
+}
+
+::Domain 3 - 59::
+Pembaruan perangkat lunak yang dilakukan untuk menambahkan fitur baru yang diminta oleh pengguna, yang bertujuan untuk meningkatkan fungsionalitas sistem secara keseluruhan, diklasifikasikan sebagai:
+{
+~Corrective maintenance
+#Salah. Ini dilakukan untuk memperbaiki bug atau error.
+~Adaptive maintenance
+#Salah. Ini dilakukan untuk menyesuaikan sistem dengan perubahan lingkungan teknis (seperti OS baru).
+=Perfective maintenance
+#Benar! Pemeliharaan perfektif (perfective maintenance) adalah modifikasi yang dilakukan pada sistem untuk menambah fitur, meningkatkan kinerja, atau menyempurnakan fungsi berdasarkan permintaan pengguna (enhancements).
+~Preventive maintenance
+#Salah. Ini dilakukan untuk mencegah kerusakan sistem di masa depan sebelum terjadi.
+}
+
+::Domain 3 - 60::
+IS Auditor menemukan bahwa pengembang (developer) secara rutin mentransfer kode yang telah mereka perbaiki langsung ke lingkungan produksi (production environment) tanpa melalui pihak ketiga. Prinsip keamanan informasi mana yang paling fatal dilanggar dalam situasi ini?
+{
+~Least Privilege (Hak Akses Minimal)
+#Salah. Meski terkait, prinsip yang paling spesifik dilanggar adalah pemisahan tugas.
+=Segregation of Duties (Pemisahan Tugas)
+#Benar! Prinsip Segregation of Duties (SoD) melarang individu yang menulis atau mengubah kode (developer) memiliki akses untuk mengimplementasikan kode tersebut ke lingkungan produksi. Pemisahan ini mencegah perubahan yang tidak terotorisasi, berbahaya, atau belum diuji.
+~Data Confidentiality (Kerahasiaan Data)
+#Salah. Kode yang dipindahkan mungkin tidak selalu membaca data rahasia, tetapi risikonya pada integritas sistem.
+~Non-repudiation (Nirsangkal)
+#Salah. Non-repudiation berkaitan dengan kemampuan membuktikan siapa yang melakukan transaksi.
+}
+
+::Domain 3 - 61::
+Pengendalian apa yang harus diperiksa oleh auditor untuk memastikan bahwa hanya versi kode perangkat lunak yang telah disetujui (authorized) yang berjalan di server produksi?
+{
+~Log dari sistem deteksi intrusi jaringan (IDS).
+#Salah. IDS memantau lalu lintas jaringan yang mencurigakan, bukan integritas versi perangkat lunak lokal.
+~Kebijakan kata sandi dari administrator basis data.
+#Salah. Kebijakan sandi tidak mengatur kontrol versi perangkat lunak.
+=Prosedur dan catatan dari pustaka manajemen konfigurasi (Configuration Management / Version Control Library).
+#Benar! Sistem kontrol versi (version control/configuration management library) adalah tempat di mana kode sumber dikunci (baselined). Auditor harus memeriksa catatan perilisannya untuk memverifikasi bahwa kode di produksi identik dengan versi final yang disetujui di pustaka tersebut.
+~Laporan pemindaian kerentanan (vulnerability scan report) bulanan.
+#Salah. Pemindaian mencari celah keamanan teknis, tidak memverifikasi kesesuaian versi rilis kode.
+}
+
+::Domain 3 - 62::
+Sebuah modul aplikasi yang baru saja diterapkan ke dalam sistem produksi menyebabkan modul lain yang sebelumnya berfungsi normal menjadi gagal beroperasi. Proses pengujian (testing) manakah yang paling mungkin diabaikan atau dilakukan dengan tidak memadai oleh tim proyek?
+{
+~Unit Testing
+#Salah. Pengujian unit hanya menguji modul baru itu sendiri secara terisolasi.
+~Stress Testing
+#Salah. Ini terkait dengan ketahanan di bawah beban tinggi, tanpa memikirkan konflik antar fungsi logika.
+=Regression Testing
+#Benar! Pengujian regresi (regression testing) dirancang secara spesifik untuk memastikan bahwa perubahan, perbaikan, atau penambahan modul baru tidak merusak fungsi yang sudah ada. Jika modul lama rusak, ini adalah tanda kegagalan atau ketiadaan regression testing.
+~White-box Testing
+#Salah. Ini adalah metode pengujian internal kode, tetapi konsep mencegah kerusakan fungsi lama adalah definisi dari pengujian regresi.
+}
+
+::Domain 3 - 63::
+"End-User Computing" (EUC) seperti penggunaan spreadsheet makro yang kompleks untuk perhitungan finansial sering kali memiliki risiko audit yang tinggi karena:
+{
+~Biasanya dibuat menggunakan bahasa pemrograman tingkat rendah yang sulit dipahami.
+#Salah. EUC justru dibuat dengan alat tingkat tinggi yang ramah pengguna (seperti Excel).
+=Sering kali tidak memiliki dokumentasi yang memadai, melewati proses pengujian formal, dan rentan terhadap kesalahan logika yang tidak terdeteksi (hidden errors).
+#Benar! Risiko terbesar dari aplikasi yang dibangun oleh pengguna akhir (EUC) adalah ketiadaan tata kelola SDLC. Spreadsheet tersebut jarang diuji oleh QA, tidak memiliki audit trail yang baik, dan rumus yang salah dapat menghasilkan kerugian finansial yang signifikan tanpa disadari.
+~Selalu membutuhkan biaya lisensi perangkat lunak yang sangat mahal.
+#Salah. Alat EUC biasanya memanfaatkan perangkat lunak yang sudah terinstal di komputer pengguna.
+~Aplikasi EUC tidak dapat dijalankan di jaringan lokal perusahaan.
+#Salah. Aplikasi EUC dapat dijalankan dan dibagikan secara lokal dengan sangat mudah (yang justru menambah risiko keamanan).
+}
+
+::Domain 3 - 64::
+Kontrol keluaran (output control) yang tepat untuk memastikan bahwa laporan kertas yang berisi data pelanggan yang sangat sensitif tidak disalahgunakan setelah masa berlakunya habis adalah dengan:
+{
+~Membuangnya ke tempat sampah daur ulang kertas di kantor.
+#Salah. Ini sangat tidak aman dan berisiko kebocoran data (dumpster diving).
+~Menyimpannya secara permanen di gudang arsip bawah tanah.
+#Salah. Menyimpan tanpa batas waktu melanggar prinsip retensi data dan menambah biaya.
+=Menerapkan prosedur pemusnahan dokumen yang aman (secure shredding) atau pembakaran laporan sesuai dengan jadwal retensi data.
+#Benar! Untuk data sensitif yang sudah tidak digunakan, kontrol pembuangan (disposal control) yang benar adalah penghancuran fisik yang tidak dapat direkonstruksi, seperti menggunakan mesin penghancur kertas silang (cross-cut shredder) melalui pihak ketiga yang bersertifikat.
+~Membagikannya kepada karyawan untuk digunakan sebagai kertas buram (scrap paper).
+#Salah. Ini adalah pelanggaran keamanan kerahasiaan data yang sangat parah.
+}
+
+::Domain 3 - 65::
+Tujuan utama dari penerapan mekanisme "Code Signing" pada perangkat lunak yang dikembangkan secara internal sebelum didistribusikan kepada karyawan adalah untuk:
+{
+~Mempercepat waktu kompilasi perangkat lunak tersebut.
+#Salah. Code signing tidak berdampak pada kecepatan kinerja kompilasi.
+~Mengenkripsi seluruh data yang diproses oleh aplikasi tersebut.
+#Salah. Code signing mengenkripsi hash dari file eksekusi, bukan mengenkripsi data yang diproses aplikasi.
+=Memberikan jaminan integritas (integrity) dan otentikasi bahwa kode tersebut benar-benar berasal dari organisasi dan belum dimodifikasi oleh pihak ketiga (seperti malware).
+#Benar! Code signing menggunakan sertifikat digital kriptografis untuk menandatangani file eksekusi. Ini memastikan kepada sistem operasi pengguna bahwa perangkat lunak tersebut otentik (asli dari developer) dan tidak ada virus yang menyisipkan kode jahat ke dalamnya sejak ditandatangani.
+~Menyembunyikan logika pemrograman internal dari pesaing bisnis.
+#Salah. Itu adalah fungsi dari teknik "Code Obfuscation" (pengaburan kode), bukan code signing.
+}
+
+::Domain 3 - 66::
+IS Auditor menemukan bahwa tidak ada lingkungan pengujian (test environment) yang terpisah; pengembang menulis dan menguji kode langsung di lingkungan produksi. Rekomendasi PALING PENTING yang harus diberikan auditor adalah:
+{
+~Pengembang harus melakukan pencadangan (backup) setiap jam agar aman.
+#Salah. Ini hanya mitigasi reaktif, bukan menyelesaikan akar masalah tata kelola lingkungan yang buruk.
+~Pengembang harus bekerja hanya pada saat di luar jam kerja (after-hours).
+#Salah. Ini tidak mengurangi risiko kerusakan data produksi, hanya memindahkan waktunya.
+=Organisasi harus segera membuat dan mengisolasi lingkungan Pengembangan (Development), Pengujian (Testing), dan Produksi (Production) secara logis maupun fisik.
+#Benar! Praktik tata kelola TI dasar mensyaratkan adanya pemisahan lingkungan. Lingkungan pengembangan dan pengujian harus sepenuhnya terisolasi dari lingkungan produksi untuk mencegah eksperimen atau bug pengujian merusak data langsung pelanggan dan operasional bisnis.
+~Pengembang harus diberikan pelatihan tentang cara mengkode dengan lebih hati-hati.
+#Salah. Pelatihan tidak dapat menggantikan kontrol teknis pemisahan lingkungan.
+}
+
+::Domain 3 - 67::
+Pada proses evaluasi aplikasi yang akan dibeli dari vendor eksternal, organisasi meminta kode sumber perangkat lunak tersebut ditempatkan di "Escrow". Perjanjian ini utamanya memitigasi risiko apa?
+{
+~Risiko bahwa perangkat lunak akan ketinggalan zaman (obsolete) dalam 5 tahun.
+#Salah. Escrow tidak menjamin pembaruan teknologi.
+=Risiko bahwa vendor pengembang perangkat lunak mengalami kebangkrutan atau gagal memenuhi kewajiban dukungan pemeliharaan (maintenance support) sesuai kontrak.
+#Benar! Escrow (penitipan kode sumber pada pihak ketiga yang netral) melindungi kelangsungan bisnis klien. Jika vendor bangkrut atau wanprestasi, klien dapat mengakses kode sumber tersebut untuk memelihara aplikasi secara mandiri atau mencari vendor lain.
+~Risiko pencurian kekayaan intelektual (intellectual property) oleh karyawan klien.
+#Salah. Perjanjian non-disclosure (NDA) yang mengatur risiko ini.
+~Risiko bahwa harga lisensi perangkat lunak akan naik tajam tahun depan.
+#Salah. Klausul pembatasan harga di kontrak komersial yang mengatur hal ini, bukan escrow.
+}
+
+::Domain 3 - 68::
+IS Auditor mengevaluasi proses "Data Cleansing" (pembersihan data) yang dilakukan sesaat sebelum tahap konversi data ke sistem ERP baru. Mengapa langkah ini sangat krusial dalam siklus implementasi?
+{
+~Untuk mengurangi biaya pembelian perangkat lunak ERP dari vendor.
+#Salah. Data cleansing tidak memengaruhi harga kontrak lisensi perangkat lunak.
+~Untuk menguji kecepatan maksimum server database baru.
+#Salah. Pengujian kecepatan adalah stress/load testing.
+=Untuk memastikan bahwa kesalahan, duplikasi, dan format data yang tidak konsisten dari sistem warisan (legacy) diperbaiki sebelum diimpor, sehingga menjaga kualitas informasi di sistem baru.
+#Benar! Data cleansing mengidentifikasi dan memperbaiki data yang korup atau duplikat di sistem lama. Tanpa langkah ini, sistem baru akan diisi oleh data sampah yang merusak keakuratan pelaporan dan efisiensi operasional organisasi (garbage in, garbage out).
+~Untuk memformat ulang seluruh hard disk server lama.
+#Salah. Ini adalah tugas sanitasi media saat membuang perangkat keras, bukan proses pembersihan data logikal.
+}
+
+::Domain 3 - 69::
+Praktik pengujian keamanan aplikasi (Application Security Testing) yang dilakukan dengan memberikan data input yang cacat, acak, atau tidak terduga secara otomatis ke dalam program untuk menemukan celah yang menyebabkan sistem crash disebut:
+{
+~Regression Testing
+#Salah. Ini menguji fungsi lama setelah ada perubahan.
+~Integration Testing
+#Salah. Ini menguji komunikasi antar modul.
+=Fuzzing (Fuzz Testing)
+#Benar! Fuzzing adalah teknik pengujian keamanan (sering digunakan dalam black-box testing) di mana sejumlah besar data input yang tidak valid atau acak dimasukkan secara otomatis ke aplikasi untuk memicu kesalahan tak terduga (seperti memory leaks atau buffer overflows) yang dapat dieksploitasi peretas.
+~White-box Testing
+#Salah. Fuzzing biasanya tidak memerlukan pengetahuan tentang struktur kode internal, sehingga masuk kategori black-box atau grey-box.
+}
+
+::Domain 3 - 70::
+Seorang auditor menemukan adanya laporan khusus bernama "Exception Report" (Laporan Pengecualian) yang dihasilkan setiap pagi oleh sistem penggajian. Laporan ini merupakan bentuk dari pengendalian aplikasi jenis:
+{
+~Preventive Control
+#Salah. Kontrol preventif mencegah error terjadi sejak awal (misal: memblokir input salah).
+~Corrective Control
+#Salah. Kontrol korektif memulihkan kondisi setelah error (misal: memulihkan dari backup).
+=Detective Control
+#Benar! Laporan pengecualian (Exception Report) adalah contoh klasik dari kontrol detektif (detective control). Sistem menyoroti anomali (misal: karyawan dengan jam lembur tidak wajar) dan melaporkannya agar dapat diinvestigasi lebih lanjut oleh pihak manajemen.
+~Directive Control
+#Salah. Kontrol direktif adalah kebijakan atau aturan yang mengarahkan perilaku (misal: SOP tertulis).
+}
+
+::Domain 3 - 71::
+Metodologi "Continuous Auditing" yang diterapkan oleh tim Audit Internal untuk memantau sistem keuangan secara real-time paling mengandalkan penggunaan teknologi apa?
+{
+~Survei dan kuesioner manual (Manual questionnaires).
+#Salah. Ini adalah metode tradisional, bukan pemantauan sistem yang berkelanjutan.
+~Wawancara berkala dengan staf akuntansi (Periodic interviews).
+#Salah. Wawancara tidak bersifat "continuous" dan teknis.
+=Computer-Assisted Audit Techniques (CAATs) atau modul analitik data otomatis yang ditanamkan dalam sistem.
+#Benar! Continuous auditing sangat bergantung pada ekstraksi dan analitik data terotomatisasi, seperti Generalized Audit Software (GAS) atau modul khusus (embedded audit modules) yang secara terus-menerus memindai data transaksi untuk mencari anomali.
+~Sistem kontrol akses fisik (Physical access control system) seperti kartu biometrik.
+#Salah. Biometrik menjaga keamanan fisik ruangan, bukan memantau data transaksi keuangan.
+}
+
+::Domain 3 - 72::
+Manajemen sedang menyusun rencana rilis untuk memperbarui aplikasi perbankan seluler. Mereka memutuskan untuk menggunakan strategi "Pilot Implementation". Keuntungan utama dari pendekatan percontohan (pilot) ini adalah:
+{
+~Implementasi diselesaikan dalam waktu yang sangat singkat untuk seluruh pengguna.
+#Salah. Pilot memakan waktu lebih lama karena harus melalui masa evaluasi sebelum rilis massal.
+~Pengguna tidak akan pernah menyadari adanya perubahan pada aplikasi mereka.
+#Salah. Pengguna di lokasi pilot pasti menyadari perubahan tersebut.
+=Organisasi dapat mengevaluasi dampak sistem baru dalam skala kecil dan terkendali sebelum mengalokasikan sumber daya untuk menerapkannya ke seluruh perusahaan.
+#Benar! Implementasi pilot menguji sistem baru pada satu departemen, wilayah, atau sekelompok kecil pengguna terpilih. Ini memungkinkan organisasi menemukan dan memperbaiki masalah operasional tanpa membahayakan bisnis secara keseluruhan.
+~Sistem baru dan sistem lama berjalan bersamaan untuk semua pengguna di seluruh negara.
+#Salah. Ini adalah deskripsi dari strategi Parallel Implementation, bukan Pilot.
+}
+
+::Domain 3 - 73::
+Sebuah temuan audit menyatakan bahwa staf pengguna (end-users) dapat memotong proses validasi input data hanya dengan menekan tombol "ESC" (Escape) pada keyboard mereka. Ini menunjukkan adanya kegagalan pada:
+{
+~Network Security Controls
+#Salah. Kegagalan ini tidak terkait dengan keamanan jaringan seperti firewall.
+~Data Encryption Controls
+#Salah. Kegagalan validasi tidak diatasi dengan mengenkripsi data yang salah.
+=Application Input Controls
+#Benar! Memastikan bahwa data yang diinput harus divalidasi dan pengguna tidak dapat mem-bypass logika bisnis aplikasi melalui pintasan keyboard (keyboard shortcuts) adalah tanggung jawab penuh dari desain Pengendalian Input Aplikasi (Application Input Controls).
+~Physical Security Controls
+#Salah. Menekan tombol keyboard bukan masalah keamanan fisik fasilitas.
+}
+
+::Domain 3 - 74::
+Salah satu keluaran utama dari tahap Analisis Kebutuhan Sistem (System Requirements Analysis) yang berfungsi sebagai dasar hukum dan teknis antara pengguna bisnis dan tim pengembang adalah:
+{
+~Source Code (Kode Sumber)
+#Salah. Kode belum ditulis pada fase analisis kebutuhan.
+~User Manual (Buku Panduan Pengguna)
+#Salah. Panduan pengguna ditulis pada tahap akhir menjelang implementasi.
+=System Requirements Specification (SRS) atau Functional Specifications Document.
+#Benar! Dokumen SRS atau Spesifikasi Fungsional merinci secara presisi apa yang harus dilakukan oleh sistem. Dokumen ini harus ditandatangani (sign-off) oleh pemilik bisnis dan menjadi acuan (baseline) wajib bagi tim pengembang untuk memulai desain dan pengkodean.
+~Feasibility Study Report (Laporan Studi Kelayakan)
+#Salah. Studi kelayakan dilakukan sebelum analisis kebutuhan mendalam, untuk memutuskan apakah proyek layak dimulai.
+}
+
+::Domain 3 - 75::
+Ketika auditor mengevaluasi dokumentasi proyek pasca-implementasi, mereka mencari dokumen "Lessons Learned". Mengapa dokumentasi ini dianggap sangat penting dalam tata kelola manajemen proyek TI?
+{
+~Sebagai alat untuk menuntut pengembang eksternal (vendor) ke pengadilan jika ada keterlambatan.
+#Salah. Dokumen ini bukan utamanya untuk instrumen hukum litigasi, melainkan untuk perbaikan internal.
+~Untuk menghitung total biaya lembur yang harus dibayarkan departemen keuangan.
+#Salah. Laporan keuangan proyek menangani hal tersebut.
+=Untuk memastikan bahwa kesalahan yang terjadi selama proyek diidentifikasi, didiskusikan, dan tidak diulangi pada inisiatif pengembangan sistem di masa depan (Continuous Improvement).
+#Benar! "Lessons learned" (pembelajaran) mengkaji apa yang berjalan dengan baik dan apa yang buruk selama siklus hidup proyek. Mendokumentasikan hal ini memastikan adanya transfer pengetahuan institusional dan mencegah organisasi mengulangi kesalahan mahal di proyek berikutnya.
+~Untuk diserahkan kepada pemerintah sebagai syarat kepatuhan hukum pajak.
+#Salah. Pelajaran manajemen proyek tidak diwajibkan oleh badan otoritas pajak.
+}
+
+::Domain 3 - 76::
+Dalam metodologi implementasi sistem, keputusan "Go/No-Go" yang dilakukan menjelang peluncuran sistem ke lingkungan produksi merupakan tanggung jawab utama dari:
+{
+~Tim Pengembang (Development Team)
+#Salah. Tim pengembang memberikan rekomendasi kesiapan teknis, namun bukan pengambil keputusan akhir.
+~IS Auditor
+#Salah. Auditor harus menjaga independensi dan tidak boleh mengambil keputusan operasional rilis sistem.
+=Sponsor Proyek atau Komite Pengarah (Steering Committee)
+#Benar! Keputusan "Go/No-Go" adalah keputusan strategis bisnis yang menilai apakah risiko peluncuran dapat diterima, dan hal ini merupakan wewenang dari sponsor proyek atau eksekutif bisnis.
+~Manajer Kualitas (QA Manager)
+#Salah. QA memberikan laporan hasil pengujian sebagai bahan pertimbangan, bukan mengambil keputusan bisnis.
+}
+
+::Domain 3 - 77::
+Sebuah tim DevOps mengimplementasikan praktik "Infrastructure as Code" (IaC) untuk mengelola konfigurasi server. Risiko tata kelola TERBESAR yang harus diidentifikasi oleh auditor dari penerapan ini adalah:
+{
+~Waktu penyediaan server menjadi terlalu cepat sehingga membingungkan pengguna.
+#Salah. Kecepatan penyediaan adalah manfaat (benefit) utama dari IaC, bukan risiko.
+~Penggunaan skrip otomatis membutuhkan lebih sedikit staf operasional.
+#Salah. Efisiensi staf adalah keuntungan efisiensi bisnis.
+=Kesalahan konfigurasi keamanan dalam templat IaC (seperti port terbuka) dapat direplikasi secara instan dan otomatis ke ratusan server produksi.
+#Benar! Karena infrastruktur dikelola melalui kode (template), satu kelemahan keamanan atau kesalahan konfigurasi di dalam template akan langsung diwariskan ke seluruh instans yang dibangun dari template tersebut.
+~IaC secara otomatis menghapus fungsi jejak audit (audit trail) pada server.
+#Salah. IaC tidak menghapus audit trail, justru versi template-nya sendiri bisa diaudit.
+}
+
+::Domain 3 - 78::
+Saat meninjau proses manajemen data uji (Test Data Management), auditor menemukan bahwa tim TI menyalin data pelanggan dari database produksi langsung ke lingkungan pengujian. Kontrol PALING KRITIS yang tampaknya diabaikan dalam skenario ini adalah:
+{
+~Pembuatan indeks (indexing) ulang pada data uji.
+#Salah. Indexing adalah masalah kinerja teknis, bukan kontrol keamanan.
+~Pencadangan (backup) data uji sebelum digunakan.
+#Salah. Data uji dapat direplikasi ulang, pencadangan bukan prioritas utama dibandingkan perlindungan privasinya.
+=Anonimisasi (Anonymization) atau penyamaran data (Data Masking) pada data sensitif sebelum dipindahkan ke lingkungan non-produksi.
+#Benar! Menggunakan data produksi asli di lingkungan pengujian sangat berisiko melanggar regulasi privasi. Data tersebut harus selalu disamarkan (masked) atau dianonimkan agar identitas pelanggan tidak terekspos ke tim pengembang atau penguji.
+~Enkripsi data pada saat istirahat (Data at Rest) di server produksi.
+#Salah. Meskipun enkripsi penting, menyalin data sensitif secara utuh ke lingkungan tes tetap melanggar prinsip "need-to-know" meskipun dienkripsi.
+}
+
+::Domain 3 - 79::
+Dalam lingkungan Continuous Integration/Continuous Deployment (CI/CD), mekanisme kontrol apa yang PALING efektif untuk memastikan bahwa pengembang tidak dapat menyetujui (approve) penggabungan kode (code merge) yang mereka tulis sendiri?
+{
+~Menggunakan kata sandi yang kompleks untuk akun repositori.
+#Salah. Kata sandi kompleks mencegah akses pihak luar, tetapi tidak menegakkan pemisahan tugas internal.
+~Melakukan tinjauan manual (manual review) oleh manajer seminggu sekali.
+#Salah. Tinjauan retrospektif mingguan melanggar prinsip kecepatan CI/CD dan merupakan kontrol detektif yang lambat.
+=Menerapkan aturan perlindungan cabang (Branch Protection Rules) di repositori yang mewajibkan minimal satu persetujuan dari rekan sejawat (Peer Review/Approval) sebelum kode dapat digabungkan.
+#Benar! Kontrol pencegahan otomatis (automated preventive control) seperti mewajibkan "pull request" disetujui oleh pengembang lain di dalam alat version control adalah cara CI/CD menegakkan Segregation of Duties (SoD).
+~Mengizinkan akses repositori hanya pada jam kerja resmi.
+#Salah. Membatasi jam tidak mencegah developer memvalidasi kode mereka sendiri di jam tersebut.
+}
+
+::Domain 3 - 80::
+Selama proses akuisisi perangkat lunak komersial (COTS), vendor memberikan jaminan bahwa perangkat lunak bebas dari pintu belakang (backdoor) yang sengaja ditanam. Apa metode evaluasi TERBAIK yang dapat dilakukan klien untuk memverifikasi klaim ini secara independen tanpa melanggar hak cipta vendor?
+{
+~Meminta vendor menyerahkan seluruh kode sumber untuk ditinjau secara manual oleh tim internal.
+#Salah. Vendor biasanya tidak akan menyerahkan kode sumber properti intelektual mereka.
+~Melakukan wawancara teknis yang mendalam dengan pemrogram utama vendor.
+#Salah. Wawancara tidak memberikan jaminan objektif (bukti teknis).
+=Meminta dan meninjau hasil pemindaian kerentanan (vulnerability scan) pihak ketiga yang independen atau laporan sertifikasi keamanan perangkat lunak dari vendor.
+#Benar! Cara paling praktis dan objektif untuk memverifikasi keamanan produk COTS tanpa memiliki kode sumber adalah dengan meminta hasil audit keamanan (seperti Veracode scan, laporan SOC 2, atau sertifikasi keamanan eksternal independen).
+~Memonitor lalu lintas jaringan sistem operasi server tempat perangkat lunak itu diinstal.
+#Salah. Memonitor lalu lintas jaringan hanya mendeteksi perilaku aneh setelah perangkat lunak aktif di lingkungan, ini langkah reaktif.
+}
+
+::Domain 3 - 81::
+Sebuah modul baru ditambahkan ke dalam aplikasi ERP untuk mengotomatiskan pembayaran pajak. Sebelum modul ini disetujui, manajemen meminta agar sistem diuji keakuratannya secara spesifik oleh tim akuntansi internal dan auditor kepatuhan. Aktivitas ini disebut sebagai:
+{
+~Certification (Sertifikasi)
+#Salah. Sertifikasi adalah proses penilaian teknis oleh ahli keamanan/TI bahwa sistem memenuhi standar spesifikasi teknis dan keamanan.
+=Accreditation (Akreditasi)
+#Benar! Akreditasi (atau otorisasi operasi) adalah deklarasi resmi dari manajemen/pemilik bisnis bahwa mereka menerima risiko yang tersisa dan menyetujui peluncuran sistem setelah mengevaluasi hasil sertifikasi dan pengujian bisnis.
+~Validation (Validasi)
+#Salah. Validasi memastikan perangkat lunak memenuhi kebutuhan yang dimaksud, yang merupakan bagian dari proses sebelum akreditasi.
+~Fuzzing
+#Salah. Fuzzing adalah teknik pengujian keamanan aplikasi (stress/random input).
+}
+
+::Domain 3 - 82::
+Dalam praktik manajemen siklus hidup aplikasi (Application Lifecycle Management), penggunaan komponen "Open Source" pihak ketiga (Third-party libraries) membawa risiko khusus. Kontrol detektif mana yang paling tepat untuk mengelola risiko ini secara berkelanjutan?
+{
+~Melarang sepenuhnya penggunaan semua pustaka open source di perusahaan.
+#Salah. Ini tidak praktis secara bisnis karena open source sangat mempercepat pengembangan dan inovasi.
+~Menyembunyikan informasi penggunaan komponen pihak ketiga di dalam dokumentasi arsitektur.
+#Salah. Menyembunyikan komponen justru merusak transparansi dan tata kelola keamanan.
+=Mengintegrasikan alat Analisis Komposisi Perangkat Lunak (Software Composition Analysis / SCA) ke dalam alur (pipeline) pengkodean untuk melacak inventaris dan memindai kerentanan yang diketahui dari pustaka eksternal tersebut.
+#Benar! Alat SCA digunakan untuk mendeteksi pustaka perangkat lunak pihak ketiga yang digunakan, memverifikasi lisensinya (menghindari risiko hukum IP), dan memeriksa kerentanan (CVEs) dari pustaka tersebut secara otomatis.
+~Mengompilasi ulang pustaka tersebut setiap hari menggunakan kompiler yang berbeda.
+#Salah. Mengompilasi ulang tidak akan menghilangkan kerentanan logika yang ada di dalam pustaka tersebut.
+}
+
+::Domain 3 - 83::
+Tim proyek menginformasikan bahwa fase konversi data akan dilaksanakan selama akhir pekan panjang. Sebagai auditor TI, apa area tinjauan PALING PENTING sebelum proses konversi dimulai?
+{
+~Konfigurasi warna antarmuka pada layar aplikasi yang baru.
+#Salah. Antarmuka pengguna tidak relevan dengan proses teknis konversi data.
+~Tersedianya makanan dan minuman logistik bagi tim TI yang lembur.
+#Salah. Logistik operasional bukanlah fokus risiko audit TI.
+=Rencana mundur (Fallback/Rollback Plan) yang divalidasi dan pencadangan (backup) penuh dari data sistem lama yang belum dimodifikasi.
+#Benar! Sebelum memigrasi/mengonversi data ke sistem baru, organisasi harus memiliki backup data lama yang sempurna dan prosedur fallback yang teruji agar jika konversi gagal total, bisnis dapat segera kembali ke operasi sistem lama.
+~Pemberian bonus akhir tahun untuk manajer proyek.
+#Salah. Evaluasi finansial insentif tidak terkait dengan validitas konversi data.
+}
+
+::Domain 3 - 84::
+Setelah penerapan sistem baru, tim dukungan (Helpdesk) melaporkan lonjakan tiket insiden yang luar biasa tinggi yang disebabkan oleh pengguna yang tidak tahu cara menjalankan fitur sistem. Kegagalan utama dalam proyek ini kemungkinan besar terjadi pada tahap:
+{
+~Pengujian Unit (Unit Testing).
+#Salah. Jika pengguna tidak tahu cara menggunakan, itu adalah masalah pengetahuan/pelatihan, bukan masalah unit kode berfungsi atau tidak.
+~Analisis Kelayakan Teknis (Technical Feasibility).
+#Salah. Sistem sudah berhasil diterapkan secara teknis, jadi kelayakan teknis tidak bermasalah.
+=Pelatihan Pengguna Akhir (End-User Training) dan Manajemen Perubahan Organisasi (Organizational Change Management).
+#Benar! Lonjakan masalah "cara menggunakan" (how-to) pasca-peluncuran merupakan indikator kuat bahwa pelatihan untuk pengguna akhir tidak memadai, atau persiapan perubahan budaya organisasi (Change Management) tidak dilakukan dengan baik.
+~Penyiapan Situs Pemulihan Bencana (DRP Site).
+#Salah. DRP digunakan untuk gangguan infrastruktur, bukan masalah operasional sehari-hari pengguna.
+}
+
+::Domain 3 - 85::
+Organisasi menggunakan arsitektur "Microservices" untuk mengembangkan platform digital terbarunya. Salah satu tantangan audit keamanan TERBESAR yang unik untuk arsitektur ini dibandingkan aplikasi monolitik tradisional adalah:
+{
+~Microservices tidak dapat menggunakan database relasional sama sekali.
+#Salah. Microservices dapat dan sering menggunakan database relasional untuk komponen tertentu.
+~Pembaruan sistem monolitik jauh lebih cepat dibandingkan microservices.
+#Salah. Microservices justru dirancang agar bisa diperbarui secara independen dan lebih cepat.
+=Peningkatan drastis dalam lalu lintas komunikasi antar-layanan (inter-service traffic) melalui jaringan (API), yang memperluas permukaan serangan (attack surface) dan membutuhkan kontrol otentikasi serta enkripsi yang sangat rumit di dalam kluster.
+#Benar! Dalam microservices, aplikasi dipecah menjadi puluhan layanan kecil yang saling berkomunikasi via jaringan (API). Hal ini mengubah komunikasi internal menjadi komunikasi jaringan, memaksa penerapan keamanan koneksi (Zero Trust, mTLS) yang jauh lebih kompleks untuk diaudit.
+~Setiap layanan microservices harus ditulis dengan bahasa pemrograman yang sama persis.
+#Salah. Microservices memungkinkan polyglot programming (berbagai bahasa pemrograman).
+}
+
+::Domain 3 - 86::
+IS Auditor mengevaluasi mekanisme otorisasi yang diterapkan pada API (Application Programming Interface) yang mengekspos data pelanggan ke aplikasi mitra eksternal. Kontrol keamanan desain TERBAIK yang harus digunakan untuk mengamankan pertukaran data ini adalah:
+{
+~Menggunakan kata sandi tunggal yang disandikan (hardcoded) di dalam kode aplikasi mitra.
+#Salah. Hardcoded password sangat berbahaya dan melanggar prinsip tata kelola aman.
+~Mengandalkan pemfilteran alamat IP lokal saja.
+#Salah. Filter IP tidak cukup kuat untuk API publik; IP bisa dipalsukan (spoofed) atau berubah.
+=Mengimplementasikan standar otorisasi token modern seperti OAuth 2.0 atau JSON Web Tokens (JWT) dengan masa kedaluwarsa yang singkat.
+#Benar! Praktik standar industri terbaik untuk mengamankan pertukaran data API dengan pihak ketiga adalah menggunakan delegasi otorisasi berbasis token (seperti OAuth), yang menyediakan akses terbatas (scope) dan dapat dicabut tanpa membagikan kredensial sandi asli pengguna.
+~Mematikan API selama akhir pekan untuk meminimalkan serangan.
+#Salah. Mematikan layanan mengorbankan ketersediaan (availability) dan mengganggu fungsi bisnis.
+}
+
+::Domain 3 - 87::
+Sebuah proses persetujuan kredit otomatis diprogram untuk menolak semua aplikasi dari pelanggan yang usianya di bawah 21 tahun. Kontrol yang mencegah input usia 18 tahun untuk dapat diproses lebih lanjut disebut:
+{
+~Sequence Check
+#Salah. Pengecekan urutan untuk memverifikasi dokumen tidak ada yang hilang.
+~Completeness Check
+#Salah. Pengecekan kelengkapan memastikan form sudah diisi semua.
+=Limit Check / Logical Edit Check
+#Benar! Limit check memvalidasi bahwa nilai input tidak melampaui atau berada di bawah batas tertentu (dalam hal ini, batas minimal usia 21 tahun) sesuai dengan aturan logika bisnis.
+~Key Verification
+#Salah. Key verification umumnya melibatkan entri ganda (diketik oleh dua orang berbeda) untuk memastikan kecocokan.
+}
+
+::Domain 3 - 88::
+Tahap akhir dari Siklus Hidup Sistem (System Development Life Cycle) yang sering kali diabaikan oleh organisasi namun memiliki risiko keamanan data dan kepatuhan hukum yang sangat tinggi adalah:
+{
+~Requirement Analysis (Analisis Kebutuhan)
+#Salah. Ini adalah tahap awal, bukan akhir.
+~User Acceptance Testing (Pengujian Penerimaan Pengguna)
+#Salah. Ini adalah tahap sebelum implementasi.
+=System Retirement / Disposal (Pensiun/Pembuangan Sistem)
+#Benar! Fase pensiun sistem sangat krusial. Jika organisasi mematikan sistem lama tanpa mengekstrak log audit yang dipersyaratkan hukum, tidak memigrasikan arsip historis dengan benar, atau tidak menghancurkan data di dalam hard disk (media sanitization), mereka menghadapi risiko kepatuhan hukum yang besar.
+~Post-Implementation Review
+#Salah. PIR dilakukan setelah sistem baru diluncurkan, bukan di tahap akhir masa pakai (pensiun) sebuah sistem.
+}
+
+::Domain 3 - 89::
+Dalam pengembangan berbasis "End-User Computing" (EUC) yang kompleks, auditor menyarankan penerapan alat "Version Control" (Kontrol Versi) untuk file spreadsheet tersebut. Alasan utama dari rekomendasi ini adalah:
+{
+~Untuk memastikan spreadsheet dapat dijalankan di semua sistem operasi.
+#Salah. Kontrol versi tidak menjamin kompatibilitas OS.
+~Untuk secara otomatis memperbaiki rumus yang salah ketik (typo).
+#Salah. Kontrol versi melacak perubahan, bukan memvalidasi rumus secara otomatis.
+=Untuk memelihara jejak audit historis atas siapa yang memodifikasi makro atau logika formula, serta memungkinkan pemulihan (rollback) ke keadaan stabil yang diketahui jika terjadi kesalahan komputasi yang merusak.
+#Benar! Penggunaan alat Version Control pada EUC (seperti file Excel yang penting) memitigasi risiko terbesar spreadsheet: perubahan rumus yang tidak disengaja oleh pengguna. Ini memberikan audit trail dan kemampuan rollback yang andal.
+~Untuk mengurangi ukuran file spreadsheet (kompresi) agar lebih cepat dibuka.
+#Salah. Sistem kontrol versi sering kali menambah jejak penyimpanan karena menyimpan riwayat komit.
+}
+
+::Domain 3 - 90::
+Praktik "Shadow IT" sering kali muncul karena pengguna merasa proses akuisisi melalui departemen TI terlalu lambat. Pendekatan audit tata kelola yang TERBAIK untuk menangani hal ini bukanlah pelarangan mutlak, melainkan:
+{
+~Mewajibkan pengguna membayar sendiri layanan eksternal tersebut dari gaji mereka.
+#Salah. Pendekatan hukuman tidak menyelesaikan kebutuhan bisnis organisasi.
+~Mengabaikan keberadaannya karena mereka menggunakan anggaran departemen mereka sendiri.
+#Salah. Mengabaikannya berarti menerima risiko keamanan tanpa tata kelola.
+=Menetapkan kerangka kerja "Bawa Perangkat/Aplikasi Anda Sendiri" (BYOA/BYOD) yang mengatur standar keamanan minimum dan proses persetujuan jalur cepat (fast-track approval) agar inovasi bisnis tetap aman terkendali.
+#Benar! Praktik terbaik menghadapi Shadow IT adalah menyediakan tata kelola yang gesit (agile governance). TI membuat proses persetujuan dan klasifikasi risiko yang cepat (fast-track) sehingga bisnis dapat berinovasi menggunakan alat pilihan mereka secara legal dan aman dalam payung standar perusahaan.
+~Memutus koneksi internet seluruh kantor agar layanan cloud tidak dapat diakses.
+#Salah. Ini secara langsung melumpuhkan operasi bisnis dan sangat tidak profesional.
+}
+
+::Domain 3 - 91::
+Metode mana yang memberikan jaminan (assurance) PALING KUAT kepada manajemen bahwa data telah berhasil dikonversi secara akurat dan lengkap ke dalam sistem baru?
+{
+~Memverifikasi bahwa jumlah rekaman (record counts) di sistem baru sama persis dengan sistem lama.
+#Salah. Record count bisa sama, tapi isinya (field-nya) mungkin korup. Ini hanya pengecekan dasar.
+~Mengumpulkan umpan balik pengguna setelah seminggu menggunakan sistem baru.
+#Salah. Umpan balik adalah evaluasi subyektif fungsionalitas, bukan bukti audit yang solid atas integritas basis data.
+=Melakukan perbandingan dan rekonsiliasi paralel secara terperinci antara nilai total keuangan (hash/financial totals) dan sampel rekaman acak secara field-by-field dari sistem lama ke sistem baru.
+#Benar! Rekonsiliasi mendalam menggunakan financial/hash totals dipadukan dengan pengambilan sampel dan perbandingan data satu per satu (field-mapping verification) adalah metode terkuat untuk membuktikan secara matematis bahwa migrasi terjadi tanpa kehilangan integritas.
+~Melakukan pemindaian anti-virus pada basis data sistem baru.
+#Salah. Pemindaian virus memeriksa malware, bukan integritas logika konversi data.
+}
+
+::Domain 3 - 92::
+Manakah dari proses SDLC berikut ini yang sangat diuntungkan dari penerapan metodologi "Automated QA Testing" (Pengujian QA Otomatis) di malam hari (nightly builds)?
+{
+~Persetujuan Business Case
+#Salah. Business case adalah dokumen konseptual yang disetujui manusia.
+~User Acceptance Testing (UAT)
+#Salah. UAT utamanya membutuhkan validasi manual/visual oleh pengguna manusia.
+=Regression Testing (Pengujian Regresi)
+#Benar! Pengujian regresi membutuhkan ratusan atau ribuan tes ulang (re-testing) pada kode lama setiap ada perubahan kecil. Karena sifatnya yang berulang dan masif, ini sangat ideal dan efisien dijalankan melalui alat pengujian otomatis saat tidak ada aktivitas pengembangan (nightly builds).
+~Disaster Recovery Simulation
+#Salah. Simulasi DRP biasanya dikoordinasikan antar staf dan bukan merupakan tahap siklus SDLC harian.
+}
+
+::Domain 3 - 93::
+Saat meninjau dokumentasi rancangan sistem (System Design), seorang IS Auditor memeriksa "Entity-Relationship Diagram" (ERD). Tujuan utama auditor meninjau ERD ini adalah untuk memverifikasi:
+{
+~Struktur logis dari arsitektur jaringan yang menghubungkan server dan router.
+#Salah. Ini adalah Network Topology Diagram.
+~Aliran dokumen fisik antar berbagai departemen di perusahaan.
+#Salah. Ini adalah Flowchart atau Data Flow Diagram (DFD).
+=Struktur dan hubungan logis antar elemen data di dalam basis data untuk memastikan efisiensi penyimpanan dan kemampuan menjaga integritas referensial (referential integrity).
+#Benar! ERD digunakan untuk memodelkan skema basis data relasional. Auditor memeriksanya untuk memastikan bahwa desain tabel dinormalisasi dengan baik, hubungan kardinalitas jelas, dan tidak ada desain yang memicu korupsi data.
+~Sistem persetujuan berjenjang (workflow) yang digunakan untuk menyetujui anggaran.
+#Salah. Workflow digambarkan melalui Activity Diagram atau Process Flowchart.
+}
+
+::Domain 3 - 94::
+Sebuah modul pembaruan harga barang diprogram untuk memproses ratusan pembaruan dari file teks yang diunggah secara batch. Jika salah satu baris harga barang mengandung huruf (bukan angka), program tersebut secara otomatis membuang baris yang salah ke sebuah file "Error Log" dan melanjutkan pemrosesan baris berikutnya tanpa henti. Desain penanganan kesalahan (error handling) ini:
+{
+~Buruk, karena program harus langsung berhenti (crash) dan membatalkan keseluruhan proses (rollback).
+#Salah. Menghentikan proses keseluruhan (menggagalkan ribuan transaksi valid) hanya karena satu format salah sangat tidak efisien untuk proses batch harian (kecuali ini adalah transaksi finansial berimbang yang sangat kritis).
+~Buruk, karena program harus memperbaiki huruf tersebut menjadi angka nol secara otomatis.
+#Salah. Membaksa angka menjadi nol dapat mengubah harga barang menjadi tidak bernilai (merusak integritas data).
+=Baik, karena program memiliki toleransi kesalahan (fault-tolerant design) untuk mempertahankan ketersediaan proses utama, sekaligus memisahkan pengecualian ke dalam log untuk ditinjau manual oleh staf (detective control).
+#Benar! Menyisihkan (reject) entri yang cacat ke file suspensi/error log sambil melanjutkan memproses entri valid yang tersisa adalah praktik "Robust Error Handling" terbaik untuk pemrosesan batch, menjaga ketersediaan layanan sekaligus mencegah data kotor.
+~Baik, selama program secara otomatis menghapus file error log di akhir hari kerja.
+#Salah. Error log harus dipertahankan untuk penyelidikan dan perbaikan manual (reconciliation).
+}
+
+::Domain 3 - 95::
+Dalam tahap "Pengembangan" (Development), praktik menulis kode program yang dilakukan secara berpasangan pada satu komputer yang sama oleh dua orang pengembang dikenal dengan istilah:
+{
+~Agile Scrum
+#Salah. Scrum adalah kerangka kerja manajemen proyek iteratif.
+~Code Obfuscation
+#Salah. Ini adalah teknik menyembunyikan logika dari mata manusia atau decompiler.
+=Pair Programming
+#Benar! Pair Programming adalah teknik pengembangan dari metodologi Extreme Programming (XP) di mana dua programmer bekerja bersama di satu stasiun kerja; satu menulis kode (driver) dan satu meninjau setiap baris saat diketik (navigator/observer), yang bertindak sebagai continuous real-time code review.
+~Rapid Application Development (RAD)
+#Salah. RAD berfokus pada kecepatan dan pembuatan prototipe, bukan pengkodean berpasangan secara spesifik.
+}
+
+::Domain 3 - 96::
+Apa kegunaan utama dari lingkungan pengujian (Staging Environment) sebelum sebuah aplikasi perangkat lunak didorong (deployed) secara final ke lingkungan produksi?
+{
+~Menyediakan tempat berlatih bagi pengembang untuk mempelajari bahasa pemrograman baru.
+#Salah. Latihan dapat dilakukan di lingkungan Development atau lokal (Sandbox).
+~Menjadi server cadangan yang siap digunakan (Hot Site) jika server produksi gagal.
+#Salah. Lingkungan Staging tidak dioptimalkan atau dikonfigurasi sebagai infrastruktur Disaster Recovery (DR).
+=Mensimulasikan infrastruktur, arsitektur data, dan konfigurasi yang sama persis (identik) dengan lingkungan produksi untuk melakukan tes regresi, beban, atau penerimaan pengguna akhir terakhir tanpa membahayakan data produksi.
+#Benar! Staging environment berfungsi sebagai "gladi resik" (dress rehearsal). Konfigurasinya dibuat semirip mungkin dengan produksi untuk memastikan tidak ada kejutan konfigurasi atau cacat performa tersembunyi saat sistem akhirnya diaktifkan (go-live).
+~Melakukan enkripsi file sumber sebelum perangkat lunak tersebut dikompilasi.
+#Salah. Enkripsi/Obfuscation kode dapat dilakukan di CI/CD pipeline, bukan fungsi unik lingkungan staging.
+}
+
+::Domain 3 - 97::
+Manakah dari elemen berikut yang TIDAK dikerjakan selama tahapan "Requirements Elicitation" (Pengumpulan Persyaratan Kebutuhan) di fase awal proyek SDLC?
+{
+~Mewawancarai pengguna bisnis dan pemangku kepentingan mengenai fungsionalitas yang mereka inginkan.
+#Salah. Ini adalah aktivitas inti dari requirements elicitation.
+~Meninjau dokumentasi alur kerja (workflow) dari sistem yang saat ini beroperasi.
+#Salah. Ini merupakan metode identifikasi kebutuhan sistem.
+=Membuat rancangan tabel basis data (database schema) dan menetapkan indeks pencarian.
+#Benar! Pembuatan struktur tabel dan indeks adalah aktivitas desain teknis yang dilakukan pada fase "System Design" (Desain Sistem), BUKAN pada fase awal analisis pengumpulan persyaratan (Requirements Gathering).
+~Mengidentifikasi kendala regulasi industri (regulatory constraints) yang harus dipatuhi sistem.
+#Salah. Mengidentifikasi kendala regulasi adalah penentuan Non-Functional Requirements.
+}
+
+::Domain 3 - 98::
+Sebuah tim pengembang memutuskan untuk menggunakan kerangka kerja (framework) antarmuka web yang diunduh dari internet secara gratis. IS Auditor menyadari bahwa kerangka kerja tersebut didistribusikan di bawah Lisensi "GPL (General Public License)". Apa risiko kepatuhan (compliance risk) UTAMA dari penggunaan komponen ini pada perangkat lunak komersial perusahaan?
+{
+~Perusahaan akan dituntut untuk membayar denda miliaran rupiah seketika.
+#Salah. GPL adalah lisensi gratis, tidak ada tagihan biaya awal.
+~Perangkat lunak perusahaan akan rentan terinfeksi virus yang dibuat oleh pencipta GPL.
+#Salah. Ini bukan risiko lisensi, melainkan risiko keamanan (malware).
+=GPL bersifat "copyleft" yang sangat ketat; setiap perangkat lunak turunan yang memodifikasi atau mendistribusikan komponen tersebut mungkin diwajibkan untuk mempublikasikan seluruh kode sumber komersial mereka secara terbuka (open source).
+#Benar! Lisensi kuat seperti GNU GPL bersifat "viral". Jika perusahaan mengintegrasikannya ke dalam produk milik mereka (proprietary) dan mendistribusikannya, hukum kekayaan intelektual (lisensi open source) dapat memaksa organisasi tersebut untuk merilis seluruh kode sumber mereka kepada publik, yang menghancurkan rahasia dagang.
+~GPL melarang penggunaannya oleh organisasi yang berorientasi pada laba (for-profit).
+#Salah. GPL mengizinkan penggunaan komersial, asalkan mematuhi syarat "copyleft" (keterbukaan kode).
+}
+
+::Domain 3 - 99::
+IS Auditor memeriksa laporan "Defect Tracking" (Pelacakan Cacat/Bug) selama fase UAT sistem perbankan. Auditor melihat bahwa terdapat 15 bug berstatus "Critical" dan 45 "High", namun Manajer Proyek memutuskan untuk merilis sistem ke produksi akhir pekan ini karena desakan batas waktu (deadline). Tindakan yang paling tepat oleh Auditor adalah:
+{
+~Mengganti status bug tersebut dari "Critical" menjadi "Low" agar proyek dapat dilanjutkan tanpa hambatan administrasi.
+#Salah. Ini melanggar integritas profesional, menyembunyikan risiko fatal.
+~Menghapus basis data cacat (defect database) karena tidak relevan setelah proyek rilis.
+#Salah. Database cacat adalah bukti audit yang harus dipertahankan.
+=Mengkomunikasikan secara resmi (eskalasi) risiko yang belum dimitigasi ini kepada Sponsor Proyek/Dewan Eksekutif, memastikan bahwa peluncuran dengan cacat kritis ini adalah keputusan bisnis (risk acceptance) yang disadari dan disetujui di level tertinggi.
+#Benar! Auditor tidak memiliki otoritas operasional untuk menghentikan peluncuran (go-live). Namun, auditor wajib memastikan tata kelola berjalan: manajemen senior/sponsor proyek harus menyetujui penerimaan risiko (risk acceptance) secara sadar atas peluncuran dengan cacat (defects) sistem yang kritis tersebut.
+~Menelepon vendor keamanan eksternal untuk memperbaiki kode tersebut di akhir pekan.
+#Salah. Auditor tidak berhak mengontrak pihak ketiga untuk menulis atau memperbaiki kode program.
+}
+
+::Domain 3 - 100::
+"Scope Creep" merupakan ancaman umum yang sering menyebabkan proyek TI melebihi anggaran (over budget) dan batas waktu (behind schedule). Tata kelola apa yang merupakan kontrol paling efektif untuk mencegah atau mengelola scope creep?
+{
+~Penerapan denda penalti (penalties) bagi pengembang (developer) yang telat bekerja.
+#Salah. Denda kepada staf operasional tidak menyelesaikan masalah kebutuhan yang terus bertambah dari bisnis.
+~Pelaksanaan pengujian penetrasi (penetration test) di awal fase.
+#Salah. Pen test adalah kontrol teknis keamanan, tidak ada kaitannya dengan ruang lingkup proyek.
+=Prosedur Manajemen Perubahan Proyek (Project Change Control) yang formal yang mengharuskan setiap penambahan fitur dinilai dampaknya terhadap jadwal dan biaya, lalu disetujui oleh Change Control Board atau Sponsor.
+#Benar! Scope creep terjadi ketika persyaratan baru ditambahkan tanpa evaluasi. Kontrol yang tepat adalah memberlakukan proses perubahan formal; jika bisnis meminta tambahan fitur, manajer proyek menilai dampak biaya/waktu (impact analysis) dan meminta persetujuan resmi (CCB) sebelum diimplementasikan.
+~Mengadopsi pendekatan Big Bang Implementation.
+#Salah. Big Bang adalah strategi peluncuran di akhir, bukan manajemen ruang lingkup di tengah siklus pengembangan.
+}

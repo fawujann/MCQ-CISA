@@ -1,0 +1,1302 @@
+// Domain 1: Information System Auditing Process
+// Tipe Soal: Pilihan Ganda (MCQ) dengan Taksonomi Bloom (Mengingat hingga Menganalisis)
+
+::Domain 1 - 1::
+Manakah dari berikut ini yang tujuan utamanya adalah untuk menetapkan standar yang wajib dipatuhi terkait dengan tanggung jawab profesional, peran, serta perilaku dan pelaporan dari seorang IS auditor?
+{
+=IT Assurance Framework (ITAF)
+#Benar! ITAF adalah model referensi komprehensif yang menetapkan standar mandatory untuk peran, tanggung jawab, pengetahuan, keterampilan, serta pelaporan IS auditor.
+~ISACA Code of Professional Ethics
+#Salah. Code of Ethics memandu perilaku profesional dan personal, namun standar pelaksanaan audit secara spesifik diatur dalam kerangka seperti ITAF.
+~Audit Charter
+#Salah. Audit charter memberikan mandat dan otoritas kepada fungsi audit internal, bukan menetapkan standar kerangka kerja global.
+~Control Self-Assessment (CSA)
+#Salah. CSA adalah metode penilaian kontrol oleh manajemen, bukan sebuah kerangka standar audit.
+}
+
+::Domain 1 - 2::
+Apa fungsi utama dari sebuah Audit Charter dalam suatu organisasi?
+{
+~Untuk menentukan jadwal audit tahunan.
+#Salah. Jadwal audit tahunan ditentukan dalam audit plan, bukan di audit charter.
+~Untuk menjelaskan batasan dan tujuan audit pada suatu proyek tertentu.
+#Salah. Dokumen yang berfokus pada proyek audit tertentu biasanya disebut engagement letter atau project scope.
+=Untuk mendelegasikan otoritas, mendefinisikan tanggung jawab, serta menetapkan akuntabilitas dari fungsi IS audit.
+#Benar! Audit charter adalah dokumen menyeluruh yang mendefinisikan tanggung jawab, otoritas, dan akuntabilitas fungsi audit serta disetujui oleh dewan direksi/komite audit.
+~Untuk menilai tingkat kematangan pengendalian internal.
+#Salah. Penilaian kematangan merupakan aktivitas audit/assessment, bukan fungsi dari dokumen audit charter.
+}
+
+::Domain 1 - 3::
+Dalam pelaksanaan audit sistem informasi, jika seorang IS auditor menemukan celah keamanan yang material namun hal tersebut berada di luar ruang lingkup (scope) audit yang sedang berjalan, tindakan apa yang PALING tepat untuk dilakukan?
+{
+~Mengabaikan temuan tersebut karena tidak termasuk dalam ruang lingkup audit.
+#Salah. IS auditor tidak boleh mengabaikan kelemahan kontrol yang signifikan meskipun di luar scope.
+~Segera melakukan pengujian mendalam (substantive testing) pada celah tersebut sebelum melanjutkan audit.
+#Salah. Melakukan audit mendalam di luar scope dapat mengganggu jadwal dan sumber daya tanpa persetujuan.
+=Mendokumentasikan temuan tersebut, mengomunikasikannya kepada manajemen, dan merekomendasikan adanya peninjauan/audit terpisah.
+#Benar! Auditor harus melaporkan kelemahan material yang ditemukan dan merekomendasikan audit atau review tambahan untuk area tersebut.
+~Merevisi audit charter agar mencakup area yang bermasalah.
+#Salah. Audit charter adalah dokumen jangka panjang, tidak direvisi hanya untuk menyesuaikan dengan temuan tunggal.
+}
+
+::Domain 1 - 4::
+Manakah dari pernyataan berikut yang merupakan prinsip utama dari ISACA Code of Professional Ethics?
+{
+~Seorang auditor dilarang menggunakan hasil pekerjaan auditor ahli lainnya.
+#Salah. IS auditor diperbolehkan menggunakan layanan ahli lain (outsourcing/expert) jika kompetensinya sesuai.
+=Seorang auditor hanya boleh melakukan kegiatan yang dapat diselesaikannya dengan ekspektasi wajar sesuai dengan keterampilan, pengetahuan, dan kompetensinya.
+#Benar! Code of Professional Ethics menyatakan bahwa anggota/kandidat harus menjaga kompetensi dan hanya mengambil tugas yang sesuai dengan kemampuan mereka.
+~Seorang auditor harus melaporkan semua temuan audit secara langsung kepada badan regulasi pemerintah terkait.
+#Salah. Pelaporan dilakukan kepada pihak manajemen atau komite audit yang berwenang, kecuali jika diwajibkan secara spesifik oleh hukum.
+~Seorang auditor tidak wajib menjaga kerahasiaan jika temuan tersebut berpotensi merugikan reputasi organisasi.
+#Salah. Menjaga privasi dan kerahasiaan informasi adalah salah satu pilar etika, kecuali jika diwajibkan oleh otoritas hukum untuk diungkapkan.
+}
+
+::Domain 1 - 5::
+Manfaat UTAMA dari implementasi program Control Self-Assessment (CSA) di sebuah organisasi adalah:
+{
+~Mengurangi biaya audit eksternal secara keseluruhan.
+#Salah. Pengurangan biaya bukanlah manfaat utama dari CSA.
+~Menggantikan peran fungsi internal audit dengan tim manajemen operasional.
+#Salah. CSA tidak dirancang untuk menggantikan peran internal audit, melainkan untuk melengkapinya.
+=Meningkatkan kesadaran manajemen akan pentingnya internal control serta memperkuat rasa kepemilikan (ownership) terhadap control tersebut.
+#Benar! Manfaat kunci dari CSA adalah agar manajer bisnis menjadi lebih sadar dan merasa memiliki tanggung jawab terhadap pengendalian internal dalam lingkungan mereka.
+~Mengalihkan seluruh risiko operasional ke pihak ketiga.
+#Salah. CSA tidak digunakan untuk mengalihkan risiko, melainkan untuk mengevaluasi efektivitas kontrol secara mandiri.
+}
+
+::Domain 1 - 6::
+Peran seorang IS auditor dalam sebuah sesi lokakarya Control Self-Assessment (CSA) adalah sebagai:
+{
+~Pengambil keputusan utama terhadap kontrol yang harus diubah.
+#Salah. Keputusan berada di tangan pemilik proses (management), bukan auditor.
+~Pelaksana pengujian substantif (substantive testing) terhadap data historis transaksi.
+#Salah. CSA lebih berfokus pada penilaian kesadaran dan kontrol oleh pihak internal, bukan untuk auditor melakukan uji data substantif.
+=Fasilitator yang membimbing dan memberikan arahan kepada auditee untuk mengevaluasi lingkungan kontrol mereka sendiri.
+#Benar! Dalam CSA, manajer bisnis adalah peserta aktif sementara auditor bertindak sebagai fasilitator untuk membantu mereka menilai risiko dan kontrol yang tepat.
+~Pihak yang mendesain dan mengimplementasikan kebijakan keamanan sistem informasi.
+#Salah. Desain dan implementasi kebijakan adalah tanggung jawab manajemen TI atau keamanan informasi, bukan IS auditor.
+}
+
+::Domain 1 - 7::
+Jenis audit yang dirancang khusus untuk mengevaluasi apakah kontrol pada proses bisnis atau fungsi tertentu beroperasi dengan efisien dan sesuai dengan tujuan manajemen disebut sebagai:
+{
+~Financial audit
+#Salah. Financial audit fokus pada akurasi dan integritas pelaporan keuangan.
+=Operational audit
+#Benar! Operational audit (audit operasional) mengevaluasi struktur kontrol internal dalam suatu proses atau area tertentu untuk melihat efisiensi produktivitasnya.
+~Compliance audit
+#Salah. Compliance audit bertujuan untuk memastikan ketaatan terhadap hukum, regulasi, atau standar industri.
+~Forensic audit
+#Salah. Forensic audit adalah investigasi untuk mengungkap dan menindaklanjuti kecurangan (fraud) serta tindak kriminal.
+}
+
+::Domain 1 - 8::
+Kombinasi langkah-langkah audit keuangan, audit operasional, dan/atau audit IS untuk menilai kontrol utama dengan fokus pada risiko disebut:
+{
+~Specialized auditing
+#Salah. Specialized audit merujuk pada audit yang sangat spesifik seperti audit layanan pihak ketiga atau fraud.
+=Integrated auditing
+#Benar! Integrated auditing menggabungkan berbagai disiplin audit untuk mengevaluasi keseluruhan objektif terkait keuangan, operasional, dan kepatuhan secara menyeluruh.
+~Readiness assessment
+#Salah. Readiness assessment adalah peninjauan kondisi saat ini untuk melihat kesiapan kepatuhan sebelum audit formal dilakukan.
+~Continuous auditing
+#Salah. Continuous auditing adalah proses otomatis untuk memonitor data secara berkelanjutan.
+}
+
+::Domain 1 - 9::
+Langkah apa yang PALING KRITIS untuk dilakukan pertama kali oleh seorang IS auditor saat menyusun sebuah rencana audit tahunan (annual audit plan)?
+{
+=Melakukan risk assessment (penilaian risiko) di tingkat enterprise.
+#Benar! Pendekatan risk-based audit membutuhkan pelaksanaan risk assessment (analisis risiko) terlebih dahulu untuk menentukan area mana yang memiliki risiko paling tinggi dan membutuhkan sumber daya audit.
+~Meninjau laporan hasil audit dari tahun sebelumnya secara mendetail.
+#Salah. Meski berguna, meninjau temuan lalu bukan langkah pertama dan paling kritis. Penilaian risiko terhadap lingkungan saat ini lebih utama.
+~Mendapatkan persetujuan dari tim IT manajemen untuk melakukan audit.
+#Salah. Rencana audit disetujui oleh Komite Audit atau dewan direksi, bukan oleh manajemen IT yang akan diaudit.
+~Menentukan tools Computer-Assisted Audit Techniques (CAATs) yang akan dibeli.
+#Salah. Pemilihan tools adalah tahapan taktis eksekusi, bukan langkah paling kritis dalam pembuatan rencana audit (planning).
+}
+
+::Domain 1 - 10::
+Pendekatan "Risk-Based Audit" (Audit Berbasis Risiko) sangat berguna bagi organisasi karena dapat membantu fungsi audit untuk:
+{
+~Memastikan tidak ada risiko residu yang tersisa setelah audit.
+#Salah. Mustahil untuk menghilangkan semua risiko residu (residual risk) secara penuh.
+~Mencegah segala bentuk fraud (kecurangan) agar tidak terjadi di dalam organisasi.
+#Salah. Audit tidak dapat mencegah fraud sepenuhnya; manajemen yang bertanggung jawab atas penerapan sistem untuk mitigasi fraud.
+=Mengalokasikan sumber daya audit yang terbatas secara efektif pada area-area dengan tingkat risiko tertinggi.
+#Benar! Manfaat utama dari audit berbasis risiko adalah memastikan sumber daya audit terfokus secara efisien pada area yang memiliki risiko tinggi dan memberikan nilai tambah pada organisasi.
+~Menjamin bahwa seluruh kontrol teknis memiliki standar konfigurasi yang sama.
+#Salah. Standardisasi kontrol teknis bukan merupakan tujuan utama dari risk-based audit planning.
+}
+
+::Domain 1 - 11::
+Risiko bahwa terdapat kesalahan material pada proses pelaporan atau sistem, yang tidak dapat dicegah atau dideteksi secara tepat waktu oleh sistem pengendalian internal (internal controls) manajemen disebut sebagai:
+{
+~Inherent risk
+#Salah. Inherent risk adalah risiko bawaan dari sifat bisnis atau aktivitas sebelum adanya tindakan pengendalian.
+=Control risk
+#Benar! Control risk adalah risiko bahwa suatu kontrol gagal mencegah atau mendeteksi adanya error atau masalah yang material.
+~Detection risk
+#Salah. Detection risk adalah risiko bahwa auditor gagal menemukan masalah atau kesalahan material saat melakukan audit.
+~Sampling risk
+#Salah. Sampling risk adalah risiko bahwa sampel yang diambil oleh auditor tidak merepresentasikan seluruh populasi.
+}
+
+::Domain 1 - 12::
+Risiko bahwa seorang IS auditor TIDAK AKAN mendeteksi kelemahan atau salah saji material ketika melakukan substantive testing disebut:
+{
+~Inherent risk
+#Salah. Inherent risk merupakan risiko bawaan bisnis, tidak bergantung pada kerja auditor.
+~Control risk
+#Salah. Control risk terkait dengan kegagalan sistem internal control manajemen.
+=Detection risk
+#Benar! Detection risk adalah risiko di mana langkah-langkah audit dan metode yang digunakan (seperti testing/sampling) gagal mengidentifikasi error atau kelemahan yang signifikan.
+~Business risk
+#Salah. Business risk adalah kemungkinan efek yang akan mencegah organisasi mencapai tujuannya, tidak terkait langsung dengan kegagalan auditor saat testing.
+}
+
+::Domain 1 - 13::
+Faktor mana dari persamaan Audit Risk berikut ini yang dapat secara langsung diubah atau dikendalikan oleh seorang IS Auditor selama masa penugasan (engagement)?
+{
+~Inherent risk
+#Salah. Inherent risk (risiko bawaan) berada di luar kendali auditor karena berhubungan dengan sifat dasar proses bisnis tersebut.
+~Control risk
+#Salah. Control risk merupakan hasil dari efektivitas desain dan implementasi kontrol yang dilakukan oleh pihak manajemen, bukan oleh auditor.
+~Business risk
+#Salah. Business risk dikelola oleh organisasi, bukan dikontrol oleh metode pelaksanaan audit.
+=Detection risk
+#Benar! Auditor dapat memengaruhi detection risk (risiko deteksi) melalui penyesuaian strategi audit, seperti dengan memperbesar ukuran sampel atau meningkatkan substantive testing.
+}
+
+::Domain 1 - 14::
+Konsep yang menyatakan "tingkat kepentingan relatif" (relative significance) dari suatu masalah atau temuan audit di dalam konteks keseluruhan fungsi organisasi dikenal dengan istilah:
+{
+~Risk appetite
+#Salah. Risk appetite adalah selera/batas penerimaan risiko dari manajemen.
+=Materiality
+#Benar! Materiality (materialitas) mengacu pada pentingnya suatu informasi terkait dampaknya pada keseluruhan entitas atau proses jika terjadi kesalahan/kegagalan.
+~Compliance
+#Salah. Compliance adalah kepatuhan terhadap aturan.
+~Residual risk
+#Salah. Residual risk adalah sisa risiko setelah kontrol diterapkan.
+}
+
+::Domain 1 - 15::
+Seorang auditor menemukan bahwa terdapat regulasi baru (seperti aturan privasi data pengguna) yang akan berdampak besar pada sistem TI organisasi di negara tersebut. Kapan auditor seharusnya mengevaluasi regulasi tersebut?
+{
+~Setelah laporan audit selesai disusun.
+#Salah. Regulasi harus dipahami sejak awal audit, bukan di akhir.
+~Saat proses Control Self-Assessment (CSA) dilakukan di tahun depan.
+#Salah. Evaluasi regulasi tidak boleh ditunda jika berdampak pada audit yang sedang berjalan.
+=Pada fase perencanaan (planning) dan analisis risiko.
+#Benar! IS auditor harus mendokumentasikan dan memahami undang-undang serta regulasi yang berdampak pada organisasi saat merencanakan audit, karena ini mempengaruhi scope dan objektif audit.
+~Hanya apabila auditor diminta oleh manajemen.
+#Salah. Mengetahui regulasi eksternal adalah kewajiban auditor profesional sesuai dengan standar kompetensi.
+}
+
+::Domain 1 - 16::
+Jenis kontrol apa yang digunakan untuk mereduksi "likelihood" (probabilitas kemungkinan) bahwa sebuah ancaman akan terjadi?
+{
+~Detective control
+#Salah. Detective control tidak mencegah probabilitas ancaman terjadi, melainkan hanya memberitahukan setelah peristiwa tersebut terjadi.
+=Preventive control
+#Benar! Preventive control dirancang untuk mencegah terjadinya suatu insiden atau error, dengan demikian mengurangi probabilitas (likelihood) insiden itu terwujud.
+~Corrective control
+#Salah. Corrective control memitigasi "consequence" (dampak) dengan cara memulihkan sistem atau data setelah insiden terjadi.
+~Compensating control
+#Salah. Compensating control adalah kontrol cadangan jika kontrol utama tidak bisa diimplementasikan secara ideal, dan meskipun dapat menurunkan kemungkinan eksploitasi, fungsi utamanya lebih pada mengisi celah kontrol (offset weakness).
+}
+
+::Domain 1 - 17::
+Sebuah perusahaan menggunakan sistem pemantauan logs (system logs review) untuk melihat apakah ada aktivitas pengguna yang mencurigakan dalam seminggu terakhir. Berdasarkan fungsi waktunya, kontrol apakah ini?
+{
+~Preventive control
+#Salah. Review log tidak bisa mencegah aksi mencurigakan dari terjadi di awal.
+~Corrective control
+#Salah. Review log hanya menemukan masalah, tidak secara otomatis memulihkan atau memperbaikinya.
+=Detective control
+#Benar! Melakukan peninjauan sistem log adalah bentuk detective control, karena bertujuan untuk mendeteksi serta melaporkan anomali yang telah atau sedang terjadi.
+~Deterrent control
+#Salah. Deterrent control (seperti spanduk peringatan/banner) digunakan untuk memberikan peringatan dan menakut-nakuti pelanggar, bukan menganalisis aktivitas setelahnya.
+}
+
+::Domain 1 - 18::
+Sebuah perusahaan asuransi menyadari bahwa mereka tidak bisa sepenuhnya memisahkan tugas (Separation of Duties) staf IT mereka dikarenakan jumlah staf yang sangat sedikit. Untuk mengatasi hal ini, mereka memutuskan agar setiap tindakan kritis oleh staf IT dipantau dan direview laporannya setiap akhir minggu oleh manajer departemen lain. Langkah pengawasan tambahan ini merupakan contoh dari:
+{
+~Preventive control
+#Salah. Karena tidak bisa dipisahkan di awal, sistem ini tidak secara teknis mencegah (prevent) insiden terjadi secara langsung pada sistem.
+=Compensating control
+#Benar! Ini adalah compensating control (kontrol kompensasi) yang bertindak sebagai pengganti atau penutup kelemahan atas tidak adanya kontrol utama (yakni ketiadaan Separation of Duties yang memadai).
+~Corrective control
+#Salah. Melakukan review bukanlah langkah korektif/pemulihan secara langsung.
+~Deterrent control
+#Salah. Deterrent berfokus memberikan peringatan, sementara contoh ini bertujuan mengganti kontrol yang tidak dapat diterapkan.
+}
+
+::Domain 1 - 19::
+Manakah dari berikut ini yang merupakan contoh dari "Corrective Control"?
+{
+~Firewall ruleset dan enkripsi data.
+#Salah. Ini adalah contoh dari preventive control.
+~Warning banners pada saat login screen (layar login).
+#Salah. Ini adalah contoh dari deterrent control.
+=Prosedur restore data dari sistem backup otomatis akibat kerusakan file.
+#Benar! Data backups dan failover/restore prosedur adalah contoh corrective control, yaitu kontrol yang memitigasi dampak pasca kejadian dan memulihkan kondisi normal.
+~Mengecek laporan aktivitas pengguna (Audit trails).
+#Salah. Audit trails adalah bentuk detective control.
+}
+
+::Domain 1 - 20::
+Seorang IS auditor menemukan bahwa banyak karyawan secara tidak sengaja menginstal aplikasi berbahaya yang mengancam jaringan internal. Jika diukur melalui konsep kontrol (Categories of Control), cara PALING EFEKTIF untuk memitigasi masalah ini dari akar asalnya adalah dengan menggunakan:
+{
+=Preventive control, seperti mengaktifkan aplikasi filter/whitelisting untuk membatasi instalasi.
+#Benar! Preventive control memiliki level mitigasi risiko yang lebih kuat karena mencegah eksekusi (likelihood) dari aplikasi berbahaya sebelum aplikasi tersebut membahayakan sistem.
+~Detective control, seperti memperbarui program anti-virus untuk melakukan scanning mingguan.
+#Salah. Meskipun baik, scanning berkala bersifat detective/mencari setelah terjadi dan lebih lemah dibanding pencegahan aktif.
+~Corrective control, seperti menyiapkan tim insiden untuk menghapus virus jika ditemukan.
+#Salah. Corrective memulihkan sistem namun kerusakan/kebocoran informasi sudah bisa terjadi. Pencegahan lebih ideal.
+~Deterrent control, seperti mengirim peringatan email tentang hukuman jika menginstal program asing.
+#Salah. Hukuman mungkin tidak mencegah instalasi yang sifatnya "tidak sengaja" (unintentional).
+}
+
+::Domain 1 - 21::
+Apa implikasi utama dari ketiadaan pemisahan tugas (Separation of Duties / SoD) di sebuah proses sistem informasi?
+{
+~Akan meningkatkan durasi pemrosesan setiap transaksi IT.
+#Salah. Kurangnya SoD seringkali justru mempercepat transaksi, namun pada biaya hilangnya keamanan dan kontrol yang layak.
+~Akan secara langsung menyebabkan kegagalan sistem hardware.
+#Salah. SoD berfokus pada manajemen orang/otoritas, bukan pada ketahanan hardware secara langsung.
+=Meningkatkan probabilitas bahwa kesalahan (error) atau penyalahgunaan/kecurangan (fraud) dapat terjadi dan tidak terdeteksi.
+#Benar! SoD adalah prinsip kontrol dasar. Jika tidak diterapkan, satu orang memiliki wewenang untuk menyelesaikan banyak langkah krusial (misal input, otorisasi, dan review), sehingga fraud dan error lebih rentan tidak terdeteksi.
+~Memudahkan auditor dalam melakukan prosedur penilaian.
+#Salah. Auditor justru akan menghadapi risiko audit dan risiko kontrol yang lebih besar ketika mengevaluasi lingkungan tanpa SoD.
+}
+
+::Domain 1 - 22::
+Dalam tahap merencanakan (planning) sebuah audit keamanan atas suatu aplikasi perbankan baru, IS Auditor harus melakukan hal-hal berikut, KECUALI:
+{
+~Memahami struktur tata kelola dan praktik manajemen di organisasi yang akan diaudit.
+#Salah. Memahami governance structure adalah salah satu langkah di fase planning.
+~Mengidentifikasi regulasi dan hukum kepatuhan yang mungkin berdampak pada lingkungan aplikasi perbankan tersebut.
+#Salah. Mengetahui aspek legal (compliance) di area bisnis merupakan bagian dari risk analysis dan planning.
+=Langsung melakukan substantive testing (uji substantif) pada file database transaksi nasabah untuk menilai akurasi saldo akhir.
+#Benar! Substantive testing merupakan fase "Fieldwork / Execution", bukan tahapan planning (perencanaan).
+~Melakukan penilaian risiko awal untuk merumuskan tujuan (objectives) dan batasan (scope) audit.
+#Salah. Menentukan scope, objectives, dan melakukan analisis risiko merupakan bagian krusial dari audit planning phase.
+}
+
+::Domain 1 - 23::
+Sebuah perusahaan menggunakan framework keamanan yang bersifat preskriptif, seperti standar PCI DSS (Payment Card Industry Data Security Standard). Perusahaan ini memproses kartu kredit, namun tidak pernah menyimpan data kartu kredit pelanggan di server mereka. Berdasarkan informasi ini, apa yang harus dipertimbangkan oleh IS Auditor selama planning?
+{
+~Auditor harus mengabaikan sama sekali standar PCI DSS karena perusahaan tidak menyimpan data tersebut.
+#Salah. Meski tidak menyimpan, perusahaan yang mentransmisikan data kartu kredit masih berada di lingkup PCI DSS untuk persyaratan transit/network.
+=Auditor harus menilai kontrol yang ada dan memastikan pengecualian kontrol (misalnya untuk penyimpanan) secara formal didokumentasikan dan diverifikasi non-applicability-nya.
+#Benar! Jika sebuah area kontrol preskriptif tidak berlaku (non-applicable) akibat dari model bisnis, auditor harus memastikan bahwa alasan dan validasi ketidakberlakuan tersebut didokumentasikan secara resmi oleh organisasi.
+~Auditor harus memaksa organisasi untuk membangun kontrol database demi melindungi data meskipun tidak ada data yang disimpan, hanya agar patuh secara umum (blanket compliance).
+#Salah. Tidak masuk akal untuk mengimplementasikan kontrol untuk risiko yang jelas tidak ada dalam model operasi organisasi.
+~Auditor secara otomatis menandai perusahaan sebagai "Tidak Patuh" pada laporan awal tanpa melakukan pengujian.
+#Salah. Ketidakberlakuan sebuah kriteria bukan berarti tidak patuh, melainkan kriteria tersebut keluar dari ruang lingkup (out of scope).
+}
+
+::Domain 1 - 24::
+Menurut pedoman ISACA tentang menggunakan staf layanan pihak ketiga (Using the Services of Other Auditors and Experts), mana dari poin berikut yang TETAP menjadi tanggung jawab entitas/fungsi IS Audit yang menyewa pihak eksternal?
+{
+~Memiliki semua hak properti intelektual atas alat dan metode pengujian (tools) yang diciptakan oleh penyedia pihak ketiga tersebut.
+#Salah. Tidak wajib dan biasanya tools (seperti proprietary CAATs pihak ke-3) menjadi milik layanan provider, melainkan laporan hasilnya yang jadi milik klien.
+=Mempertahankan kewajiban (liability) profesional secara keseluruhan serta menetapkan prosedur untuk memonitor objektivitas dan independensi pihak eksternal tersebut secara berkala.
+#Benar! Tanggung jawab akhir dan kewajiban profesional untuk hasil audit tetap berada di tangan organisasi/auditor yang mendelegasikan tugas, dan ia harus memonitor pihak ketiga tersebut.
+~Hanya menilai dokumentasi audit pihak eksternal tanpa mengetahui tujuan teknis apa yang seharusnya dikerjakan.
+#Salah. Komunikasi objektif dan tinjauan kualitas adalah keharusan.
+~Memastikan bahwa pihak ketiga tersebut dapat menggantikan penuh tugas CIO/CISO organisasi pasca audit.
+#Salah. Auditor pihak ketiga tetap harus independen dan tidak boleh mengisi posisi manajerial operasional auditee.
+}
+
+::Domain 1 - 25::
+"Short-term planning" dalam fungsi proses audit IS umumnya merujuk pada:
+{
+~Penyusunan anggaran departemen IT untuk kebutuhan operasional sehari-hari selama sebulan.
+#Salah. Anggaran IT operasional dikelola oleh fungsi IT, bukan "short-term audit planning" fungsi IS audit.
+~Pengembangan panduan teknologi dan transformasi arsitektur perusahaan jangka panjang yang mencapai 5 tahun ke depan.
+#Salah. Transformasi 5 tahun dan seterusnya dikategorikan ke arah jangka panjang atau rencana IT strategis (Long-term IT strategy), bukan short-term audit planning.
+=Isu-isu audit dan jadwal spesifik yang akan dicakup dalam penugasan audit pada tahun berjalan.
+#Benar! Perencanaan audit jangka pendek (Short-term planning) mempertimbangkan subjek dan penugasan audit yang akan di-cover sepanjang tahun (biasanya 1 tahun berjalan).
+~Perencanaan masa depan yang difokuskan pada penggabungan akuisisi bisnis di dekade mendatang.
+#Salah. Penggabungan bisnis dalam kurun waktu hingga dekade mendatang membutuhkan long-term audit planning.
+}
+
+::Domain 1 - 26::
+Dalam tahap perencanaan, seorang auditor sistem informasi harus membedakan antara objektif kontrol (control objectives) dan objektif audit (audit objectives). Manakah dari pernyataan berikut yang PALING tepat mendeskripsikan objektif audit?
+{
+~Langkah-langkah yang diambil oleh manajemen untuk memitigasi risiko bisnis.
+#Salah. Ini adalah definisi dari kontrol atau aktivitas pengendalian.
+~Tujuan yang ingin dicapai oleh manajemen dalam mengimplementasikan sebuah sistem.
+#Salah. Ini adalah business atau IT objectives, bukan objektif audit.
+=Tujuan spesifik yang ingin dicapai oleh auditor dalam pelaksanaan penugasan audit.
+#Benar! Objektif audit (audit objectives) adalah tujuan yang ingin dicapai auditor, seperti memastikan apakah kontrol yang ada telah memadai dan efektif.
+~Pernyataan tertulis mengenai hukuman bagi pelanggar kebijakan keamanan.
+#Salah. Ini berkaitan dengan deterrent control atau kebijakan perusahaan.
+}
+
+::Domain 1 - 27::
+Seorang IS auditor ditugaskan untuk mengaudit sistem penggajian (payroll). Selama fase perencanaan, auditor tersebut menyadari bahwa manajer departemen penggajian adalah saudara kandungnya. Berdasarkan standar etika, tindakan apa yang HARUS dilakukan oleh auditor tersebut?
+{
+~Melanjutkan penugasan namun berjanji untuk tetap objektif.
+#Salah. Meskipun berjanji objektif, ancaman terhadap independensi (independence in appearance) tetap ada dan melanggar standar etika.
+~Meminta manajer penggajian untuk tidak terlibat dalam proses audit.
+#Salah. Manajer area yang diaudit pasti akan terlibat, dan ini tidak menghilangkan konflik kepentingan auditor.
+=Mengungkapkan konflik kepentingan tersebut kepada manajemen audit dan meminta untuk diganti dari penugasan tersebut.
+#Benar! Auditor harus menjaga independensi dan objektivitas. Konflik kepentingan baik nyata (in fact) maupun persepsi (in appearance) harus segera dilaporkan agar auditor dapat di-reassign.
+~Mengubah ruang lingkup audit untuk mengecualikan aktivitas manajer penggajian.
+#Salah. Mengubah ruang lingkup hanya untuk menghindari manajer tertentu akan merusak integritas dan tujuan audit.
+}
+
+::Domain 1 - 28::
+Penerapan konsep "Due Professional Care" oleh seorang IS auditor selama fase perencanaan audit mengharuskan auditor untuk:
+{
+~Menjamin bahwa tidak ada fraud yang terjadi di dalam organisasi.
+#Salah. Auditor tidak dapat memberikan jaminan mutlak (absolute assurance) bahwa fraud tidak terjadi, melainkan hanya reasonable assurance.
+=Memiliki tingkat keterampilan dan pengetahuan yang wajar sesuai dengan kompleksitas audit yang akan dilakukan.
+#Benar! Due professional care berarti auditor melaksanakan tugasnya dengan kompetensi, ketelitian, dan standar keahlian yang diharapkan dari seorang profesional di bidangnya.
+~Melakukan pengujian terhadap 100% populasi data tanpa menggunakan metode sampling.
+#Salah. Menguji 100% data jarang efisien atau diwajibkan; due care mencakup penggunaan sampling yang tepat.
+~Menyelesaikan audit dalam waktu dan anggaran yang paling minim.
+#Salah. Efisiensi memang penting, namun due professional care lebih menekankan pada kualitas, kecukupan, dan kepatuhan pada standar audit.
+}
+
+::Domain 1 - 29::
+Saat merencanakan audit kepatuhan (compliance audit) terhadap regulasi privasi data yang baru, informasi manakah yang PALING penting untuk diperoleh auditor pada tahap awal?
+{
+=Pemahaman rinci tentang persyaratan hukum dan regulasi yang berlaku serta dampaknya terhadap operasi organisasi.
+#Benar! Untuk audit kepatuhan, langkah pertama dan paling krusial adalah memahami regulasi itu sendiri dan bagaimana regulasi tersebut berdampak pada lingkungan bisnis auditee.
+~Daftar seluruh perangkat keras (hardware) yang digunakan di pusat data (data center).
+#Salah. Meskipun inventaris penting, pemahaman terhadap regulasi itu sendiri jauh lebih fundamental pada tahap awal audit kepatuhan.
+~Salinan laporan audit operasional dari 5 tahun terakhir.
+#Salah. Laporan operasional lama mungkin tidak relevan dengan regulasi privasi baru.
+~Anggaran tahunan dari departemen keamanan informasi.
+#Salah. Anggaran keamanan informasi bukan fokus utama dalam merencanakan kepatuhan terhadap regulasi eksternal.
+}
+
+::Domain 1 - 30::
+Dalam mengembangkan rencana audit berbasis risiko (risk-based audit plan), manajemen memberikan auditor daftar proyeksi risiko. Tindakan terbaik yang harus dilakukan auditor adalah:
+{
+~Menerima daftar tersebut dan segera menyusun jadwal audit berdasarkan risiko tertinggi di daftar itu.
+#Salah. Auditor tidak boleh menerima penilaian risiko manajemen begitu saja tanpa validasi independen.
+~Mengabaikan daftar dari manajemen dan membuat penilaian risiko yang sama sekali baru secara diam-diam.
+#Salah. Penilaian risiko manajemen adalah input yang sangat berharga dan tidak boleh diabaikan.
+=Melakukan validasi dan evaluasi independen terhadap penilaian risiko manajemen untuk memastikan kelengkapan dan akurasinya.
+#Benar! Auditor harus objektif dan memvalidasi daftar risiko manajemen (melalui risk assessment sendiri) untuk memastikan tidak ada risiko kritis yang terlewat atau dinilai salah.
+~Menghapus risiko-risiko yang tidak terkait langsung dengan infrastruktur jaringan TI.
+#Salah. IS auditor juga mengevaluasi kontrol bisnis, proses IT governance, dan regulasi, bukan sekadar jaringan.
+}
+
+::Domain 1 - 31::
+Sebuah bank berencana meluncurkan layanan perbankan seluler (mobile banking) baru. Auditor diminta untuk memasukkan layanan ini ke dalam rencana audit tahun berjalan. Kategori risiko manakah yang secara alamiah paling tinggi (tingkat dasar) sebelum manajemen menerapkan kontrol keamanan pada aplikasi tersebut?
+{
+=Inherent risk
+#Benar! Inherent risk (risiko bawaan) adalah tingkat risiko suatu proses atau sistem sebelum mempertimbangkan atau menerapkan kontrol apa pun.
+~Control risk
+#Salah. Control risk adalah risiko bahwa kontrol yang sudah diterapkan gagal mendeteksi atau mencegah insiden.
+~Detection risk
+#Salah. Detection risk adalah risiko bahwa auditor tidak menemukan kesalahan material selama proses audit.
+~Residual risk
+#Salah. Residual risk adalah sisa risiko setelah kontrol diimplementasikan.
+}
+
+::Domain 1 - 32::
+Manakah dari skenario berikut yang merepresentasikan kelemahan (disadvantage) potensial dari pelaksanaan Control Self-Assessment (CSA) di sebuah organisasi?
+{
+~Meningkatnya kesadaran karyawan terhadap pentingnya pengendalian internal.
+#Salah. Ini adalah keuntungan (advantage) dari CSA.
+~Mengurangi beban kerja audit substantif pada area dengan risiko rendah.
+#Salah. Ini juga merupakan keuntungan karena menghemat sumber daya audit.
+=Penilaian kontrol mungkin bersifat subjektif dan manajemen mungkin menutupi kelemahan yang sebenarnya ada.
+#Benar! Kelemahan utama CSA adalah objektivitas; auditee dapat menilai sistem mereka lebih baik dari yang sebenarnya atau menutupi temuan negatif.
+~Mempercepat identifikasi risiko-risiko operasional baru oleh tim bisnis.
+#Salah. Identifikasi risiko yang cepat oleh tim bisnis merupakan manfaat utama CSA.
+}
+
+::Domain 1 - 33::
+Saat merencanakan audit pada lingkungan yang menggunakan layanan cloud computing (outsourcing), dokumen manakah yang PALING relevan untuk direview oleh IS auditor guna mendapatkan keyakinan mengenai efektivitas kontrol pihak ketiga?
+{
+~Kontrak kerja sama pemasaran pihak ketiga.
+#Salah. Kontrak pemasaran tidak relevan dengan kontrol keamanan informasi penyedia cloud.
+~Buku panduan karyawan internal (employee handbook).
+#Salah. Panduan karyawan internal organisasi auditee tidak memberikan jaminan atas kontrol penyedia cloud.
+=Laporan Service Organization Control (SOC), seperti SOC 2 Type II dari penyedia cloud.
+#Benar! Laporan SOC 2 Type II memberikan asuransi/keyakinan independen mengenai desain dan efektivitas operasional kontrol di organisasi pihak ketiga (service provider).
+~Laporan keuangan kuartalan penyedia layanan cloud.
+#Salah. Laporan keuangan tidak mencerminkan efektivitas kontrol IT atau keamanan data.
+}
+
+::Domain 1 - 34::
+Dalam tahapan penentuan ruang lingkup (scoping), manajemen meminta IS auditor untuk mengeluarkan satu server utama dari cakupan audit karena "sedang dalam masa transisi pembaruan perangkat keras". Apa yang harus dilakukan auditor?
+{
+~Menyetujui permintaan tersebut karena server yang sedang ditransisi tidak dapat diuji.
+#Salah. Auditor tidak boleh langsung menyetujui tanpa mengevaluasi risiko, karena server utama mungkin membawa risiko tinggi.
+~Melaporkan manajemen ke dewan direksi karena mencoba menghalangi audit.
+#Salah. Ini terlalu reaktif. Manajemen berhak berdiskusi mengenai scope, meski keputusan harus berbasis risiko.
+=Mengevaluasi dampak dan risiko dari pengecualian tersebut; jika material, auditor harus mendokumentasikan pembatasan ruang lingkup (scope limitation) dan mengomunikasikannya.
+#Benar! Jika area berisiko tinggi dikecualikan, hal ini menciptakan scope limitation yang harus didokumentasikan dan dikomunikasikan kepada pihak yang berkepentingan (misal: Komite Audit).
+~Membatalkan seluruh penugasan audit tersebut hingga server selesai diperbarui.
+#Salah. Membatalkan keseluruhan audit tidak perlu jika area lain masih bisa diaudit sesuai rencana.
+}
+
+::Domain 1 - 35::
+Surat perikatan audit (Audit Engagement Letter) memiliki fungsi yang mirip dengan Audit Charter, namun perbedaannya adalah Audit Engagement Letter:
+{
+~Disetujui secara permanen oleh Dewan Direksi untuk seluruh aktivitas audit.
+#Salah. Ini adalah karakteristik dari Audit Charter.
+=Bersifat spesifik untuk satu penugasan audit tertentu dan mendefinisikan ruang lingkup, tujuan, serta batasan penugasan tersebut.
+#Benar! Engagement Letter fokus pada detail satu proyek/penugasan audit tertentu, berbeda dengan Audit Charter yang memberikan otoritas umum untuk departemen audit.
+~Hanya digunakan untuk penugasan audit internal, bukan audit eksternal.
+#Salah. Engagement letter paling sering digunakan oleh auditor eksternal (independen) kepada klien mereka, meski bisa juga dipakai di internal untuk proyek khusus.
+~Menyatakan hasil akhir dan rekomendasi dari penugasan audit.
+#Salah. Hasil akhir dan rekomendasi dinyatakan dalam Laporan Audit (Audit Report), bukan surat perikatan.
+}
+
+::Domain 1 - 36::
+Seorang auditor TI sedang menyusun alokasi sumber daya (resource allocation) untuk rencana audit tahunan. Faktor mana yang PALING krusial untuk dipertimbangkan agar jadwal audit tercapai dengan efektif?
+{
+~Memastikan semua auditor memiliki pengalaman minimal 10 tahun.
+#Salah. Meski pengalaman penting, tidak semua auditor perlu memiliki pengalaman 10 tahun; yang penting adalah ketersediaan kompetensi kolektif (skills mapping).
+=Mencocokkan keterampilan (skills) dan keahlian spesifik anggota tim audit dengan kompleksitas area yang akan diaudit.
+#Benar! Resource allocation yang baik mengharuskan auditor in charge (AIC) memetakan keahlian staf (misal: ahli jaringan, ahli database) ke tugas audit yang sesuai.
+~Menganggarkan pembelian perangkat lunak audit terbaru untuk setiap penugasan.
+#Salah. Tools sangat membantu, tapi bukan faktor paling esensial dibandingkan dengan pemetaan kompetensi personel.
+~Menugaskan auditor yang sama ke area auditee yang sama setiap tahun agar cepat selesai.
+#Salah. Menggunakan auditor yang sama terus-menerus (familiarity) dapat mengurangi objektivitas dan independensi.
+}
+
+::Domain 1 - 37::
+Manakah dari aktivitas berikut yang PALING tepat untuk dilakukan oleh seorang IS auditor pada tahap Pre-Audit Planning (perencanaan pra-audit)?
+{
+~Melakukan wawancara untuk menguji efektivitas sistem firewall.
+#Salah. Pengujian efektivitas sistem adalah bagian dari eksekusi (fieldwork), bukan perencanaan.
+=Memahami lingkungan bisnis, industri, dan regulasi entitas yang akan diaudit.
+#Benar! Mendapatkan pemahaman tentang lingkungan bisnis, regulasi, dan proses operasi adalah langkah mendasar dalam tahap Pre-Audit Planning.
+~Menerbitkan draft laporan temuan kepada manajemen IT.
+#Salah. Laporan diterbitkan pada akhir fase audit (reporting).
+~Menjalankan skrip ekstraksi data untuk menilai anomali transaksi finansial.
+#Salah. Ekstraksi data dan penilaian anomali (substantive testing) dilakukan pada tahap eksekusi audit.
+}
+
+::Domain 1 - 38::
+Pengendalian (control) mana yang diklasifikasikan sebagai "Directive Control" yang bertujuan untuk mengarahkan perilaku dalam organisasi?
+{
+~Prosedur backup dan pemulihan bencana.
+#Salah. Ini adalah corrective control.
+~Sistem deteksi intrusi (Intrusion Detection System / IDS).
+#Salah. Ini adalah detective control.
+=Kebijakan Keamanan Informasi (Information Security Policy).
+#Benar! Kebijakan, prosedur, dan pedoman tertulis adalah bentuk directive controls karena mereka secara eksplisit mengarahkan tindakan atau perilaku untuk mencapai hasil kepatuhan.
+~Pagar fisik dan kunci gembok pada pintu server.
+#Salah. Ini adalah preventive (physical) control.
+}
+
+::Domain 1 - 39::
+Ketika menggunakan pendekatan audit berbasis risiko (risk-based approach), bagaimana IS auditor menentukan kriteria untuk menghentikan pengujian audit (audit testing) pada suatu proses?
+{
+~Ketika batas waktu anggaran (budgeted hours) telah habis sepenuhnya.
+#Salah. Waktu dan anggaran penting, tetapi menghentikan audit sebelum tingkat asuransi yang memadai dicapai dapat menyesatkan.
+~Ketika auditee mengeluh bahwa audit terlalu mengganggu pekerjaan operasional mereka.
+#Salah. Audit tidak boleh dihentikan hanya karena auditee merasa terganggu, selama pengujian masih diperlukan.
+=Ketika auditor merasa bahwa risiko residu telah diturunkan ke tingkat yang dapat diterima dan tidak ada kesalahan material yang tertinggal.
+#Benar! Dalam audit berbasis risiko, pengujian dihentikan saat auditor telah memperoleh keyakinan yang memadai (reasonable assurance) bahwa tidak ada material error dan risiko berada dalam batas yang dapat diterima.
+~Ketika semua sampel yang dipilih dari populasi telah terbukti 100% bebas dari kesalahan.
+#Salah. Sampel tidak menjamin 100% bebas kesalahan; auditor mencari "materiality", bukan kesempurnaan absolut.
+}
+
+::Domain 1 - 40::
+Seorang auditor menemukan bahwa kriteria audit (audit criteria) belum pernah ditetapkan secara formal untuk sebuah proses IT yang sepenuhnya baru. Apa yang HARUS dilakukan auditor di tahap perencanaan?
+{
+~Menilai proses baru tersebut menggunakan kriteria dari proses IT yang sudah usang di departemen lain.
+#Salah. Kriteria harus relevan dengan proses yang diaudit.
+=Bekerja sama dengan manajemen untuk mengidentifikasi dan menyetujui kriteria yang dapat dipertanggungjawabkan (seperti standar industri atau best practices) sebelum audit dilanjutkan.
+#Benar! Jika tidak ada kriteria internal yang baku, auditor harus mengidentifikasi standar yang relevan (misalnya COBIT, ISO) dan menyepakatinya dengan manajemen sebagai kriteria penilaian.
+~Memberikan opini wajar tanpa pengecualian (unqualified opinion) karena tidak ada kriteria yang dilanggar.
+#Salah. Auditor tidak bisa memberi opini jika tidak ada dasar penilaian (kriteria) yang jelas.
+~Menghentikan audit sepenuhnya sampai manajemen membuat kebijakan tertulis terkait proses baru tersebut.
+#Salah. Auditor dapat menggunakan benchmark eksternal atau best practice sebagai kriteria tanpa harus membatalkan audit.
+}
+
+::Domain 1 - 41::
+"Tingkat penerimaan suatu entitas terhadap variasi dalam pencapaian tujuannya" dikenal dengan istilah:
+{
+~Risk Avoidance
+#Salah. Ini adalah strategi untuk tidak melakukan aktivitas yang berisiko.
+~Control Risk
+#Salah. Ini adalah kemungkinan kegagalan kontrol.
+=Risk Tolerance
+#Benar! Toleransi Risiko (Risk Tolerance) adalah deviasi atau variasi yang dapat diterima dari Risk Appetite dalam mengejar pencapaian sasaran bisnis.
+~Risk Mitigation
+#Salah. Ini adalah penerapan kontrol untuk mengurangi risiko.
+}
+
+::Domain 1 - 42::
+Apa fungsi dari melakukan Business Impact Analysis (BIA) dari perspektif seorang IS Auditor dalam tahapan perencanaan audit kelangsungan bisnis (Business Continuity)?
+{
+~Untuk mengidentifikasi siapa yang melakukan kecurangan pada sistem transaksi masa lalu.
+#Salah. BIA bukan untuk mendeteksi kecurangan masa lalu.
+=Untuk memahami proses bisnis yang kritis, RTO (Recovery Time Objective), dan prioritas pemulihan sistem di organisasi.
+#Benar! Auditor meninjau BIA pada saat merencanakan audit BCP/DRP untuk mengidentifikasi mana aset dan proses yang paling vital (mission-critical) bagi organisasi.
+~Untuk menguji konfigurasi ketahanan dari server cadangan (redundancy server).
+#Salah. Pengujian konfigurasi server adalah tahap eksekusi teknis, bukan analisis dampak (BIA).
+~Untuk menghitung total biaya pengeluaran modal (CAPEX) dari pembelian perangkat lunak.
+#Salah. BIA fokus pada dampak operasional/finansial jika terjadi gangguan, bukan pada audit pengeluaran modal (CAPEX).
+}
+
+::Domain 1 - 43::
+Manajemen memutuskan untuk memindahkan server internal ke lingkungan Infrastructure as a Service (IaaS) di penyedia layanan publik. Dari sudut pandang IS Auditor, hal ini merepresentasikan perlakuan risiko (risk treatment) jenis apa oleh manajemen?
+{
+~Risk Mitigation
+#Salah. Mengurangi risiko dengan mengontrolnya secara mandiri disebut mitigasi. Memindahkan sistem ke pihak ketiga masuk ke kategori berbeda.
+~Risk Acceptance
+#Salah. Risk acceptance berarti tidak melakukan apa-apa dan menerima konsekuensi risiko.
+=Risk Transference / Risk Sharing
+#Benar! Memindahkan pengelolaan infrastruktur dan sebagian risiko operasional/keamanan ke penyedia pihak ketiga (cloud) adalah contoh dari risk transference (transfer risiko) atau risk sharing.
+~Risk Avoidance
+#Salah. Risk avoidance berarti manajemen berhenti menjalankan proses IT tersebut sama sekali.
+}
+
+::Domain 1 - 44::
+Dalam tahapan perencanaan pengumpulan bukti (evidence gathering), metode mana yang memberikan tingkat keandalan (reliability) PALING TINGGI bagi seorang auditor?
+{
+~Pernyataan lisan dari pihak manajemen IT.
+#Salah. Wawancara dan pernyataan lisan adalah bukti yang lemah jika tidak didukung oleh bukti lain.
+~Laporan log sistem yang dihasilkan dan disediakan langsung oleh administrator sistem.
+#Salah. Laporan yang disediakan oleh auditee (administrator) bisa saja dimodifikasi, sehingga keandalannya moderat.
+=Hasil pengamatan (observasi) langsung dan ekstraksi sistem yang dilakukan sendiri oleh IS Auditor.
+#Benar! Bukti yang dikumpulkan atau diamati langsung secara independen oleh auditor dianggap sebagai bukti yang paling dapat diandalkan (reliable).
+~Dokumen SOP (Standard Operating Procedure) yang belum ditandatangani.
+#Salah. Dokumen SOP hanya menunjukkan niat/desain kontrol, namun tidak membuktikan operasi praktisnya, apalagi jika belum disahkan.
+}
+
+::Domain 1 - 45::
+Seorang auditor diminta untuk melakukan evaluasi tingkat kematangan (maturity assessment) terhadap tata kelola TI perusahaan menggunakan kerangka kerja COBIT. Ini merupakan contoh paling spesifik dari jenis audit atau assessment apa?
+{
+~Financial Audit
+#Salah. Audit keuangan fokus pada laporan keuangan.
+~Forensic Assessment
+#Salah. Forensik digunakan untuk mengumpulkan bukti kejahatan/fraud.
+=Governance & Management of IT Assessment
+#Benar! Penilaian kematangan tata kelola menggunakan kerangka kerja seperti COBIT adalah bentuk spesifik dari audit Tata Kelola TI.
+~Physical Security Audit
+#Salah. Audit ini lebih spesifik untuk menilai akses ke fasilitas dan pencegahan bencana fisik.
+}
+
+::Domain 1 - 46::
+Apa langkah pertama yang harus dilakukan auditor dalam merespons indikasi adanya aktivitas kecurangan (fraud) selama tahap pemahaman proses bisnis (business understanding phase)?
+{
+~Segera menghentikan semua kegiatan operasional di departemen tersebut.
+#Salah. Auditor tidak memiliki wewenang eksekutif untuk menghentikan operasional perusahaan secara langsung.
+~Menginterogasi karyawan yang dicurigai secara langsung.
+#Salah. Interogasi tanpa perencanaan forensik matang bisa merusak bukti dan membahayakan penyelidikan.
+=Mengkonsultasikan temuan awal tersebut dengan penasihat hukum perusahaan atau Komite Audit sebelum melanjutkan investigasi ekstensif.
+#Benar! Jika ada indikasi fraud, auditor harus segera melaporkan hal tersebut kepada pihak otoritatif (seperti komite audit atau legal) sebelum melakukan investigasi mendalam, agar penanganan bukti tetap legal.
+~Menyembunyikan indikasi tersebut agar rencana audit awal dapat selesai tepat waktu.
+#Salah. Mengabaikan indikasi fraud melanggar kode etik dan standar audit profesi.
+}
+
+::Domain 1 - 47::
+Pada saat meninjau kebijakan perusahaan sebagai bagian dari perencanaan audit keamanan jaringan, auditor menemukan bahwa kebijakan tersebut terakhir kali diperbarui lima tahun yang lalu. Implikasi audit TERBESAR dari penemuan ini adalah:
+{
+~Auditor dapat menggunakan kebijakan tersebut tanpa masalah.
+#Salah. Kebijakan berusia 5 tahun di bidang IT biasanya sudah tidak mencakup risiko teknologi baru (misal: cloud, BYOD).
+=Kebijakan tersebut mungkin tidak lagi selaras dengan risiko teknologi terkini, sehingga auditor harus fokus pada pengujian apakah praktik saat ini mengamankan risiko modern meskipun kebijakan usang.
+#Benar! Kebijakan IT yang kadaluarsa mengindikasikan risiko tata kelola (governance), dan auditor harus memvalidasi apakah kontrol aktual menutupi celah risiko baru yang tidak tertulis dalam kebijakan tersebut.
+~Auditor harus menulis ulang kebijakan tersebut untuk manajemen sebelum melanjutkan audit.
+#Salah. Menulis kebijakan manajemen merusak independensi auditor; tugas manajemenlah untuk membuat kebijakan.
+~Auditor harus menerbitkan laporan "Gagal" seketika.
+#Salah. Auditor masih harus mengevaluasi bagaimana kontrol aktual diimplementasikan di lapangan sebelum mengeluarkan opini akhir.
+}
+
+::Domain 1 - 48::
+Continuous Auditing merupakan metodologi yang memberikan banyak keuntungan. Apa syarat UTAMA yang harus disiapkan oleh organisasi agar Continuous Auditing dapat diimplementasikan dan direncanakan dengan efektif oleh IS Auditor?
+{
+~Adanya persetujuan pemegang saham publik terhadap laporan tahunan.
+#Salah. Persetujuan pemegang saham bukan prasyarat teknis penerapan continuous auditing.
+~Penggunaan outsourcing untuk seluruh departemen internal audit.
+#Salah. Continuous auditing bisa dilakukan oleh in-house audit; outsourcing bukan kewajiban.
+=Sistem TI organisasi harus memiliki tingkat otomatisasi tinggi dan ketersediaan data transaksi secara real-time.
+#Benar! Continuous auditing sangat bergantung pada pengumpulan data dan monitoring kontrol secara otomatis (automated) dan real-time dari sistem TI yang andal.
+~Sistem jaringan yang sepenuhnya terisolasi dari internet (air-gapped).
+#Salah. Isolasi jaringan tidak relevan sebagai prasyarat, bahkan kadang menghambat pengambilan data log terpusat.
+}
+
+::Domain 1 - 49::
+Dalam kaitannya dengan audit TI, konsep "Kompensasi Pengendalian" (Compensating Control) Paling Baik dideskripsikan sebagai:
+{
+=Kontrol tambahan yang diterapkan untuk mengurangi risiko akibat tidak adanya atau kelemahan pada kontrol utama (primary control).
+#Benar! Compensating control bertindak sebagai jaring pengaman untuk memitigasi risiko ketika primary control tidak memungkinkan atau terlalu mahal untuk diterapkan (contoh: ketiadaan pemisahan tugas diganti dengan monitoring log ekstra ketat).
+~Kontrol yang mendeteksi kesalahan setelah data selesai diproses.
+#Salah. Ini merupakan definisi dari Detective Control.
+~Asuransi yang dibayarkan oleh perusahaan untuk menutupi kerugian finansial akibat peretasan.
+#Salah. Ini adalah risk transference/financing, bukan compensating control.
+~Hukuman finansial yang dijatuhkan manajemen kepada staf yang melanggar aturan.
+#Salah. Ini berkaitan dengan sanksi atau deterrent control.
+}
+
+::Domain 1 - 50::
+Saat menyusun jadwal tahapan pengujian (testing schedule) dalam audit plan, auditor mengidentifikasi sebuah aplikasi legacy kritis yang sama sekali tidak memiliki dokumentasi (tidak ada manual, arsitektur, atau pedoman operasional). Risiko terbesar bagi proses audit TI terkait hal ini adalah:
+{
+~Biaya operasional aplikasi tersebut mungkin meningkat drastis tahun depan.
+#Salah. Peningkatan biaya adalah risiko operasional bisnis, bukan risiko langsung bagi pelaksanaan audit.
+=Auditor akan kesulitan menetapkan standar kontrol baseline (kriteria) dan memahami alur kerja aplikasi secara mendalam.
+#Benar! Tanpa dokumentasi, auditor menghadapi risiko audit yang signifikan karena sangat sulit untuk merencanakan pengujian, memahami arsitektur, dan menentukan kriteria yang tepat atas aplikasi legacy tersebut.
+~Aplikasi tersebut akan secara otomatis terinfeksi malware saat diaudit.
+#Salah. Audit tidak menyebabkan aplikasi terkena malware jika pengujian dilakukan secara read-only dan berhati-hati.
+~Dewan direksi akan segera membekukan operasional bisnis.
+#Salah. Pembekuan bukan akibat langsung pada tahapan proses audit, ini hanyalah keputusan manajerial yang ekstrem.
+}
+
+::Domain 1 - 51::
+Karakteristik dari bukti audit (audit evidence) yang merujuk pada keabsahan, objektivitas, dan keterpercayaan dari sumber bukti tersebut dikenal dengan istilah:
+{
+~Relevance
+#Salah. Relevance merujuk pada hubungan logis antara bukti dengan tujuan audit.
+=Reliability
+#Benar! Reliability (keandalan) merujuk pada tingkat kepercayaan bukti, di mana bukti yang diperoleh langsung oleh auditor atau dari pihak ketiga yang independen lebih dapat diandalkan daripada bukti dari auditee.
+~Sufficiency
+#Salah. Sufficiency merujuk pada kecukupan kuantitas bukti audit untuk mendukung kesimpulan.
+~Materiality
+#Salah. Materiality mengukur tingkat signifikansi dari suatu temuan atau kelemahan.
+}
+
+::Domain 1 - 52::
+Dari berbagai metode pengumpulan bukti audit berikut, manakah yang umumnya memberikan tingkat keandalan (reliability) yang PALING tinggi?
+{
+~Melakukan wawancara dengan manajer TI mengenai prosedur pencadangan data.
+#Salah. Wawancara sangat subjektif dan membutuhkan dukungan bukti tambahan.
+~Meninjau dokumen Standard Operating Procedure (SOP) yang telah ditandatangani.
+#Salah. Dokumen SOP hanya menunjukkan prosedur yang dirancang, bukan prosedur yang benar-benar dijalankan di lapangan.
+~Mengobservasi staf TI saat melakukan proses pencadangan data mingguan.
+#Salah. Observasi memiliki kelemahan di mana auditee mungkin bertindak lebih baik hanya karena sedang diamati oleh auditor.
+=Melakukan pengujian ulang (reperformance) oleh auditor secara mandiri menggunakan data sampel.
+#Benar! Reperformance atau melakukan pengujian ulang secara mandiri oleh auditor memberikan bukti fisik dan matematis yang paling andal karena menghilangkan bias dari pihak auditee.
+}
+
+::Domain 1 - 53::
+Seorang auditor TI ingin memastikan apakah semua permintaan akses pengguna baru dalam setahun terakhir telah mendapatkan persetujuan (approval) dari manajer yang berwenang. Jenis pengujian apa yang paling tepat untuk tujuan ini?
+{
+~Substantive testing
+#Salah. Substantive testing menguji akurasi matematis dan integritas data (misalnya kebenaran nilai transaksi).
+=Compliance testing
+#Benar! Compliance testing (pengujian kepatuhan) digunakan untuk menentukan apakah kontrol (seperti prosedur persetujuan) telah diterapkan dan beroperasi sesuai dengan kebijakan yang ditetapkan.
+~Stress testing
+#Salah. Stress testing adalah pengujian kapasitas sistem.
+~Penetration testing
+#Salah. Penetration testing digunakan untuk mencari celah keamanan teknis, bukan mengevaluasi kepatuhan administratif.
+}
+
+::Domain 1 - 54::
+Metode sampling audit mana yang paling sering digunakan oleh IS Auditor ketika melakukan Compliance Testing?
+{
+~Variable sampling
+#Salah. Variable sampling berfokus pada nilai kuantitatif atau moneter, yang lebih cocok untuk substantive testing.
+=Attribute sampling
+#Benar! Attribute sampling digunakan untuk menguji karakteristik (atribut) kualitatif, seperti ada tidaknya tanda tangan persetujuan pada suatu formulir. Hasilnya biasanya dinyatakan dalam persentase tingkat kesalahan (error rate).
+~Stratified sampling
+#Salah. Stratified sampling membagi populasi menjadi beberapa kelompok (strata) sebelum mengambil sampel, umumnya digunakan dalam variable sampling.
+~Difference estimation
+#Salah. Difference estimation adalah teknik dalam variable sampling untuk mengukur perbedaan antara nilai audit dan nilai buku.
+}
+
+::Domain 1 - 55::
+Auditor sedang mencari bukti adanya potensi kecurangan (fraud) berupa transaksi yang melewati batas otorisasi dan disembunyikan dalam populasi data yang sangat besar. Teknik sampling mana yang dirancang khusus untuk menemukan setidaknya satu pengecualian jika tingkat kesalahan dalam populasi berada di atas nol?
+{
+~Stop-or-go sampling
+#Salah. Stop-or-go digunakan untuk meminimalkan ukuran sampel ketika auditor meyakini tingkat kesalahan sangat rendah.
+~Variable sampling
+#Salah. Variable sampling mengestimasi total nilai populasi.
+=Discovery sampling
+#Benar! Discovery sampling digunakan secara spesifik ketika auditor mencoba menemukan setidaknya satu anomali atau kejadian (seperti fraud atau pelanggaran regulasi yang sangat serius) dalam sebuah populasi.
+~Judgmental sampling
+#Salah. Judgmental sampling bersifat non-statistik dan berdasarkan pengalaman auditor, bukan metode probabilitas khusus untuk mendeteksi kecurangan.
+}
+
+::Domain 1 - 56::
+Jika seorang IS Auditor meningkatkan "Confidence Level" (Tingkat Kepercayaan) dari 90% menjadi 95% saat merencanakan pengambilan sampel statistik, apa dampak langsungnya terhadap ukuran sampel (sample size)?
+{
+~Ukuran sampel akan berkurang.
+#Salah. Untuk lebih yakin (confident) terhadap hasil, auditor membutuhkan lebih banyak bukti.
+=Ukuran sampel akan meningkat.
+#Benar! Meningkatkan Confidence Level (misalnya dari 90% ke 95%) berarti auditor menginginkan kepastian yang lebih tinggi, sehingga secara matematis membutuhkan ukuran sampel yang lebih besar.
+~Ukuran sampel tidak berubah, namun tingkat kesalahan yang dapat ditoleransi (tolerable error) akan turun.
+#Salah. Perubahan confidence level memengaruhi sample size jika faktor lain diasumsikan konstan.
+~Ukuran sampel akan bergantung pada judgment manajer auditee.
+#Salah. Dalam statistical sampling, ukuran sampel ditentukan oleh parameter matematika matematis, bukan judgment manajer auditee.
+}
+
+::Domain 1 - 57::
+Dalam pelaksanaan audit, jika auditor mengidentifikasi kelemahan kontrol (control weakness) yang berpotensi menimbulkan kerugian finansial yang signifikan bagi perusahaan secara langsung, apa tindakan PERTAMA yang harus dilakukan auditor?
+{
+~Menunggu hingga pertemuan penutupan audit (closing meeting) untuk melaporkan hal tersebut secara resmi.
+#Salah. Menunda pelaporan isu material yang berisiko tinggi dapat memperbesar kerugian perusahaan.
+~Memperbaiki konfigurasi kontrol tersebut secara langsung di dalam sistem produksi.
+#Salah. Auditor harus menjaga independensi dan tidak boleh mengubah sistem atau melakukan tugas operasional.
+=Segera mengomunikasikan temuan tersebut kepada pihak manajemen yang berwenang (management in charge).
+#Benar! Temuan material atau risiko tinggi yang teridentifikasi selama fieldwork harus segera dikomunikasikan kepada manajemen agar tindakan perbaikan dapat langsung diambil sebelum laporan akhir diterbitkan.
+~Membatalkan sisa prosedur audit yang direncanakan dan fokus sepenuhnya pada investigasi fraud.
+#Salah. Mengubah ruang lingkup audit menjadi investigasi fraud memerlukan persetujuan khusus, auditor harus melaporkan temuan dulu.
+}
+
+::Domain 1 - 58::
+Manfaat UTAMA dari penggunaan Computer-Assisted Audit Techniques (CAATs) seperti Generalized Audit Software (GAS) dalam pelaksanaan pengujian substantif adalah:
+{
+~Menggantikan peran auditor dalam memberikan opini audit (audit opinion).
+#Salah. CAATs adalah alat (tools); opini tetap harus diberikan oleh auditor berdasarkan penilaian profesional.
+=Memungkinkan auditor untuk menguji seluruh populasi data secara independen (100% testing) daripada mengandalkan teknik sampling.
+#Benar! Keuntungan utama CAATs adalah kemampuannya untuk mengimpor dan menganalisis volume data yang sangat besar secara cepat, memungkinkan pengujian 100% populasi tanpa harus bergantung pada sampel.
+~Menghapus kebutuhan untuk menyusun kertas kerja audit (audit working papers).
+#Salah. Hasil pengujian dengan CAATs tetap harus didokumentasikan dalam kertas kerja audit.
+~Memastikan bahwa tidak akan ada kesalahan positif palsu (false positives) selama pengujian.
+#Salah. CAATs tetap dapat menghasilkan false positives yang memerlukan tindak lanjut analitis oleh auditor.
+}
+
+::Domain 1 - 59::
+Sebelum menggunakan Generalized Audit Software (GAS) untuk menganalisis data transaksi milik auditee, langkah PALING PENTING yang harus dilakukan oleh auditor terhadap data tersebut adalah:
+{
+~Memastikan data telah dienkripsi menggunakan standar enkripsi simetris.
+#Salah. Enkripsi adalah kontrol keamanan, namun bukan langkah teknis utama untuk memastikan data siap dianalisis oleh GAS.
+=Melakukan validasi dan rekonsiliasi data untuk memastikan kelengkapan dan keakuratannya.
+#Benar! Sebelum analisis dilakukan, auditor harus memvalidasi data yang ditarik (misal: membandingkan total record/hash total) untuk memastikan integritas, kelengkapan, dan akurasi data awal.
+~Mengubah semua format teks (string) menjadi angka (numeric).
+#Salah. Tidak semua data teks perlu diubah menjadi angka, tergantung pada konteks analisisnya.
+~Menyerahkan perangkat lunak GAS kepada admin database untuk dijalankan agar menghemat waktu.
+#Salah. CAATs harus dijalankan secara independen oleh auditor untuk menjaga keandalan bukti audit.
+}
+
+::Domain 1 - 60::
+Metodologi di mana pengujian kontrol dilakukan secara otomatis, real-time atau near real-time, oleh fungsi audit TI disebut:
+{
+~Continuous Monitoring
+#Salah. Continuous Monitoring biasanya dilakukan oleh pihak manajemen (First or Second Line of Defense) untuk memantau proses operasional mereka sendiri.
+=Continuous Auditing
+#Benar! Continuous Auditing adalah metode yang digunakan secara independen oleh fungsi audit (Third Line of Defense) untuk mengekstrak indikator risiko dan menguji kontrol secara otomatis dan berkesinambungan.
+~Continuous Integration
+#Salah. Ini adalah praktik dalam siklus pengembangan perangkat lunak (DevOps).
+~Agile Auditing
+#Salah. Agile auditing adalah pendekatan manajemen proyek audit, bukan metode teknis ekstraksi data real-time.
+}
+
+::Domain 1 - 61::
+Tujuan utama diadakannya pertemuan penutupan (Closing Meeting / Exit Interview) antara auditor dengan manajemen auditee sebelum menerbitkan laporan akhir adalah untuk:
+{
+~Meminta pihak manajemen menyetujui penambahan anggaran audit untuk tahun depan.
+#Salah. Anggaran audit dibahas pada perencanaan tahunan dengan komite audit, bukan pada closing meeting operasional.
+=Mempresentasikan temuan awal, memastikan akurasi fakta yang disajikan, dan mendiskusikan rencana perbaikan (action plans).
+#Benar! Closing meeting bertujuan untuk memvalidasi fakta (fact-checking), memastikan tidak ada kesalahpahaman, dan mendiskusikan tanggapan manajemen terhadap temuan sebelum laporan difinalisasi.
+~Menyerahkan dokumen kerja audit (working papers) kepada manajemen operasional sebagai referensi.
+#Salah. Working papers adalah milik institusi audit dan tidak diserahkan kepada manajemen auditee.
+~Memulai tahap pelaksanaan prosedur audit substantif.
+#Salah. Prosedur substantif dilakukan pada tahap fieldwork, sebelum closing meeting diselenggarakan.
+}
+
+::Domain 1 - 62::
+Bagian mana dalam laporan audit yang berisi solusi yang diusulkan oleh manajemen mengenai bagaimana dan kapan mereka akan memperbaiki kelemahan (control deficiencies) yang ditemukan auditor?
+{
+~Executive Summary
+#Salah. Executive summary merangkum temuan penting untuk manajemen senior, bukan berisi detail jadwal spesifik perbaikan oleh auditee.
+~Audit Objectives
+#Salah. Objektif audit menyatakan apa yang ingin dicapai dari proses audit tersebut.
+=Management Response / Action Plan
+#Benar! Bagian Tanggapan Manajemen (Management Response) berisi persetujuan/ketidaksetujuan manajemen terhadap temuan, serta rencana tindak lanjut (action plan) lengkap dengan target penyelesaian.
+~Scope Limitations
+#Salah. Scope limitations menjelaskan kendala atau pembatasan area yang tidak dapat diaudit.
+}
+
+::Domain 1 - 63::
+Siapakah yang memiliki tanggung jawab UTAMA untuk mengimplementasikan tindakan perbaikan (corrective actions) guna menyelesaikan temuan yang tercantum dalam laporan audit TI?
+{
+~IS Auditor
+#Salah. IS auditor merekomendasikan perbaikan tetapi tidak bertanggung jawab untuk mengimplementasikannya. Hal itu akan merusak independensi.
+=Pihak Manajemen Auditee (Process Owner)
+#Benar! Manajemen (pemilik proses) memiliki tanggung jawab operasional untuk memperbaiki kontrol yang lemah dan mengimplementasikan rekomendasi.
+~Komite Audit
+#Salah. Komite audit bertugas melakukan pengawasan (oversight), bukan eksekusi operasional perbaikan kontrol.
+~Chief Information Security Officer (CISO)
+#Salah. Meskipun CISO terlibat dalam keamanan, tanggung jawab implementasi spesifik berada pada pemilik proses (business/process owner) yang bersangkutan.
+}
+
+::Domain 1 - 64::
+Dalam fase Follow-up Audit (Tindak Lanjut), apabila auditor menemukan bahwa manajemen telah memutuskan untuk mengabaikan sebuah temuan risiko tinggi dan tidak melakukan perbaikan apapun (Risk Acceptance), apa tindakan yang PALING tepat untuk dilakukan auditor?
+{
+~Memaksa manajemen IT untuk segera memperbaiki temuan tersebut dengan menghentikan sistem operasional.
+#Salah. Auditor tidak memiliki otoritas eksekutif untuk menghentikan operasional.
+~Menghapus temuan tersebut dari sistem pelacakan (issue tracking) karena manajemen sudah membuat keputusan.
+#Salah. Risiko yang diterima tetap harus didokumentasikan dan dilacak status penerimaannya.
+=Mengevaluasi apakah keputusan penerimaan risiko (risk acceptance) tersebut wajar, mendokumentasikannya, dan melaporkannya kepada tingkat manajemen senior atau Komite Audit.
+#Benar! Auditor tidak bisa memaksa perbaikan, namun harus memastikan bahwa risiko tinggi yang diterima oleh manajemen operasional telah diketahui dan disetujui secara sadar oleh level manajemen yang tepat (seperti Direksi atau Komite Audit).
+~Mengubah metodologi pengujian audit tahun berikutnya agar risiko tersebut tidak lagi terdeteksi.
+#Salah. Menutupi risiko adalah pelanggaran etika profesional.
+}
+
+::Domain 1 - 65::
+Seorang auditor menemukan bahwa staf secara rutin berbagi kata sandi administrator untuk mempercepat penyelesaian tiket dukungan TI. Auditor mengonfirmasi fakta ini melalui pengamatan dan wawancara. Ketika diangkat di closing meeting, manajer TI menyangkal temuan tersebut dan menolak memberikan Management Response. Langkah yang tepat bagi auditor adalah:
+{
+~Menghapus temuan tersebut dari laporan karena manajemen tidak setuju.
+#Salah. Auditor tidak boleh mengubah temuan faktual hanya karena manajemen tidak menyukainya.
+=Tetap memasukkan temuan tersebut ke dalam laporan akhir dan mencantumkan bahwa manajemen memilih untuk tidak memberikan tanggapan.
+#Benar! Jika fakta telah tervalidasi oleh bukti audit, temuan harus tetap dilaporkan. Penolakan manajemen untuk merespons juga merupakan informasi penting yang harus didokumentasikan dalam laporan.
+~Merekayasa ulang sampel pengujian untuk menghasilkan hasil yang memuaskan manajer TI.
+#Salah. Ini adalah pelanggaran integritas dan objektivitas yang sangat serius.
+~Menahan laporan audit tanpa batas waktu hingga manajer TI setuju untuk menandatanganinya.
+#Salah. Laporan audit harus diterbitkan tepat waktu; tidak adanya tanggapan tidak boleh menghentikan penerbitan laporan.
+}
+
+::Domain 1 - 66::
+Dokumentasi kertas kerja (Audit Working Papers) sangat penting dalam proses eksekusi audit. Karakteristik UTAMA dari kertas kerja yang baik adalah:
+{
+~Ditulis sedemikian rupa sehingga hanya auditor utama yang mengerjakannya yang dapat memahaminya.
+#Salah. Kertas kerja harus cukup jelas agar dapat dipahami oleh pihak ketiga yang kompeten.
+=Harus dapat berdiri sendiri (stand-alone) dan memungkinkan auditor lain yang independen untuk mengulangi proses pengujian dan mencapai kesimpulan yang sama.
+#Benar! Prinsip fundamental dari kertas kerja audit adalah kemampuannya untuk mendokumentasikan jejak audit secara lengkap sehingga memberikan reperformance capability bagi reviewer.
+~Hanya mencakup data yang mendukung opini positif dan mengecualikan anomali.
+#Salah. Semua sampel dan hasil pengujian (baik positif maupun anomali) harus didokumentasikan.
+~Diserahkan secara otomatis kepada auditee setiap akhir bulan.
+#Salah. Kertas kerja merupakan milik departemen audit dan umumnya bersifat rahasia terhadap auditee.
+}
+
+::Domain 1 - 67::
+Dalam teknik pengumpulan bukti, metode "Inquiry" (permintaan keterangan) sering digunakan. Kelemahan terbesar dari metode ini sebagai bukti audit tunggal adalah:
+{
+~Sangat memakan biaya dan waktu implementasi yang lama.
+#Salah. Inquiry justru salah satu metode yang paling cepat dan murah.
+~Mengharuskan auditor memiliki sertifikasi sistem yang diaudit.
+#Salah. Tidak ada keharusan teknis seperti itu untuk melakukan inquiry.
+=Bersifat subjektif dan kurang dapat diandalkan apabila tidak dikuatkan (corroborated) dengan bentuk bukti audit lainnya.
+#Benar! Keterangan dari staf atau manajemen adalah opini atau representasi lisan, yang rentan terhadap bias atau kesalahan ingatan, sehingga harus didukung oleh observasi, inspeksi, atau pengujian substantif.
+~Terlalu teknis sehingga manajemen operasional jarang memahami pertanyaannya.
+#Salah. Inquiry dapat disesuaikan tingkat teknisnya sesuai lawan bicara.
+}
+
+::Domain 1 - 68::
+Saat mengeksekusi audit pengendalian logikal akses, auditor menggunakan metode "Stop-or-go sampling". Manakah dari skenario berikut yang merepresentasikan tujuan utama penggunaan metode ini?
+{
+~Auditor menduga banyak kontrol yang tidak berjalan, sehingga mencoba mencari fraud.
+#Salah. Jika diduga banyak masalah, Discovery atau Attribute sampling reguler lebih tepat.
+=Auditor meyakini bahwa tingkat kesalahan sangat rendah dan ingin menghentikan pengujian secepat mungkin untuk menghemat waktu setelah asuransi minimum tercapai.
+#Benar! Stop-or-go sampling dirancang untuk meminimalkan ukuran sampel ketika auditor berharap tidak menemukan kesalahan (atau sangat sedikit kesalahan) di dalam populasi.
+~Auditor ingin mengelompokkan akses jaringan berdasarkan departemen pengguna.
+#Salah. Mengelompokkan populasi disebut Stratified sampling.
+~Auditor ingin mengekspor seluruh tabel log database ke dalam perangkat CAATs.
+#Salah. Menggunakan CAATs untuk seluruh data adalah pengujian 100%, bukan sampling.
+}
+
+::Domain 1 - 69::
+Dalam menyusun laporan hasil audit TI, prinsip mana yang menjamin bahwa laporan tersebut menyajikan temuan secara berimbang (balanced)?
+{
+~Hanya melaporkan kelemahan yang bernilai kerugian moneter lebih dari seribu dolar.
+#Salah. Materialitas tidak selalu berbentuk moneter (contoh: risiko kepatuhan/reputasi).
+~Menggunakan bahasa teknis tingkat tinggi di seluruh dokumen agar terlihat profesional.
+#Salah. Laporan harus menggunakan bahasa yang dipahami oleh berbagai pembaca (termasuk non-teknis).
+=Menyertakan konteks pencapaian positif auditee selain melaporkan kelemahan yang diidentifikasi.
+#Benar! Laporan yang berimbang (balanced reporting) mencakup pengakuan atas perbaikan yang telah dilakukan manajemen atau kontrol yang berjalan baik, bukan hanya berfokus pada kesalahan semata.
+~Mempublikasikan laporan tersebut ke media publik eksternal.
+#Salah. Laporan audit internal bersifat rahasia untuk konsumsi pihak internal (manajemen dan dewan).
+}
+
+::Domain 1 - 70::
+Manajemen telah menerapkan kontrol kompensasi yang baru setelah audit sebelumnya. Saat melakukan follow-up audit, cara TERBAIK bagi auditor untuk menilai kecukupan kontrol kompensasi tersebut adalah dengan:
+{
+~Membaca deskripsi kontrol baru pada kebijakan perusahaan yang diperbarui.
+#Salah. Membaca kebijakan tidak membuktikan efektivitas operasional kontrol tersebut di lapangan.
+~Meminta manajer terkait menandatangani surat pernyataan bahwa kontrol berjalan efektif.
+#Salah. Surat pernyataan hanyalah klaim administratif (Inquiry/Representation), bukan bukti substantif.
+=Merancang dan melaksanakan pengujian substantif atau kepatuhan secara langsung pada kontrol kompensasi yang baru tersebut.
+#Benar! Auditor harus memperoleh bukti empiris melalui pengujian (testing) secara langsung untuk membuktikan bahwa kontrol yang baru diterapkan benar-benar beroperasi dengan efektif.
+~Menutup temuan segera karena niat manajemen sudah terlihat dari inisiatif implementasi.
+#Salah. Niat tidak setara dengan penyelesaian risiko; kontrol harus diuji.
+}
+
+::Domain 1 - 71::
+Apa langkah terakhir dalam proses metodologi audit secara keseluruhan setelah pelaporan (Reporting) selesai?
+{
+~Melakukan Penilaian Risiko (Risk Assessment).
+#Salah. Ini adalah langkah awal pada fase Perencanaan (Planning).
+=Melakukan Tindak Lanjut (Follow-up) untuk memastikan temuan telah diatasi.
+#Benar! Fase audit diakhiri dengan aktivitas follow-up (tindak lanjut), yang memantau dan memvalidasi apakah tindakan korektif manajemen dari laporan audit telah dilaksanakan secara memadai.
+~Melaksanakan pengujian kontrol otomatis (CAATs).
+#Salah. CAATs dilakukan selama fase eksekusi (Fieldwork).
+~Menyusun Audit Charter yang baru.
+#Salah. Audit charter adalah dokumen tata kelola berkelanjutan, tidak diubah secara rutin di setiap akhir audit proyek.
+}
+
+::Domain 1 - 72::
+Dalam mengaudit prosedur perhitungan inventaris perangkat keras, auditor menggunakan Stratified Sampling. Apa alasan utama penggunaan teknik ini?
+{
+~Untuk memastikan perangkat lunak tidak terkena virus selama audit.
+#Salah. Ini tidak terkait dengan sampling.
+=Untuk membagi inventaris keras ke dalam kelas yang berbeda (misal: server, laptop, monitor) sehingga pengujian pada perangkat bernilai tinggi mendapatkan proporsi sampel yang lebih besar.
+#Benar! Stratified sampling digunakan ketika ada variasi ekstrim dalam populasi. Membagi populasi ke dalam subkelompok (strata) berdasarkan nilai atau risiko memungkinkan asuransi yang lebih efisien.
+~Untuk menghentikan audit jika ditemukan satu saja perangkat yang hilang.
+#Salah. Ini lebih merupakan konsep dari Discovery atau Stop-or-go sampling.
+~Untuk melakukan pemindaian barcode seluruh inventaris menggunakan aplikasi mobile.
+#Salah. Pemindaian keseluruhan (100%) bukan lagi merupakan bentuk sampling statistik.
+}
+
+::Domain 1 - 73::
+Sebuah temuan audit menyatakan bahwa "Akses root ke server database produksi tidak memiliki log aktivitas (audit trail)". Apa yang merupakan "Risiko" (Dampak) yang paling tepat dituliskan di laporan audit untuk temuan ini?
+{
+~Manajemen tidak mematuhi kebijakan keamanan informasi internal bab 4.1.
+#Salah. Ini adalah pernyataan Kondisi/Kriteria, bukan dampak dari risiko tersebut.
+~Auditor harus menghabiskan lebih banyak waktu untuk mengumpulkan bukti.
+#Salah. Dampak di laporan audit mengacu pada risiko bisnis/operasional organisasi, bukan dampak pada beban kerja auditor.
+=Modifikasi data yang tidak sah (unauthorized changes) dapat terjadi tanpa bisa dilacak, membahayakan integritas sistem keuangan.
+#Benar! Dampak/Risiko (Risk/Effect) menjelaskan konsekuensi bisnis yang akan diterima oleh organisasi jika kelemahan (ketiadaan audit trail) tersebut dieksploitasi.
+~Aplikasi pemantauan pihak ketiga harus segera diinstal di semua server.
+#Salah. Ini adalah Rekomendasi (Recommendation), bukan penjelasan risiko.
+}
+
+::Domain 1 - 74::
+Dalam fase pelaporan, Executive Summary dalam laporan audit dirancang utamanya untuk dibaca oleh:
+{
+~System Administrators dan Network Engineers.
+#Salah. Administrator lebih membutuhkan bagian laporan rinci teknis untuk melakukan perbaikan konfigurasi.
+~Vendor pihak ketiga yang menyediakan layanan aplikasi.
+#Salah. Laporan audit jarang dibagikan mentah-mentah ke vendor.
+=Manajemen Senior (C-Level) dan Komite Audit (Dewan Direksi).
+#Benar! Executive Summary dirancang agar ringkas dan berfokus pada risiko bisnis secara keseluruhan (high-level impact), sehingga tepat untuk Manajemen Senior dan Komite Audit yang memiliki waktu terbatas.
+~Staf operasional helpdesk IT harian.
+#Salah. Staf helpdesk tidak memiliki kapasitas mengambil keputusan strategis dari sebuah ringkasan eksekutif.
+}
+
+::Domain 1 - 75::
+"Tingkat deviasi maksimum dari suatu kontrol yang masih dapat diterima oleh auditor tanpa mengubah penilaian keandalan atas kontrol tersebut" merupakan pengertian dari parameter sampling:
+{
+~Expected error rate
+#Salah. Expected error rate adalah estimasi tingkat kesalahan yang auditor prediksikan *sebelum* mengambil sampel.
+~Confidence level
+#Salah. Confidence level adalah tingkat kepastian (persentase) bahwa sampel mencerminkan populasi sesungguhnya.
+=Tolerable error rate
+#Benar! Tolerable error rate adalah batas ambang kesalahan tertinggi yang bersedia diterima auditor. Jika kesalahan aktual dalam sampel melebihi batas ini, auditor tidak bisa mengandalkan kontrol tersebut.
+~Precision
+#Salah. Precision adalah kisaran variasi yang dapat diterima antara estimasi sampel dan nilai aktual populasi.
+}
+
+::Domain 1 - 76::
+Dalam metode sampling statistik, risiko bahwa seorang auditor menyimpulkan bahwa pengendalian internal berjalan efektif padahal kenyataannya tidak (Risk of Overreliance / Beta Risk) secara langsung akan berdampak pada:
+{
+~Efisiensi pelaksanaan audit.
+#Salah. Menilai kontrol lebih efektif dari yang sebenarnya justru membuat auditor mengurangi pengujian substantif, sehingga audit terlihat 'efisien' namun tidak efektif.
+=Efektivitas pencapaian tujuan audit.
+#Benar! Jika auditor terlalu mengandalkan kontrol yang sebenarnya lemah (overreliance), auditor akan gagal mendeteksi kesalahan material, yang merusak efektivitas audit secara keseluruhan.
+~Peningkatan ukuran sampel secara drastis.
+#Salah. Overreliance biasanya menyebabkan ukuran sampel substantif yang lebih kecil, bukan lebih besar.
+~Penurunan inherent risk dari sistem operasional.
+#Salah. Inherent risk tidak dapat diubah oleh hasil sampling auditor.
+}
+
+::Domain 1 - 77::
+Saat melakukan pengujian terhadap integritas file master (master file) vendor, auditor menggunakan perangkat lunak audit untuk mengidentifikasi nama vendor yang memiliki alamat yang sama dengan alamat karyawan internal. Teknik analisis data ini disebut sebagai:
+{
+~Data classification
+#Salah. Klasifikasi data digunakan untuk mengkategorikan sensitivitas data, bukan mencari kecocokan anomali.
+~Trend analysis
+#Salah. Analisis tren melihat pola pergerakan data dari waktu ke waktu.
+=Data matching / Data joining
+#Benar! Menggabungkan atau mencocokkan (matching) dua set data yang berbeda (master vendor dan master karyawan) berdasarkan field tertentu (alamat) adalah teknik analitik umum untuk mendeteksi potensi fraud.
+~Regression testing
+#Salah. Regression testing adalah pengujian sistem untuk memastikan perubahan kode tidak merusak fitur yang sudah ada.
+}
+
+::Domain 1 - 78::
+Sebuah tim audit sedang mereview temuan sebelum menyusun laporan akhir. Terdapat satu temuan kritis terkait tidak adanya firewall di segmen jaringan baru. Namun, staf TI memberikan bukti bahwa mereka telah mengimplementasikan Host-based Intrusion Prevention System (HIPS) di setiap server pada segmen tersebut. Apa tindakan terbaik auditor?
+{
+~Menghapus temuan sama sekali karena mitigasi telah dilakukan.
+#Salah. Firewall (network-level) dan HIPS (host-level) memiliki lapisan keamanan yang berbeda; risiko ketiadaan perlindungan perimeter jaringan mungkin masih ada.
+~Mengabaikan bukti HIPS karena tidak sesuai dengan standar firewall perimeter.
+#Salah. Auditor harus selalu mempertimbangkan semua kontrol kompensasi yang ada.
+=Mengevaluasi apakah HIPS tersebut secara memadai memitigasi risiko ketiadaan firewall perimeter, dan menyesuaikan tingkat risiko pada temuan di laporan.
+#Benar! Auditor harus menilai efektivitas compensating control (HIPS). Jika memadai, temuan tetap ada namun tingkat risikonya (risk rating) dapat diturunkan.
+~Melaporkan staf TI ke manajemen karena mengimplementasikan sistem yang salah.
+#Salah. HIPS bukanlah sistem yang salah, hanya berbeda pendekatan.
+}
+
+::Domain 1 - 79::
+Manakah dari karakteristik bukti audit berikut yang merujuk pada "hubungan logis dan relevansi langsung" antara bukti yang dikumpulkan dengan objektif audit yang sedang diuji?
+{
+~Reliability
+#Salah. Reliability merujuk pada keandalan atau objektivitas sumber bukti.
+~Sufficiency
+#Salah. Sufficiency merujuk pada kecukupan jumlah bukti.
+=Relevance
+#Benar! Bukti audit harus relevan (relevance), artinya bukti tersebut secara logis terhubung dengan kontrol atau kriteria yang sedang dievaluasi oleh auditor.
+~Timeliness
+#Salah. Timeliness mengacu pada apakah bukti tersebut mewakili periode waktu yang diaudit.
+}
+
+::Domain 1 - 80::
+Dalam sebuah audit kepatuhan terhadap kebijakan kata sandi (password policy), auditor meminta database administrator untuk mengekstrak tabel pengaturan kata sandi. Untuk memastikan bahwa data yang diekstrak tidak dimodifikasi sebelum diserahkan kepada auditor, mekanisme kontrol apa yang PALING tepat diminta oleh auditor?
+{
+~Data tersebut dikirimkan melalui email yang dienkripsi.
+#Salah. Enkripsi email melindungi data dari pihak luar, namun tidak mencegah administrator memodifikasi data sebelum dikirim.
+~Data tersebut dicetak (hardcopy) dan ditandatangani oleh administrator.
+#Salah. Hasil cetak tidak menjamin integritas data awal karena administrator masih bisa mengeditnya sebelum mencetak.
+=Auditor meminta administrator untuk menghasilkan nilai hash kriptografis (cryptographic hash) dari file log sesaat setelah diekstrak di hadapan auditor.
+#Benar! Menghasilkan nilai hash segera setelah ekstraksi memberikan jaminan integritas (non-repudiation) bahwa file tersebut tidak mengalami alterasi setelahnya.
+~Auditor melakukan wawancara dengan administrator terkait proses ekstraksinya.
+#Salah. Wawancara tidak memberikan bukti teknis mengenai integritas file data.
+}
+
+::Domain 1 - 81::
+Jika seorang IS Auditor menemukan bahwa auditee telah menolak memberikan akses ke sistem utama yang merupakan inti dari ruang lingkup audit, bagaimana dampak dari pembatasan (scope limitation) ini terhadap laporan audit?
+{
+~Auditor harus memberikan opini "Unqualified" dengan catatan tambahan di lampiran.
+#Salah. Pembatasan ruang lingkup yang material mencegah auditor memberikan opini wajar tanpa pengecualian (unqualified).
+~Laporan audit harus dibatalkan seluruhnya dan tidak diterbitkan.
+#Salah. Laporan tetap harus diterbitkan untuk menginformasikan manajemen senior mengenai pembatasan akses tersebut.
+=Auditor harus mengeluarkan opini "Qualified" atau "Disclaimer", serta menjelaskan pembatasan akses secara eksplisit di dalam laporan.
+#Benar! Jika pembatasan sangat material hingga auditor tidak bisa mengumpulkan bukti yang cukup, auditor harus memberikan opini wajar dengan pengecualian (qualified) atau menolak memberikan opini (disclaimer of opinion).
+~Auditor harus mengganti metode audit dengan wawancara manajemen secara eksklusif.
+#Salah. Wawancara saja tidak cukup untuk memenuhi standar keandalan bukti audit.
+}
+
+::Domain 1 - 82::
+Pengujian substantif (Substantive Testing) yang melibatkan evaluasi perbandingan saldo keuangan atau data operasional dengan ekspektasi logis auditor, tren historis, atau rasio industri disebut sebagai:
+{
+~Tests of Details
+#Salah. Test of details melibatkan pengujian kebenaran transaksi satu per satu.
+~Compliance Testing
+#Salah. Compliance testing menguji keberlakuan prosedur/kontrol.
+=Analytical Procedures
+#Benar! Prosedur analitik (Analytical Procedures) melibatkan perbandingan data yang diharapkan (ekspektasi) dengan data aktual untuk mengidentifikasi fluktuasi tak terduga yang memerlukan investigasi lebih lanjut.
+~Discovery Sampling
+#Salah. Ini adalah teknik pengambilan sampel.
+}
+
+::Domain 1 - 83::
+Saat meninjau temuan audit bersama manajemen TI pada pertemuan penutupan (closing meeting), manajer TI bersikeras bahwa sebuah temuan risiko menengah (medium risk) tidak relevan dan menolak merencanakan perbaikan. Apa yang harus dicantumkan auditor dalam laporan akhir?
+{
+~Auditor mengubah status temuan menjadi "Closed" karena ditolak manajemen.
+#Salah. Auditor tidak boleh menutup temuan yang belum dimitigasi hanya karena manajemen tidak setuju.
+=Auditor mempertahankan temuan tersebut dalam laporan dan mendokumentasikan ketidaksetujuan manajemen beserta alasan mereka dalam kolom tanggapan (Management Response).
+#Benar! Pendekatan pelaporan yang objektif mengharuskan temuan tetap dicatat, dengan mencantumkan secara adil tanggapan dan alasan penolakan manajemen untuk dievaluasi oleh Komite Audit.
+~Auditor segera meningkatkan level risiko temuan tersebut menjadi "High" sebagai bentuk sanksi ketidakpatuhan.
+#Salah. Peringkat risiko didasarkan pada dampak dan probabilitas objektif, bukan pada sikap manajemen.
+~Auditor menghapus temuan tersebut agar laporan akhir dapat segera ditandatangani.
+#Salah. Ini melanggar integritas dan kode etik profesi auditor.
+}
+
+::Domain 1 - 84::
+Dalam konteks Continuous Auditing, jika modul analitik otomatis mendeteksi anomali pada sebuah transaksi yang melanggar parameter kontrol, langkah selanjutnya yang biasanya dilakukan sistem adalah:
+{
+~Sistem secara otomatis menghapus transaksi tersebut dari database produksi.
+#Salah. Sistem audit biasanya bersifat read-only dan tidak boleh mengubah atau menghapus data produksi.
+~Sistem secara otomatis mengubah parameter risiko (risk appetite) perusahaan.
+#Salah. Risk appetite ditentukan oleh dewan direksi/manajemen, bukan diubah otomatis oleh sistem.
+=Sistem memicu peringatan (alert) secara real-time atau berkala kepada tim audit untuk diinvestigasi lebih lanjut.
+#Benar! Konsep utamanya adalah menghasilkan peringatan (exception reporting) agar auditor atau manajemen dapat segera melakukan investigasi terhadap anomali transaksi tersebut.
+~Sistem menghentikan seluruh aktivitas server (server shutdown) untuk mencegah kerugian.
+#Salah. Ini akan menyebabkan denial of service pada bisnis, yang dampaknya bisa lebih parah.
+}
+
+::Domain 1 - 85::
+Apa yang menjadi tujuan dari Quality Assurance and Improvement Program (QAIP) di dalam departemen Audit Internal TI?
+{
+~Mengevaluasi kualitas dari aplikasi perangkat lunak yang dikembangkan oleh tim developer perusahaan.
+#Salah. Itu adalah fungsi dari tim Software Quality Assurance (SQA) operasional.
+=Memberikan keyakinan bahwa aktivitas audit internal dilakukan secara efektif, efisien, dan mematuhi standar profesi audit yang berlaku.
+#Benar! QAIP dirancang khusus untuk memonitor, menilai, dan meningkatkan kualitas dari fungsi dan proses audit internal itu sendiri.
+~Menyusun laporan keuangan kuartalan bebas salah saji bagi direksi.
+#Salah. Ini adalah tanggung jawab dari departemen Akuntansi/Keuangan.
+~Memastikan tidak ada temuan (zero defect) pada setiap pelaksanaan audit.
+#Salah. Tujuan audit bukan untuk memastikan ketiadaan temuan, melainkan melaporkan kondisi apa adanya.
+}
+
+::Domain 1 - 86::
+Seorang auditor menemukan bahwa jumlah lisensi perangkat lunak yang digunakan melebihi jumlah yang dibeli secara resmi. Bukti terbaik untuk memvalidasi jumlah instalasi aktual pada seluruh komputer perusahaan adalah:
+{
+~Faktur pembelian lisensi perangkat lunak dari vendor.
+#Salah. Faktur hanya menunjukkan berapa banyak yang dibeli, bukan berapa banyak yang sebenarnya diinstal.
+~Laporan jumlah karyawan dari departemen Sumber Daya Manusia.
+#Salah. Tidak semua karyawan menggunakan perangkat lunak tersebut, jadi ini bukan metrik yang akurat.
+=Log inventaris otomatis yang dihasilkan oleh alat manajemen konfigurasi pusat (centralized configuration management tool).
+#Benar! Log dari sistem manajemen terpusat (seperti SCCM) memberikan bukti paling kuat dan langsung mengenai berapa banyak perangkat lunak yang secara aktual terinstal di jaringan operasional.
+~Wawancara dengan setiap karyawan mengenai perangkat lunak apa saja yang mereka gunakan.
+#Salah. Wawancara tidak praktis, rentan kesalahan memori, dan tidak seakurat log sistem.
+}
+
+::Domain 1 - 87::
+Menurut pedoman tindak lanjut (Follow-up), faktor manakah yang paling menentukan KAPAN seorang auditor harus melakukan evaluasi tindak lanjut terhadap suatu temuan?
+{
+~Tersedianya anggaran perjalanan bagi tim audit.
+#Salah. Ini adalah kendala logistik, bukan faktor penentu utama.
+~Siklus audit tahunan berikutnya (harus menunggu tepat satu tahun).
+#Salah. Beberapa temuan kritis mungkin perlu ditindaklanjuti lebih cepat, tidak harus menunggu tahun depan.
+=Berdasarkan tingkat risiko temuan dan jadwal target penyelesaian yang telah disepakati oleh manajemen.
+#Benar! Jadwal tindak lanjut didorong oleh seberapa tinggi risiko temuan tersebut dan kapan manajemen berjanji untuk menyelesaikannya.
+~Permintaan dari vendor perangkat keras eksternal.
+#Salah. Vendor eksternal tidak mendikte jadwal audit internal.
+}
+
+::Domain 1 - 88::
+Auditor ditugaskan untuk mengidentifikasi apakah terdapat duplikasi dalam pembayaran invoice (faktur). Teknik CAATs manakah yang paling tepat untuk digunakan?
+{
+~Sequence check
+#Salah. Pengecekan urutan mencari dokumen yang hilang (missing sequence), bukan duplikasi pembayaran.
+~Reasonableness check
+#Salah. Pengecekan kelayakan menilai apakah suatu nilai masuk akal (misal, lembur 100 jam sehari tidak masuk akal), bukan mendeteksi duplikasi.
+=Duplicate key analysis (pengujian duplikasi pada elemen kunci).
+#Benar! Menggunakan CAATs untuk mencari record dengan nomor faktur, jumlah, dan vendor yang sama (duplicate keys) adalah cara paling tepat untuk menemukan duplikasi pembayaran.
+~Check digit verification
+#Salah. Check digit digunakan untuk memvalidasi akurasi entri nomor identifikasi (seperti nomor kartu kredit).
+}
+
+::Domain 1 - 89::
+Dalam konteks pembuktian audit, dokumen internal (seperti memo yang dibuat oleh manajer auditee) dinilai tingkat keandalannya (reliability) lebih rendah dibandingkan dengan dokumen eksternal (seperti laporan bank) karena:
+{
+~Dokumen internal sering kali tidak dicetak pada kertas resmi.
+#Salah. Format cetakan tidak menentukan keandalan inheren.
+~Dokumen internal selalu berisi informasi yang kedaluwarsa.
+#Salah. Dokumen internal bisa jadi sangat up-to-date.
+=Dokumen internal lebih rentan terhadap manipulasi atau bias oleh pihak auditee sendiri.
+#Benar! Bukti yang berasal dari pihak eksternal dan independen dianggap lebih andal karena terhindar dari potensi manipulasi internal (conflict of interest) oleh manajemen yang sedang diaudit.
+~Dokumen eksternal selalu ditinjau oleh pemerintah.
+#Salah. Tidak semua dokumen eksternal diawasi oleh pemerintah.
+}
+
+::Domain 1 - 90::
+Seorang auditor menemukan celah keamanan minor pada server pengembangan yang tingkat risikonya sangat rendah, sementara manajemen sedang fokus pada perbaikan sistem core banking yang kritis. Bagaimana sebaiknya celah keamanan minor ini dilaporkan?
+{
+~Dimasukkan dalam laporan utama sebagai temuan "High Risk" agar mendapat perhatian manajemen.
+#Salah. Menaikkan level risiko secara artifisial melanggar prinsip objektivitas.
+~Diabaikan sama sekali dan tidak perlu didokumentasikan di kertas kerja.
+#Salah. Semua temuan, sekecil apa pun, harus didokumentasikan di kertas kerja audit.
+=Didokumentasikan secara resmi dan dikomunikasikan kepada manajemen tingkat operasional (manajemen menengah) melalui memo terpisah agar laporan utama fokus pada risiko krusial.
+#Benar! Praktik yang baik adalah mengomunikasikan temuan minor langsung ke tingkat manajemen operasional, sementara temuan material diangkat ke manajemen senior (Executive Summary) agar laporan tidak dipenuhi informasi yang mengalihkan perhatian.
+~Dilaporkan langsung kepada dewan direksi agar manajer operasional segera dipecat.
+#Salah. Hal ini melanggar rantai komando (chain of reporting) dan tidak proporsional dengan risiko temuan.
+}
+
+::Domain 1 - 91::
+Metode pengambilan sampel (sampling) di mana setiap unit dalam populasi memiliki kesempatan (probabilitas) yang sama dan diketahui untuk dipilih, disebut sebagai:
+{
+~Judgmental sampling
+#Salah. Ini didasarkan pada opini auditor, bukan probabilitas matematis.
+=Statistical sampling
+#Benar! Sampling statistik menggunakan teori probabilitas matematis di mana setiap item memiliki peluang acak yang sama untuk dipilih, memungkinkan pengukuran kuantitatif terhadap sampling risk.
+~Haphazard sampling
+#Salah. Haphazard adalah pemilihan tanpa pola khusus (non-statistik), namun tidak menjamin probabilitas yang sama karena ada bias tidak sadar manusia.
+~Convenience sampling
+#Salah. Ini adalah memilih item yang paling mudah diakses, bukan acak statistik.
+}
+
+::Domain 1 - 92::
+Manakah dari elemen berikut ini yang HARUS selalu didokumentasikan dalam kertas kerja audit (working papers) terkait dengan temuan (finding)?
+{
+~Hanya kondisi aktual (Condition) tanpa perlu menyebutkan aturannya.
+#Salah. Temuan membutuhkan kriteria perbandingan.
+~Tanda tangan setuju dari seluruh staf departemen TI.
+#Salah. Persetujuan tertulis setiap staf tidak diwajibkan, cukup persetujuan manajer terkait di laporan akhir.
+=Kondisi (Condition), Kriteria (Criteria), Penyebab (Cause), dan Dampak/Risiko (Effect/Risk).
+#Benar! Keempat elemen ini (Condition, Criteria, Cause, Effect) adalah struktur fundamental (Atribut Temuan) yang wajib didokumentasikan dalam penyusunan temuan audit yang berkualitas.
+~Alamat rumah dan kontak pribadi staf yang melakukan kesalahan.
+#Salah. Audit berfokus pada kelemahan proses dan kontrol, bukan menargetkan (witch-hunt) privasi individu tertentu.
+}
+
+::Domain 1 - 93::
+Jika auditor mengidentifikasi sebuah kelemahan material (material weakness), tindakan mitigasi paling ideal yang menjadi tanggung jawab auditor adalah:
+{
+~Merancang kode perangkat lunak (patch) untuk memperbaiki sistem secara langsung.
+#Salah. Auditor dilarang keras merancang atau mengubah sistem produksi (independensi).
+~Memaksa CISO menandatangani surat pengunduran diri jika gagal memperbaiki.
+#Salah. Auditor tidak memiliki otoritas personalia.
+=Memberikan rekomendasi perbaikan (recommendation) yang konstruktif dan selaras dengan tujuan bisnis kepada manajemen.
+#Benar! Tugas auditor adalah mengidentifikasi masalah dan memberikan rekomendasi yang konstruktif untuk memitigasi kelemahan tersebut; manajemenlah yang memutuskan implementasinya.
+~Memperbaiki kelemahan tersebut secara diam-diam untuk melindungi reputasi auditee.
+#Salah. Hal ini merupakan pelanggaran serius terhadap prosedur etika dan pelaporan audit.
+}
+
+::Domain 1 - 94::
+Sebuah perusahaan memiliki anak perusahaan di luar negeri dengan proses TI yang terpisah. Tim audit pusat (Corporate Audit) berencana menggunakan hasil kerja tim audit eksternal lokal (di luar negeri) untuk tahap pengujian. Berdasarkan standar ISACA, apa yang wajib dinilai oleh tim audit pusat sebelum mengandalkan hasil kerja tersebut?
+{
+~Gaji dan insentif dari tim audit lokal.
+#Salah. Kompensasi tim eksternal tidak relevan dengan keandalan asuransi.
+~Sertifikasi produk perangkat keras yang digunakan tim audit lokal.
+#Salah. Bukan fokus utama dari penilaian penyedia jasa.
+=Kompetensi profesional, objektivitas, independensi, dan metodologi pengujian dari tim audit lokal tersebut.
+#Benar! IS Auditing Standards mengharuskan auditor utama (Corporate) untuk mengevaluasi kompetensi, objektivitas, independensi, dan kualitas metodologi dari auditor atau ahli lain (eksternal/pihak ketiga) sebelum menggunakan bukti mereka.
+~Kemampuan tim audit lokal untuk menulis laporan akhir dalam berbagai bahasa asing.
+#Salah. Keahlian penerjemahan bukan tolok ukur utama kompetensi asuransi.
+}
+
+::Domain 1 - 95::
+Dalam pelaksanaan audit proyek pengembangan sistem (SDLC), IS auditor mendapati bahwa proyek tertinggal jauh dari jadwal dan melebihi anggaran. Wawancara dengan Project Manager (PM) menunjukkan kepanikan. Teknik audit paling tepat untuk mengevaluasi status rill dari proyek adalah:
+{
+~Hanya menggunakan keterangan tertulis (Inquiry) dari Project Manager.
+#Salah. Keterangan PM yang panik atau mencoba menutupi kegagalan sangat subjektif.
+~Menunggu hingga proyek selesai dikembangkan lalu melakukan audit pasca-implementasi.
+#Salah. Jika proyek bermasalah, menunda audit justru akan menambah kerugian yang fatal.
+=Melakukan inspeksi terhadap metrik proyek terukur seperti persentase kode selesai vs modul teruji (Earned Value Analysis) dan meninjau notulensi rapat komite pengarah (Steering Committee).
+#Benar! Melakukan peninjauan dokumen progres objektif, metrik keuangan proyek, dan keputusan Steering Committee memberikan bukti independen dan faktual mengenai keadaan proyek tersebut.
+~Membatalkan audit tersebut karena ruang lingkup telah berubah dari jadwal awal.
+#Salah. Penundaan jadwal adalah objek dari temuan audit (inefisiensi/risiko manajemen proyek), bukan alasan membatalkan audit.
+}
+
+::Domain 1 - 96::
+Apa perbedaan mendasar antara Data Analytics dalam audit (seperti menggunakan GAS) dengan Control Self-Assessment (CSA)?
+{
+~Data Analytics dilakukan oleh manajemen, sedangkan CSA dilakukan secara independen oleh auditor.
+#Salah. Sebaliknya; manajemen berpartisipasi dalam CSA, sedangkan auditor yang mandiri melakukan Data Analytics.
+=Data Analytics bersifat kuantitatif berdasarkan ekstraksi data historis/transaksi, sedangkan CSA bersifat kualitatif berdasarkan persepsi dan penilaian dari para pemilik proses bisnis.
+#Benar! Data Analytics berfokus pada fakta angka dan ekstraksi data sistem (kuantitatif), sementara CSA sangat bergantung pada persepsi dan wawancara manajer/karyawan mengenai kesadaran kontrol (kualitatif).
+~Data Analytics hanya dapat mendeteksi risiko eksternal, sedangkan CSA mengukur risiko internal.
+#Salah. Keduanya dapat mengevaluasi risiko internal perusahaan.
+~Data Analytics lebih memakan waktu dan biaya dibandingkan penyelenggaraan lokakarya CSA.
+#Salah. Analitik data bisa jauh lebih efisien ketika diotomatisasi.
+}
+
+::Domain 1 - 97::
+Dalam struktur komunikasi laporan, audiens utama dari sebuah Laporan Audit Detail (Detailed Audit Report) yang memuat temuan teknis spesifik (seperti parameter konfigurasi server atau log database) adalah:
+{
+~Dewan Direksi (Board of Directors).
+#Salah. Direksi membutuhkan ringkasan eksekutif tingkat tinggi mengenai risiko bisnis.
+~Pemegang saham (Shareholders).
+#Salah. Pemegang saham jarang menerima laporan audit operasional TI yang teknis.
+=Manajemen TI Operasional dan staf teknis (Process Owners).
+#Benar! Laporan teknis yang mendetail ditujukan kepada pemilik proses atau staf operasional yang harus mengonfigurasi dan memperbaiki masalah secara praktis.
+~Badan regulator eksternal.
+#Salah. Laporan internal yang terlalu teknis biasanya disaring (distill) sesuai kebutuhan regulator bila diminta.
+}
+
+::Domain 1 - 98::
+Pada tahap pelaksanaan audit tata kelola (governance), alat atau kriteria mana yang paling cocok direkomendasikan auditor jika organisasi ingin menetapkan metrik yang jelas dan menghubungkan tujuan TI dengan tujuan bisnis secara keseluruhan?
+{
+~Balanced Scorecard (BSC) untuk TI.
+#Benar! Balanced Scorecard (khususnya IT Balanced Scorecard) adalah alat tata kelola (governance tool) yang diakui sangat baik untuk menerjemahkan strategi bisnis menjadi metrik TI yang terukur dan menyelaraskan IT dengan objektif perusahaan.
+~Biometric authentication systems.
+#Salah. Ini adalah kontrol keamanan operasional.
+~Intrusion Detection Systems (IDS).
+#Salah. Ini adalah kontrol detektif operasional keamanan jaringan.
+~Variable statistical sampling.
+#Salah. Ini adalah alat pengujian bukti audit, bukan alat penetapan tata kelola/metrik manajemen.
+}
+
+::Domain 1 - 99::
+Sebuah fungsi Continuous Auditing menemukan bahwa sebuah transaksi bernilai Rp10.000 (sangat kecil) melanggar konfigurasi kontrol. Namun, tim audit memilih untuk tidak menjadikan hal ini sebuah "Temuan Utama" dan hanya menyimpannya di log pengamatan (Observation/Memo). Konsep mendasar yang digunakan tim audit dalam mengambil keputusan ini adalah:
+{
+~Risk Avoidance
+#Salah. Risk avoidance adalah keputusan menolak aktivitas berisiko.
+~Independence
+#Salah. Independensi adalah sikap auditor, bukan alasan pengabaian temuan kecil.
+=Materiality (Materialitas).
+#Benar! Konsep materialitas digunakan untuk menilai apakah ukuran/dampak kesalahan cukup signifikan untuk memengaruhi operasional secara umum. Transaksi Rp10.000 mungkin dianggap immaterial (tidak berdampak signifikan) bagi keseluruhan bisnis.
+~Sufficiency
+#Salah. Berkaitan dengan jumlah bukti audit yang dikumpulkan.
+}
+
+::Domain 1 - 100::
+Seorang auditor menemukan bahwa staf secara tidak sengaja dapat mengakses file gaji (payroll) akibat kesalahan konfigurasi Active Directory. Manajer berjanji akan segera memperbaiki izin akses (permissions) hari itu juga. Kapan tindakan yang PALING tepat untuk mengonfirmasi bahwa perbaikan telah efektif (Follow-up)?
+{
+~Langsung saat itu juga setelah manajer menyatakan selesai mengubah konfigurasi.
+#Salah. Pengujian efektivitas memerlukan pengamatan siklus kontrol berjalan, mungkin dalam waktu normal. Konfigurasi dapat kembali (roll-back) atau gagal.
+~Menyerahkan pengujian ulang pada pihak SDM (HR Department).
+#Salah. HR bukan pihak yang kompeten menguji konfigurasi direktori logis.
+=Menjadwalkan prosedur tindak lanjut independen dalam beberapa waktu ke depan untuk menguji (re-test) apakah perubahan konfigurasi benar-benar diimplementasikan, persisten, dan membatasi akses sesuai desain.
+#Benar! Auditor tidak boleh sekadar percaya pada kata "sudah diperbaiki". Follow-up memerlukan pengujian kembali (re-testing) yang terencana untuk memastikan kontrol persisten dan benar-benar memperbaiki kondisi (bukan hanya patch sementara).
+~Menyebarkan file gaji di jaringan untuk melihat apakah akses telah ditolak.
+#Salah. Menyebarkan file rahasia sengaja adalah tindakan merusak (reckless) yang melanggar etika.
+}
